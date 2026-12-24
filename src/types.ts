@@ -26,6 +26,7 @@ export interface PolityProperties {
   label_lat: number;
   z_index: number;
   summary: string;
+  source?: string;
 }
 
 export interface PolityFeature {
@@ -63,6 +64,7 @@ export interface HistoricalEvent {
   polities: string[];
   key_figures: string[];
   summary: string;
+  source?: string;
 }
 
 export type Selection =

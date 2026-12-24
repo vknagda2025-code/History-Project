@@ -85,7 +85,9 @@ export function InfoPanel({ selection, currentYear, onClose, onJumpToYear }: Inf
               )}
 
               <p className="info-placeholder-note">
-                Territorial bounds shown are simplified starter placeholders from /data/polities.geojson.
+                {p.source
+                  ? `Source: ${p.source}. Polygon geometry is simplified for interactive mapping.`
+                  : 'Territorial bounds shown are simplified starter placeholders from /data/polities.geojson.'}
               </p>
             </div>
           </>
@@ -169,6 +171,10 @@ export function InfoPanel({ selection, currentYear, onClose, onJumpToYear }: Inf
                   <Navigation size={13} />
                   <span>Jump Timeline to {formatYear(evt.year)}</span>
                 </button>
+              )}
+
+              {evt.source && (
+                <p className="info-placeholder-note">Source: {evt.source}</p>
               )}
             </div>
           </>
