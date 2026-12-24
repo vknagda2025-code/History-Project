@@ -1,0 +1,698 @@
+{
+  "type": "FeatureCollection",
+  "name": "mewar",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sibi-madhyamika-300bce",
+        "polity_group": "mewar",
+        "name": "Sibi Janapada (Madhyamika)",
+        "short_name": "Sibi / Nagari",
+        "era": "Ancient Mewar",
+        "territory_type": "kingdom",
+        "start_year": -300,
+        "end_year": -150,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Madhyamika (Nagari)",
+        "ruler": "Sibi Republic",
+        "peak_year": -200,
+        "label_lon": 74.66,
+        "label_lat": 24.98,
+        "z_index": 6,
+        "summary": "Documented by 3rd-century BCE Brahmi coins and Patanjali's Mahabhashya, the ancient Sibi republic centered on Madhyamika (modern Nagari, north of Chittorgarh) beside the Berach River before Yavana (Indo-Greek) incursions.",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 1, 54"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.15,
+              24.62
+            ],
+            [
+              74.82,
+              24.55
+            ],
+            [
+              75.15,
+              24.82
+            ],
+            [
+              74.95,
+              25.32
+            ],
+            [
+              74.22,
+              25.25
+            ],
+            [
+              74.15,
+              24.62
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "guhila-early-566",
+        "polity_group": "mewar",
+        "name": "Guhila Dynasty (Early Medapata)",
+        "short_name": "Early Guhilas",
+        "era": "Early Guhila Era",
+        "territory_type": "kingdom",
+        "start_year": 566,
+        "end_year": 733,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Nagda (Nagahrada) · Samoli",
+        "ruler": "Guhadatta, Shiladitya (646 CE) & Aparajita (661 CE)",
+        "peak_year": 646,
+        "label_lon": 73.68,
+        "label_lat": 24.55,
+        "z_index": 6,
+        "summary": "Founded around 566 CE (VS 623) by Guhila (Guhadatta), early Guhila rule is anchored in inscriptions across Nagda and the Bhomat Aravalli tract—notably Shiladitya's Samoli inscription (646 CE) and Aparajita's inscription (661 CE).",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 34, 96–105"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.12,
+              24.05
+            ],
+            [
+              73.32,
+              23.95
+            ],
+            [
+              73.85,
+              23.98
+            ],
+            [
+              74.28,
+              24.35
+            ],
+            [
+              74.22,
+              24.92
+            ],
+            [
+              73.68,
+              25.05
+            ],
+            [
+              73.18,
+              24.75
+            ],
+            [
+              73.12,
+              24.05
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mewar-734",
+        "polity_group": "mewar",
+        "name": "Kingdom of Mewar (Guhila Dynasty)",
+        "short_name": "Mewar",
+        "era": "Early Medieval Rajput",
+        "territory_type": "kingdom",
+        "start_year": 734,
+        "end_year": 1303,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Nagda · Ahar · Chittorgarh",
+        "ruler": "Bapa Rawal (Kalabhoja), Jaitra Singh (1213–1252), Samarasimha & Ratnasimha",
+        "peak_year": 1220,
+        "label_lon": 74.35,
+        "label_lat": 24.9,
+        "z_index": 6,
+        "summary": "Kalabhoja (Bapa Rawal) captured Chittorgarh Fort from Man Mori in the mid-8th century and ruled from Nagda and Eklingji. Despite Iltutmish's sack of Nagda (1222–1229 CE), Jaitra Singh defended Mewar and Samarasimha exacted tribute from Ulugh Khan (1299 CE) before Alauddin Khalji conquered Chittorgarh in 1303 CE.",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 45–46, 100–107, 156–193"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.08,
+              24.25
+            ],
+            [
+              73.48,
+              23.98
+            ],
+            [
+              74.25,
+              23.92
+            ],
+            [
+              75.05,
+              24.18
+            ],
+            [
+              75.42,
+              24.75
+            ],
+            [
+              75.32,
+              25.32
+            ],
+            [
+              74.72,
+              25.62
+            ],
+            [
+              73.85,
+              25.55
+            ],
+            [
+              73.22,
+              25.1
+            ],
+            [
+              73.08,
+              24.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mewar-1326",
+        "polity_group": "mewar",
+        "name": "Kingdom of Mewar (Sisodia Restoration)",
+        "short_name": "Mewar",
+        "era": "Sisodia Restoration",
+        "territory_type": "kingdom",
+        "start_year": 1326,
+        "end_year": 1432,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Chittorgarh",
+        "ruler": "Maharana Hammir, Kheta (1364–1382), Lakha (1382–1421) & Mokal",
+        "peak_year": 1400,
+        "label_lon": 74.45,
+        "label_lat": 24.95,
+        "z_index": 6,
+        "summary": "Hammir wrested Chittorgarh from Maldeo Sonigara's son Jaisa (c. 1326 CE), founding Sisodia rule. Kheta breached Mandalgarh and vassalized Hadoti's Hadas; Lakha annexed Badnor and opened the rich Zawar silver mines; Mokal won at Jahazpur and raided Sambhar.",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 234–275"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.05,
+              24.25
+            ],
+            [
+              73.42,
+              23.98
+            ],
+            [
+              74.28,
+              23.92
+            ],
+            [
+              75.28,
+              24.18
+            ],
+            [
+              75.85,
+              24.82
+            ],
+            [
+              75.65,
+              25.55
+            ],
+            [
+              74.85,
+              25.88
+            ],
+            [
+              73.88,
+              25.8
+            ],
+            [
+              73.2,
+              25.25
+            ],
+            [
+              73.05,
+              24.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mewar-1433",
+        "polity_group": "mewar",
+        "name": "Kingdom of Mewar (Kumbha & Raimal Zenith)",
+        "short_name": "Mewar",
+        "era": "Sisodia Golden Age",
+        "territory_type": "kingdom",
+        "start_year": 1433,
+        "end_year": 1508,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Chittorgarh · Kumbhalgarh",
+        "ruler": "Maharana Kumbha (1433–1468) & Maharana Raimal (1473–1509)",
+        "peak_year": 1448,
+        "label_lon": 74.55,
+        "label_lat": 25.15,
+        "z_index": 6,
+        "summary": "Anchored by the Ranakpur (1439 CE) and Kumbhalgarh (1460 CE) inscriptions, Maharana Kumbha absorbed Mount Abu, Vasantgarh, Mandalgarh, Bambaoda, Bundi/Hadoti, Gagron, Ajmer, and Nagaur, defeated Malwa at Sarangpur (1437 CE), foiled the Malwa–Gujarat Champaner pact, and built Kumbhalgarh Fort (1458 CE).",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 283–329"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.68,
+              24.48
+            ],
+            [
+              73.25,
+              23.98
+            ],
+            [
+              74.38,
+              23.9
+            ],
+            [
+              75.55,
+              24.08
+            ],
+            [
+              76.38,
+              24.58
+            ],
+            [
+              76.28,
+              25.48
+            ],
+            [
+              75.52,
+              26.28
+            ],
+            [
+              74.55,
+              26.62
+            ],
+            [
+              73.58,
+              26.25
+            ],
+            [
+              72.92,
+              25.38
+            ],
+            [
+              72.68,
+              24.48
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mewar-1509",
+        "polity_group": "mewar",
+        "name": "Kingdom of Mewar (Maharana Sanga Peak)",
+        "short_name": "Mewar",
+        "era": "Rajput Confederation",
+        "territory_type": "kingdom",
+        "start_year": 1509,
+        "end_year": 1528,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Chittorgarh",
+        "ruler": "Maharana Sanga (Sangram Singh, 1509–1528)",
+        "peak_year": 1520,
+        "label_lon": 75.05,
+        "label_lat": 25.35,
+        "z_index": 6,
+        "summary": "Ascending 24 May 1509 CE, Maharana Sanga held Ajmer, Parbatsar, Mandal, Phulia, Banera, Ranthambore, Khandar, Gagron, Chanderi, Sarangpur, Bhilsa, and Dholpur—capturing Malwa's Sultan Mahmud Khalji II at Gagron (1519 CE) and defeating Ibrahim Lodi before clashing with Babur at Khanwa (1527 CE).",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 347–374"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.72,
+              24.48
+            ],
+            [
+              73.02,
+              24.08
+            ],
+            [
+              74.15,
+              23.88
+            ],
+            [
+              75.35,
+              23.85
+            ],
+            [
+              76.75,
+              23.48
+            ],
+            [
+              77.95,
+              24.25
+            ],
+            [
+              78.15,
+              25.72
+            ],
+            [
+              77.78,
+              26.78
+            ],
+            [
+              76.68,
+              27.22
+            ],
+            [
+              75.08,
+              27.1
+            ],
+            [
+              73.85,
+              26.52
+            ],
+            [
+              72.92,
+              25.55
+            ],
+            [
+              72.72,
+              24.48
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mewar-1529",
+        "polity_group": "mewar",
+        "name": "Kingdom of Mewar (Crisis & Resistance)",
+        "short_name": "Mewar",
+        "era": "Sisodia Resistance",
+        "territory_type": "kingdom",
+        "start_year": 1529,
+        "end_year": 1585,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Chittorgarh (until 1568) · Udaipur & Kumbhalgarh",
+        "ruler": "Vikramaditya, Udai Singh II (1537–1572) & Maharana Pratap",
+        "peak_year": 1576,
+        "label_lon": 74.22,
+        "label_lat": 24.82,
+        "z_index": 6,
+        "summary": "After Bahadur Shah's sieges of Chittorgarh (1533, 1535 CE), Udai Singh II recovered Chittor at Mavli (1540 CE), founded Udaipur by Lake Pichola, and resisted Akbar until Chittorgarh (25 Feb 1568) and Ranthambore (21 Mar 1569) fell. Maharana Pratap fought Haldighati (June 1576) and launched his counter-offensive from Dewair (1582).",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 393–449"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.02,
+              24.18
+            ],
+            [
+              73.42,
+              23.95
+            ],
+            [
+              74.22,
+              23.9
+            ],
+            [
+              75.02,
+              24.15
+            ],
+            [
+              75.48,
+              24.75
+            ],
+            [
+              75.32,
+              25.38
+            ],
+            [
+              74.68,
+              25.72
+            ],
+            [
+              73.85,
+              25.65
+            ],
+            [
+              73.22,
+              25.18
+            ],
+            [
+              73.02,
+              24.18
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mewar-1586",
+        "polity_group": "mewar",
+        "name": "Kingdom of Mewar (Pratap Recovery & Amar Singh I)",
+        "short_name": "Mewar",
+        "era": "Chavand Resurgence",
+        "territory_type": "kingdom",
+        "start_year": 1586,
+        "end_year": 1614,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Chavand · Udaipur",
+        "ruler": "Maharana Pratap (until 1597) & Amar Singh I (1597–1620)",
+        "peak_year": 1590,
+        "label_lon": 74.08,
+        "label_lat": 24.65,
+        "z_index": 6,
+        "summary": "Following Jagannath Kachhwaha's withdrawal (1586 CE), Maharana Pratap ruled from Chavand and recovered nearly all of Mewar—except Chittorgarh and Mandalgarh—restoring suzerainty over Dungarpur and Banswara. Amar Singh I continued resistance against Salim, Parvez, Mahabat Khan, Abdullah Khan, and Khurram until the 1615 peace.",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 449, 460–495"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.02,
+              23.95
+            ],
+            [
+              73.55,
+              23.72
+            ],
+            [
+              74.22,
+              23.75
+            ],
+            [
+              74.55,
+              24.22
+            ],
+            [
+              74.62,
+              24.95
+            ],
+            [
+              74.38,
+              25.48
+            ],
+            [
+              73.68,
+              25.55
+            ],
+            [
+              73.12,
+              25.08
+            ],
+            [
+              73.02,
+              23.95
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mewar-1615",
+        "polity_group": "mewar",
+        "name": "Kingdom of Mewar (Post-Treaty Autonomy)",
+        "short_name": "Mewar",
+        "era": "Autonomous Kingdom",
+        "territory_type": "kingdom",
+        "start_year": 1615,
+        "end_year": 1817,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Udaipur",
+        "ruler": "Amar Singh I, Karan Singh, Raj Singh I & Amar Singh II",
+        "peak_year": 1615,
+        "label_lon": 74.45,
+        "label_lat": 24.85,
+        "z_index": 6,
+        "summary": "Under the Treaty of Gogunda (5 Feb 1615 CE) and Jahangir's farman (11 May 1615), Mewar recovered Chittorgarh (unrepaired), Sadri, Begun, Bagore, Phulia, and Kapasan, plus external jagir parganas (Ratlam, Banswara, Jiran, Neemuch, Arnod). Amar Singh II formalized the Solah (16) and Battis (32) hereditary thikanas.",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 20–22, 495–508"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.02,
+              23.82
+            ],
+            [
+              73.85,
+              23.72
+            ],
+            [
+              74.68,
+              23.48
+            ],
+            [
+              75.32,
+              24.05
+            ],
+            [
+              75.85,
+              24.75
+            ],
+            [
+              75.78,
+              25.48
+            ],
+            [
+              74.85,
+              25.68
+            ],
+            [
+              73.65,
+              25.52
+            ],
+            [
+              73.02,
+              24.95
+            ],
+            [
+              73.02,
+              23.82
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mewar-1818",
+        "polity_group": "mewar",
+        "name": "Udaipur State (Mewar)",
+        "short_name": "Mewar",
+        "era": "Princely State (16 Zilas)",
+        "territory_type": "kingdom",
+        "start_year": 1818,
+        "end_year": 1947,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Udaipur",
+        "ruler": "Maharanas of Mewar (Bhim Singh to Bhupal Singh)",
+        "peak_year": 1921,
+        "label_lon": 74.4,
+        "label_lat": 24.78,
+        "z_index": 6,
+        "summary": "Following the Treaty of 1818, Udaipur State spanned 12,691 sq mi (23°49'–25°28' N, 73°1'–75°49' E) across 16 zilas/parganas: Girwa, Chhoti Sadri, Kapasan, Chittor, Rashmi, Bhilwara, Sahada, Mandalgarh, Jahazpur, Rajnagar, Sayra, Kumbhalgarh, Magra, Bagore, Asind, and Kuakheda—excluding earlier detached tracts such as Nimbahera, Neemuch, Nandwas, Merwara, and Ghanerao.",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 1–5, 17–22"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.02,
+              24.3
+            ],
+            [
+              73.22,
+              24.02
+            ],
+            [
+              73.85,
+              23.82
+            ],
+            [
+              74.75,
+              23.82
+            ],
+            [
+              75.48,
+              24.25
+            ],
+            [
+              75.82,
+              24.92
+            ],
+            [
+              75.68,
+              25.42
+            ],
+            [
+              74.82,
+              25.47
+            ],
+            [
+              73.85,
+              25.47
+            ],
+            [
+              73.18,
+              25.05
+            ],
+            [
+              73.02,
+              24.3
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

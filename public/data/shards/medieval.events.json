@@ -1,0 +1,287 @@
+[
+  {
+    "id": "samoli-646",
+    "title": "Samoli Inscription of Shiladitya",
+    "year": 646,
+    "date_label": "646 CE (VS 703)",
+    "type": "turning_point",
+    "location": "Samoli (Bhomat), Udaipur district",
+    "lat": 24.09,
+    "lon": 73.24,
+    "polities": [
+      "Guhila Dynasty (Early Medapata)"
+    ],
+    "key_figures": [
+      "Shiladitya (Shila)"
+    ],
+    "summary": "Earliest securely dated Guhila inscription anchoring Ojha's chronology for the dynasty across the Bhomat Aravalli hills prior to the capture of Chittorgarh.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 96–105"
+  },
+  {
+    "id": "bapa-rawal-734",
+    "title": "Bapa Rawal Captures Chittorgarh",
+    "year": 734,
+    "date_label": "c. 734 CE (abdicated 753 CE / VS 810)",
+    "type": "founding",
+    "location": "Chittorgarh Fort, Rajasthan",
+    "lat": 24.8879,
+    "lon": 74.6451,
+    "polities": [
+      "Kingdom of Mewar (Guhila Dynasty)",
+      "Mori Dynasty"
+    ],
+    "key_figures": [
+      "Kalabhoja (Bapa Rawal)",
+      "Man Mori"
+    ],
+    "summary": "Identified by Ojha with Kalabhoja, Bapa Rawal captured Chitrakut (Chittorgarh) from Man Mori and established Guhila sovereignty centered on Nagda and Eklingji.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 45, 100–107"
+  },
+  {
+    "id": "chola-1010",
+    "title": "Brihadeeswarar Temple Consecrated",
+    "year": 1010,
+    "date_label": "1010 CE",
+    "type": "founding",
+    "location": "Thanjavur, Tamil Nadu",
+    "lat": 10.7828,
+    "lon": 79.1318,
+    "polities": [
+      "Chola Empire"
+    ],
+    "key_figures": [
+      "Rajaraja Chola I"
+    ],
+    "summary": "At the height of Chola power, Rajaraja I consecrated the monumental granite Brihadeeswarar Temple at Thanjavur—symbolizing Chola mastery over South India, bronze sculpture, and Indian Ocean naval trade."
+  },
+  {
+    "id": "tarain-1191",
+    "title": "First Battle of Tarain",
+    "year": 1191,
+    "date_label": "1191 CE",
+    "type": "battle",
+    "location": "Taraori, Haryana",
+    "lat": 29.8058,
+    "lon": 76.9325,
+    "polities": [
+      "Gurjara-Pratihara / Rajput Realms",
+      "Ghurid Empire"
+    ],
+    "key_figures": [
+      "Prithviraj Chauhan",
+      "Muhammad of Ghor"
+    ],
+    "summary": "Prithviraj Chauhan defeated Muhammad of Ghor in the first clash at Tarain, though the Ghurid victory the following year (1192) opened the Gangetic plain to permanent Turkic rule."
+  },
+  {
+    "id": "delhi-sultanate-1206",
+    "title": "Founding of the Delhi Sultanate",
+    "year": 1206,
+    "date_label": "1206 CE",
+    "type": "founding",
+    "location": "Delhi (Mehrauli)",
+    "lat": 28.5245,
+    "lon": 77.1855,
+    "polities": [
+      "Delhi Sultanate"
+    ],
+    "key_figures": [
+      "Qutb ud-Din Aibak",
+      "Iltutmish"
+    ],
+    "summary": "Qutb ud-Din Aibak established the Mamluk dynasty at Delhi, beginning over three centuries of five successive sultanates that reshaped North Indian architecture, administration, and Indo-Persian culture."
+  },
+  {
+    "id": "bhutala-1227",
+    "title": "Battle of Bhutala & Sack of Nagda",
+    "year": 1227,
+    "date_label": "Between 1222 and 1229 CE (VS 1279–1286)",
+    "type": "battle",
+    "location": "Bhutala / Nagda, Udaipur district",
+    "lat": 24.725,
+    "lon": 73.715,
+    "polities": [
+      "Kingdom of Mewar (Guhila Dynasty)",
+      "Delhi Sultanate"
+    ],
+    "key_figures": [
+      "Rawal Jaitra Singh",
+      "Shams-ud-din Iltutmish"
+    ],
+    "summary": "Sultan Iltutmish sacked the old Mewar capital Nagda during Jaitra Singh's reign; Chirwa inscription and Hammiramadamardana document the fierce clash at nearby Bhutala.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 159–163"
+  },
+  {
+    "id": "chittor-1303",
+    "title": "Alauddin Khalji's Siege of Chittorgarh",
+    "year": 1303,
+    "date_label": "1303 CE (VS 1360)",
+    "type": "battle",
+    "location": "Chittorgarh Fort, Rajasthan",
+    "lat": 24.8879,
+    "lon": 74.6451,
+    "polities": [
+      "Delhi Sultanate",
+      "Kingdom of Mewar (Guhila Dynasty)"
+    ],
+    "key_figures": [
+      "Alauddin Khalji",
+      "Rawal Ratnasimha",
+      "Khizr Khan"
+    ],
+    "summary": "Sultan Alauddin Khalji conquered Chittorgarh Fort and placed his son Khizr Khan as governor (c. 1303–1313 CE), who constructed the 10-arch stone bridge over the Gambhiri River.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 46, 192–193"
+  },
+  {
+    "id": "hammir-1326",
+    "title": "Rana Hammir Restores Mewar",
+    "year": 1326,
+    "date_label": "c. 1326 CE (VS 1383)",
+    "type": "founding",
+    "location": "Chittorgarh Fort, Rajasthan",
+    "lat": 24.8879,
+    "lon": 74.6451,
+    "polities": [
+      "Kingdom of Mewar (Sisodia Restoration)"
+    ],
+    "key_figures": [
+      "Maharana Hammir",
+      "Jaisa Sonigara"
+    ],
+    "summary": "Hammir of Sisoda wrested Chittorgarh from Maldeo Sonigara's son Jaisa, founding the Sisodia line with the title Maharana and later repulsing a Tughlaq army.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 234–237"
+  },
+  {
+    "id": "vijayanagara-1336",
+    "title": "Founding of Vijayanagara",
+    "year": 1336,
+    "date_label": "1336 CE",
+    "type": "founding",
+    "location": "Hampi, Karnataka",
+    "lat": 15.335,
+    "lon": 76.46,
+    "polities": [
+      "Vijayanagara Empire"
+    ],
+    "key_figures": [
+      "Harihara I",
+      "Bukka Raya I"
+    ],
+    "summary": "Along the banks of the Tungabhadra River, the Sangama brothers Harihara and Bukka founded Vijayanagara—rising quickly into a wealthy, fortified empire that dominated southern India for over two centuries."
+  },
+  {
+    "id": "bundi-1341",
+    "title": "Hada Devisingh Takes Bundi",
+    "year": 1341,
+    "date_label": "c. 1341 CE (VS 1398)",
+    "type": "treaty",
+    "location": "Bundi, Rajasthan",
+    "lat": 25.4305,
+    "lon": 75.6499,
+    "polities": [
+      "Kingdom of Mewar (Sisodia Restoration)",
+      "Hada Chauhans of Bundi"
+    ],
+    "key_figures": [
+      "Hada Devisingh",
+      "Maharana Hammir"
+    ],
+    "summary": "With 500 cavalry and support from Maharana Hammir, Hada Devisingh captured Bundi from local Minas and acknowledged Mewar suzerainty.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 239–240"
+  },
+  {
+    "id": "zawar-mines-1390",
+    "title": "Opening of Zawar Silver & Lead Mines",
+    "year": 1390,
+    "date_label": "Reign of Lakha (1382–1421 CE)",
+    "type": "turning_point",
+    "location": "Zawar, Udaipur district",
+    "lat": 24.3536,
+    "lon": 73.6947,
+    "polities": [
+      "Kingdom of Mewar (Sisodia Restoration)"
+    ],
+    "key_figures": [
+      "Maharana Lakha (Lakshasimha)"
+    ],
+    "summary": "Rich silver and lead deposits discovered at Zawar (Magra zila) fueled Mewar's economic resurgence, enabling temple patronage, Badnor expansion, and redemption of Gaya pilgrim taxes.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, p. 260"
+  },
+  {
+    "id": "sarangpur-1437",
+    "title": "Battle of Sarangpur",
+    "year": 1437,
+    "date_label": "1437 CE (VS 1494)",
+    "type": "battle",
+    "location": "Sarangpur, Madhya Pradesh",
+    "lat": 23.5683,
+    "lon": 76.473,
+    "polities": [
+      "Kingdom of Mewar (Kumbha & Raimal Zenith)",
+      "Malwa Sultanate"
+    ],
+    "key_figures": [
+      "Maharana Kumbha",
+      "Mahmud Khalji I"
+    ],
+    "summary": "Maharana Kumbha decisively defeated Malwa's Sultan Mahmud Khalji I at Sarangpur, inaugurating the string of conquests commemorated in the Ranakpur (1439) and Kumbhalgarh (1460) inscriptions.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, p. 286"
+  },
+  {
+    "id": "vijay-stambh-1448",
+    "title": "Vijay Stambh at Chittorgarh",
+    "year": 1448,
+    "date_label": "1448 CE",
+    "type": "founding",
+    "location": "Chittorgarh, Rajasthan",
+    "lat": 24.8879,
+    "lon": 74.6451,
+    "polities": [
+      "Kingdom of Mewar"
+    ],
+    "key_figures": [
+      "Rana Kumbha"
+    ],
+    "summary": "Rana Kumbha erected the soaring nine-story Victory Tower (Vijay Stambh) at Chittorgarh Fort to commemorate Mewar's triumph over Malwa and Gujarat, marking a golden era of Sisodia forts, music, and architecture.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 286, 310"
+  },
+  {
+    "id": "kumbhalgarh-1458",
+    "title": "Completion of Kumbhalgarh Fort",
+    "year": 1458,
+    "date_label": "1458 CE (VS 1515)",
+    "type": "founding",
+    "location": "Kumbhalgarh, Rajsamand district",
+    "lat": 25.1489,
+    "lon": 73.5872,
+    "polities": [
+      "Kingdom of Mewar (Kumbha & Raimal Zenith)"
+    ],
+    "key_figures": [
+      "Maharana Kumbha"
+    ],
+    "summary": "Rising 3,568 ft above Hathiguda Pass near Kelwara, Maharana Kumbha's great Aravalli fortress of Kumbhalgarh (Kataragarh) became Mewar's western bastion and wartime capital.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 2–3, 37–38"
+  },
+  {
+    "id": "gagron-1519",
+    "title": "Battle of Gagron",
+    "year": 1519,
+    "date_label": "1519 CE (VS 1576 / AH 925)",
+    "type": "battle",
+    "location": "Gagron Fort, Jhalawar district",
+    "lat": 24.6283,
+    "lon": 76.1856,
+    "polities": [
+      "Kingdom of Mewar (Maharana Sanga Peak)",
+      "Malwa Sultanate"
+    ],
+    "key_figures": [
+      "Maharana Sanga",
+      "Mahmud Khalji II",
+      "Medini Rai"
+    ],
+    "summary": "Defending his vassal Medini Rai's jagir of Gagron and Chanderi, Rana Sanga routed Malwa's Sultan Mahmud Khalji II and his Gujarat auxiliaries, capturing Mahmud and holding him at Chittorgarh before restoring half of Malwa.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 354–355"
+  }
+]

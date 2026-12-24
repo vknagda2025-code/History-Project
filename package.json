@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "data:validate": "node scripts/build-data.mjs --validate-only",
+    "data:build": "node scripts/build-data.mjs",
+    "build": "npm run data:build && tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview"
   },

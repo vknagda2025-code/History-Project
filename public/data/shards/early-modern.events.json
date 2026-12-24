@@ -1,0 +1,363 @@
+[
+  {
+    "id": "panipat-1526",
+    "title": "First Battle of Panipat",
+    "year": 1526,
+    "date_label": "21 April 1526",
+    "type": "battle",
+    "location": "Panipat, Haryana",
+    "lat": 29.3909,
+    "lon": 76.9635,
+    "polities": [
+      "Mughal Empire",
+      "Delhi Sultanate"
+    ],
+    "key_figures": [
+      "Babur",
+      "Ibrahim Lodi"
+    ],
+    "summary": "Babur's smaller Timurid army defeated Sultan Ibrahim Lodi using field artillery and the tulughma flanking tactic, ending the Delhi Sultanate and founding the Mughal Empire in northern India."
+  },
+  {
+    "id": "khanwa-1527",
+    "title": "Battle of Khanwa",
+    "year": 1527,
+    "date_label": "16 March 1527",
+    "type": "battle",
+    "location": "Khanwa, near Agra",
+    "lat": 27.0281,
+    "lon": 77.5472,
+    "polities": [
+      "Mughal Empire",
+      "Kingdom of Mewar"
+    ],
+    "key_figures": [
+      "Babur",
+      "Rana Sanga"
+    ],
+    "summary": "Babur defeated Maharana Sanga's broad Rajput–Afghan coalition (incl. Silhadi, Medini Rai of Chanderi, Hasan Khan Mewati, Marwar, Bikaner, Amber, Bundi, Vagad, and Idar) after Bayana and Dholpur shifted to Mughal control—securing Agra and Delhi for the Mughal Empire.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 366–374"
+  },
+  {
+    "id": "chittor-1535",
+    "title": "Bahadur Shah's Second Siege of Chittorgarh",
+    "year": 1535,
+    "date_label": "1535 CE (VS 1591)",
+    "type": "battle",
+    "location": "Chittorgarh Fort, Rajasthan",
+    "lat": 24.8879,
+    "lon": 74.6451,
+    "polities": [
+      "Gujarat Sultanate",
+      "Kingdom of Mewar (Crisis & Resistance)"
+    ],
+    "key_figures": [
+      "Sultan Bahadur Shah",
+      "Rani Karnavati",
+      "Rawat Bagh Singh"
+    ],
+    "summary": "Using Rumi Khan's artillery, Sultan Bahadur Shah of Gujarat stormed Chittorgarh in the 'Second Saka', though Vikramaditya quickly recovered the fort once Humayun struck Gujarat.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 397–399"
+  },
+  {
+    "id": "panipat-1556",
+    "title": "Second Battle of Panipat",
+    "year": 1556,
+    "date_label": "5 November 1556",
+    "type": "battle",
+    "location": "Panipat, Haryana",
+    "lat": 29.3909,
+    "lon": 76.9635,
+    "polities": [
+      "Mughal Empire",
+      "Sur Dynasty"
+    ],
+    "key_figures": [
+      "Akbar",
+      "Bairam Khan",
+      "Hemu"
+    ],
+    "summary": "Fighting on behalf of the young emperor Akbar, Bairam Khan's forces defeated Hemu after a stray arrow struck him during battle, firmly restoring Mughal supremacy across North India."
+  },
+  {
+    "id": "udaipur-1559",
+    "title": "Founding of Udaipur",
+    "year": 1559,
+    "date_label": "c. 1559 CE (VS 1616)",
+    "type": "founding",
+    "location": "Udaipur, Rajasthan",
+    "lat": 24.5854,
+    "lon": 73.7125,
+    "polities": [
+      "Kingdom of Mewar (Crisis & Resistance)"
+    ],
+    "key_figures": [
+      "Maharana Udai Singh II"
+    ],
+    "summary": "Recognizing Chittorgarh's vulnerability to prolonged siege, Maharana Udai Singh II established the mountain-ringed capital of Udaipur beside Lake Pichola and began Udaisagar lake.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 25, 409"
+  },
+  {
+    "id": "talikota-1565",
+    "title": "Battle of Talikota",
+    "year": 1565,
+    "date_label": "23 January 1565",
+    "type": "battle",
+    "location": "Talikota, Karnataka",
+    "lat": 16.475,
+    "lon": 76.31,
+    "polities": [
+      "Vijayanagara Empire",
+      "Deccan Sultanates"
+    ],
+    "key_figures": [
+      "Rama Raya",
+      "Ali Adil Shah I",
+      "Hussain Nizam Shah I"
+    ],
+    "summary": "A rare coalition of the Deccan Sultanates (Bijapur, Ahmadnagar, Golconda, and Bidar) shattered Vijayanagara's main army, leading to the sack of Hampi and ending the empire's golden age."
+  },
+  {
+    "id": "chittor-1568",
+    "title": "Akbar Captures Chittorgarh",
+    "year": 1568,
+    "date_label": "25 February 1568 CE (VS 1624)",
+    "type": "battle",
+    "location": "Chittorgarh Fort, Rajasthan",
+    "lat": 24.8879,
+    "lon": 74.6451,
+    "polities": [
+      "Mughal Empire",
+      "Kingdom of Mewar (Crisis & Resistance)"
+    ],
+    "key_figures": [
+      "Emperor Akbar",
+      "Jaimal Rathore",
+      "Patta Sisodia",
+      "Kalla"
+    ],
+    "summary": "After a four-month siege, Emperor Akbar captured Chittorgarh Fort on 25 Feb 1568 ('Third Saka') and appointed Abdul Majid Asaf Khan as governor, shifting Mewar's resistance into the Aravallis.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 416–417"
+  },
+  {
+    "id": "ranthambore-1569",
+    "title": "Surrender of Ranthambore Fort",
+    "year": 1569,
+    "date_label": "21 March 1569 CE (AH 976 Shawwal 3)",
+    "type": "treaty",
+    "location": "Ranthambore Fort, Sawai Madhopur",
+    "lat": 26.0211,
+    "lon": 76.4539,
+    "polities": [
+      "Mughal Empire",
+      "Kingdom of Mewar (Crisis & Resistance)"
+    ],
+    "key_figures": [
+      "Emperor Akbar",
+      "Rao Surjan Hada",
+      "Raja Bhagwandas"
+    ],
+    "summary": "One year after Chittorgarh fell, Mewar's qiladar Rao Surjan Hada surrendered Ranthambore Fort to Akbar following mediation by Bhagwandas and Man Singh Kachhwaha.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 418–419"
+  },
+  {
+    "id": "haldighati-1576",
+    "title": "Battle of Haldighati",
+    "year": 1576,
+    "date_label": "June 1576 CE (VS 1633 Jyeshtha sudi)",
+    "type": "battle",
+    "location": "Haldighati, Rajasthan",
+    "lat": 24.892,
+    "lon": 73.7368,
+    "polities": [
+      "Mughal Empire",
+      "Kingdom of Mewar"
+    ],
+    "key_figures": [
+      "Maharana Pratap",
+      "Man Singh I"
+    ],
+    "summary": "Fought 7 kos from Gogunda between Maharana Pratap (~3,000 cavalry per Badauni) and Man Singh's Mughal army (~5,000 cavalry). Though forced to withdraw into the Aravalli hills, Pratap escaped to wage enduring resistance and later reclaimed nearly all of Mewar.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, p. 433"
+  },
+  {
+    "id": "dewair-1582",
+    "title": "Battle of Dewair Pass",
+    "year": 1582,
+    "date_label": "c. 1582 CE",
+    "type": "battle",
+    "location": "Dewair Pass, Rajsamand district",
+    "lat": 25.424,
+    "lon": 73.811,
+    "polities": [
+      "Kingdom of Mewar (Crisis & Resistance)",
+      "Mughal Empire"
+    ],
+    "key_figures": [
+      "Maharana Pratap",
+      "Kunwar Amar Singh I",
+      "Sultan Khan",
+      "Bhamashah"
+    ],
+    "summary": "Funded by Bhamashah's Malwa levy, Kunwar Amar Singh killed Mughal thanedar Sultan Khan at Dewair ki Nal—sparking the counter-offensive that recovered Kumbhalgarh and most of Mewar.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, p. 449"
+  },
+  {
+    "id": "chavand-1585",
+    "title": "Chavand Becomes Pratap's Capital",
+    "year": 1585,
+    "date_label": "c. 1585–1586 CE (VS 1642–1643)",
+    "type": "founding",
+    "location": "Chavand, Udaipur / Salumbar region",
+    "lat": 24.161,
+    "lon": 73.812,
+    "polities": [
+      "Kingdom of Mewar (Pratap Recovery & Amar Singh I)"
+    ],
+    "key_figures": [
+      "Maharana Pratap"
+    ],
+    "summary": "After Jagannath Kachhwaha's Mughal campaign ended in 1586, Maharana Pratap consolidated his final hill capital at Chavand and reclaimed all of Mewar except Chittorgarh and Mandalgarh. He died there on 19 Jan 1597.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 449, 460, 466–467"
+  },
+  {
+    "id": "treaty-1615",
+    "title": "Treaty of Gogunda & Farman of 1615",
+    "year": 1615,
+    "date_label": "5 Feb & 11 May 1615 CE (VS 1671–1672)",
+    "type": "treaty",
+    "location": "Gogunda, Udaipur district",
+    "lat": 24.7564,
+    "lon": 73.524,
+    "polities": [
+      "Kingdom of Mewar (Post-Treaty Autonomy)",
+      "Mughal Empire"
+    ],
+    "key_figures": [
+      "Maharana Amar Singh I",
+      "Kunwar Karan Singh",
+      "Prince Khurram",
+      "Jahangir"
+    ],
+    "summary": "Ended decades of Mewar–Mughal war: Amar Singh I was exempted from court attendance, Karan Singh attended with 1,000 cavalry, and Chittorgarh could not be repaired. Jahangir's 11 May 1615 farman restored all Mewar plus external jagirs (Phulia, Ratlam, Banswara, Jiran, Neemuch, Arnod).",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 495–497, 502–504"
+  },
+  {
+    "id": "shivaji-coronation-1674",
+    "title": "Coronation of Shivaji Maharaj",
+    "year": 1674,
+    "date_label": "6 June 1674",
+    "type": "founding",
+    "location": "Raigad Fort, Maharashtra",
+    "lat": 18.2347,
+    "lon": 73.4464,
+    "polities": [
+      "Maratha Confederacy"
+    ],
+    "key_figures": [
+      "Chhatrapati Shivaji Maharaj",
+      "Gaga Bhatt"
+    ],
+    "summary": "Shivaji was formally crowned Chhatrapati (sovereign monarch) at Raigad Fort, proclaiming an independent Maratha polity (Hindavi Swarajya) with its own administrative council and coastal navy."
+  },
+  {
+    "id": "nader-shah-1739",
+    "title": "Nader Shah's Sack of Delhi",
+    "year": 1739,
+    "date_label": "24 February 1739",
+    "type": "turning_point",
+    "location": "Delhi (Shahjahanabad)",
+    "lat": 28.6562,
+    "lon": 77.241,
+    "polities": [
+      "Mughal Empire",
+      "Afsharid Persia"
+    ],
+    "key_figures": [
+      "Nader Shah",
+      "Muhammad Shah"
+    ],
+    "summary": "After victory at Karnal, Persian ruler Nader Shah entered Delhi and carried off vast treasure—including the Peacock Throne and Koh-i-Noor—exposing the irreversible decline of Mughal imperial power."
+  },
+  {
+    "id": "plassey-1757",
+    "title": "Battle of Plassey",
+    "year": 1757,
+    "date_label": "23 June 1757",
+    "type": "battle",
+    "location": "Palashi, West Bengal",
+    "lat": 23.8,
+    "lon": 88.25,
+    "polities": [
+      "British India",
+      "Nawab of Bengal"
+    ],
+    "key_figures": [
+      "Robert Clive",
+      "Siraj-ud-Daulah",
+      "Mir Jafar"
+    ],
+    "summary": "Through military action and secret conspiracy with Mir Jafar, Robert Clive defeated Nawab Siraj-ud-Daulah—giving the East India Company decisive political leverage over wealthy Bengal."
+  },
+  {
+    "id": "panipat-1761",
+    "title": "Third Battle of Panipat",
+    "year": 1761,
+    "date_label": "14 January 1761",
+    "type": "battle",
+    "location": "Panipat, Haryana",
+    "lat": 29.3909,
+    "lon": 76.9635,
+    "polities": [
+      "Maratha Confederacy",
+      "Durrani Empire"
+    ],
+    "key_figures": [
+      "Ahmad Shah Durrani",
+      "Sadashivrao Bhau",
+      "Shuja-ud-Daulah"
+    ],
+    "summary": "One of the largest pitched battles of the 18th century halted Maratha expansion into northern India and created a power vacuum across the subcontinent that the British East India Company later exploited."
+  },
+  {
+    "id": "buxar-1764",
+    "title": "Battle of Buxar",
+    "year": 1764,
+    "date_label": "22 October 1764",
+    "type": "treaty",
+    "location": "Buxar, Bihar",
+    "lat": 25.5647,
+    "lon": 83.9777,
+    "polities": [
+      "British India",
+      "Mughal Empire"
+    ],
+    "key_figures": [
+      "Hector Munro",
+      "Shah Alam II",
+      "Mir Qasim",
+      "Shuja-ud-Daulah"
+    ],
+    "summary": "The East India Company defeated the combined armies of Bengal, Awadh, and the Mughal Emperor. The resulting 1765 Treaty of Allahabad granted the Company revenue-collection (Diwani) rights over Bengal, Bihar, and Orissa."
+  },
+  {
+    "id": "seringapatam-1799",
+    "title": "Fall of Seringapatam",
+    "year": 1799,
+    "date_label": "4 May 1799",
+    "type": "battle",
+    "location": "Srirangapatna, Karnataka",
+    "lat": 12.4237,
+    "lon": 76.6829,
+    "polities": [
+      "British India",
+      "Kingdom of Mysore"
+    ],
+    "key_figures": [
+      "Tipu Sultan",
+      "Richard Wellesley",
+      "Arthur Wellesley"
+    ],
+    "summary": "In the Fourth Anglo-Mysore War, British and allied troops breached Seringapatam's fortress walls and killed Tipu Sultan, dismantling the last major southern obstacle to British supremacy."
+  }
+]

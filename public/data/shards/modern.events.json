@@ -1,0 +1,82 @@
+[
+  {
+    "id": "maratha-end-1818",
+    "title": "End of the Third Anglo-Maratha War",
+    "year": 1818,
+    "date_label": "3 June 1818",
+    "type": "treaty",
+    "location": "Pune, Maharashtra",
+    "lat": 18.5196,
+    "lon": 73.8554,
+    "polities": [
+      "British India",
+      "Maratha Confederacy"
+    ],
+    "key_figures": [
+      "Baji Rao II",
+      "Mountstuart Elphinstone",
+      "Marquess of Hastings"
+    ],
+    "summary": "With the surrender of Peshwa Baji Rao II, the East India Company annexed core Maratha territories into the Bombay Presidency, making the British the paramount power across almost all of India."
+  },
+  {
+    "id": "rebellion-1857",
+    "title": "Indian Rebellion of 1857",
+    "year": 1857,
+    "date_label": "10 May 1857",
+    "type": "uprising",
+    "location": "Meerut, Uttar Pradesh",
+    "lat": 28.9845,
+    "lon": 77.7064,
+    "polities": [
+      "British India",
+      "Mughal Empire"
+    ],
+    "key_figures": [
+      "Mangal Pandey",
+      "Bahadur Shah Zafar",
+      "Rani Lakshmibai",
+      "Nana Sahib"
+    ],
+    "summary": "Sepoys in Meerut rose against East India Company rule and marched to Delhi, sparking a widespread northern and central uprising. Its suppression led the British Crown to dissolve Company rule in 1858 and establish the British Raj."
+  },
+  {
+    "id": "dandi-march-1930",
+    "title": "The Salt March to Dandi",
+    "year": 1930,
+    "date_label": "12 March – 6 April 1930",
+    "type": "turning_point",
+    "location": "Dandi, Gujarat",
+    "lat": 20.8842,
+    "lon": 72.8114,
+    "polities": [
+      "British India"
+    ],
+    "key_figures": [
+      "Mahatma Gandhi",
+      "Sarojini Naidu",
+      "Abbas Tyabji"
+    ],
+    "summary": "Mahatma Gandhi led a 240-mile nonviolent march from Sabarmati Ashram to the Arabian Sea coast at Dandi to defy the British salt monopoly, igniting the nationwide Civil Disobedience Movement."
+  },
+  {
+    "id": "independence-1947",
+    "title": "Independence & Partition of India",
+    "year": 1947,
+    "date_label": "15 August 1947",
+    "type": "independence",
+    "location": "New Delhi",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "polities": [
+      "British India"
+    ],
+    "key_figures": [
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi",
+      "Muhammad Ali Jinnah",
+      "Lord Mountbatten"
+    ],
+    "summary": "After nearly two centuries of British rule, the Indian Independence Act ended the Raj and partitioned the subcontinent into the independent dominions of India and Pakistan amid massive displacement and celebration."
+  }
+]

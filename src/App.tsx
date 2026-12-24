@@ -14,14 +14,37 @@ import {
   normalizeYear,
   stepYear,
 } from './data/eras';
+import {
+  fetchFallbackDatasets,
+  fetchManifest,
+  fetchModernStates,
+  fetchShard,
+  findShardForYear,
+  mergeEvents,
+  mergePolities,
+  type AtlasManifest,
+} from './data/atlasLoader';
 import type { HistoricalEvent, PolityCollection, PolityProperties, Selection } from './types';
 
 const PLAYBACK_SPEEDS = [1, 2, 4] as const;
 
+function readInitialUrlState(): { year: number; selectId: string | null } {
+  if (typeof window === 'undefined') return { year: INITIAL_YEAR, selectId: null };
+  const params = new URLSearchParams(window.location.search);
+  const rawYear = params.get('year');
+  const parsed = rawYear !== null ? Number(rawYear) : NaN;
+  const year = Number.isFinite(parsed) ? normalizeYear(parsed) : INITIAL_YEAR;
+  const selectId = params.get('select');
+  return { year, selectId: selectId && selectId.trim() ? selectId.trim() : null };
+}
+
 export default function App() {
   const mapHandleRef = useRef<AtlasMapHandle | null>(null);
+  const initialUrl = useMemo(() => readInitialUrlState(), []);
+  const pendingSelectRef = useRef<string | null>(initialUrl.selectId);
+  const manifestRef = useRef<AtlasManifest | null>(null);
 
-  const [year, setYear] = useState<number>(INITIAL_YEAR);
+  const [year, setYear] = useState<number>(initialUrl.year);
   const [isPlaying, setIsPlaying] = useState(false);
   const [speedIndex, setSpeedIndex] = useState(1); // default 2x (comfortable pacing)
   const [showModernStates, setShowModernStates] = useState(false);
@@ -37,44 +60,107 @@ export default function App() {
 
   const speed = PLAYBACK_SPEEDS[speedIndex];
 
-  // Load static historical & reference GeoJSON datasets
+  // Progressively load era shards (initial era first, then background prefetch)
   useEffect(() => {
+    const controller = new AbortController();
     let cancelled = false;
+
     async function loadData() {
       try {
-        const base = import.meta.env.BASE_URL;
-        const [politiesRes, eventsRes, statesRes] = await Promise.all([
-          fetch(`${base}data/polities.geojson`),
-          fetch(`${base}data/events.json`),
-          fetch(`${base}data/india-states.geojson`),
-        ]);
-        if (!politiesRes.ok || !eventsRes.ok) {
-          throw new Error('Failed to load historical atlas datasets.');
-        }
-        const [politiesJson, eventsJson, statesJson] = await Promise.all([
-          politiesRes.json() as Promise<PolityCollection>,
-          eventsRes.json() as Promise<HistoricalEvent[]>,
-          statesRes.ok
-            ? (statesRes.json() as Promise<FeatureCollection>)
-            : Promise.resolve(null),
-        ]);
+        const manifest = await fetchManifest(controller.signal);
         if (cancelled) return;
-        setPolities(politiesJson);
-        setEvents(eventsJson);
-        setModernStates(statesJson);
-      } catch (err) {
-        if (!cancelled) {
-          setLoadError(err instanceof Error ? err.message : 'Unable to load atlas data.');
+        manifestRef.current = manifest;
+
+        if (!manifest || manifest.shards.length === 0) {
+          const fallback = await fetchFallbackDatasets(controller.signal);
+          if (cancelled) return;
+          setPolities(fallback.polities);
+          setEvents(fallback.events);
+          setLoading(false);
+          return;
         }
-      } finally {
-        if (!cancelled) setLoading(false);
+
+        const primaryShard = findShardForYear(manifest, initialUrl.year);
+        const initial = await fetchShard(primaryShard, controller.signal);
+        if (cancelled) return;
+        setPolities(initial.polities);
+        setEvents(initial.events);
+        setLoading(false);
+
+        // Prefetch remaining shards in the background for seamless timeline scrubbing
+        const remaining = manifest.shards.filter((s) => s.id !== primaryShard.id);
+        for (const shard of remaining) {
+          if (cancelled) break;
+          try {
+            const chunk = await fetchShard(shard, controller.signal);
+            if (cancelled) break;
+            setPolities((prev) => mergePolities(prev, chunk.polities));
+            setEvents((prev) => mergeEvents(prev, chunk.events));
+          } catch {
+            // Keep app responsive even if a background shard fails transiently
+          }
+        }
+      } catch (err) {
+        if (!cancelled && !controller.signal.aborted) {
+          setLoadError(err instanceof Error ? err.message : 'Unable to load atlas data.');
+          setLoading(false);
+        }
       }
     }
+
     loadData();
     return () => {
       cancelled = true;
+      controller.abort();
     };
-  }, []);
+  }, [initialUrl.year]);
+
+  // Lazy-load modern Indian state boundaries only when the user enables the toggle
+  useEffect(() => {
+    if (!showModernStates || modernStates) return;
+    const controller = new AbortController();
+    fetchModernStates(manifestRef.current, controller.signal)
+      .then((data) => {
+        if (data && !controller.signal.aborted) setModernStates(data);
+      })
+      .catch(() => {
+        // Non-fatal reference overlay
+      });
+    return () => controller.abort();
+  }, [showModernStates, modernStates]);
+
+  // Restore deep-linked selection (?select=id) once its shard finishes loading
+  useEffect(() => {
+    const targetId = pendingSelectRef.current;
+    if (!targetId) return;
+    const foundPolity = polities?.features.find((f) => f.properties.id === targetId);
+    if (foundPolity) {
+      pendingSelectRef.current = null;
+      setSelection({ kind: 'polity', data: foundPolity.properties });
+      setHasInteracted(true);
+      return;
+    }
+    const foundEvent = events.find((e) => e.id === targetId);
+    if (foundEvent) {
+      pendingSelectRef.current = null;
+      setSelection({ kind: 'event', data: foundEvent });
+      setHasInteracted(true);
+    }
+  }, [polities, events]);
+
+  // Sync deep-linkable URL state without polluting browser history stack
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const params = new URLSearchParams(window.location.search);
+    params.set('year', String(year));
+    if (selection) {
+      params.set('select', selection.data.id);
+    } else {
+      params.delete('select');
+    }
+    const nextUrl = `${window.location.pathname}?${params.toString()}${window.location.hash}`;
+    window.history.replaceState(null, '', nextUrl);
+  }, [year, selection]);
 
   // Active polities for the current year (for legend & keeping selected polity in sync)
   const activePolities = useMemo<PolityProperties[]>(() => {

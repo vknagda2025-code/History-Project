@@ -1,0 +1,2094 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "shard": "early-modern",
+    "timeline": [
+      1526,
+      1817
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "deccan-1500",
+        "polity_group": "deccan",
+        "name": "Deccan Sultanates",
+        "short_name": "Deccan Sultanates",
+        "era": "Early Modern",
+        "territory_type": "sultanate",
+        "start_year": 1500,
+        "end_year": 1565,
+        "color": "#3C7A72",
+        "border_color": "#234E49",
+        "capital": "Bijapur, Golconda & Ahmadnagar",
+        "ruler": "Adil Shahi, Qutb Shahi & Nizam Shahi Dynasties",
+        "peak_year": 1565,
+        "label_lon": 76.7,
+        "label_lat": 18.2,
+        "z_index": 2,
+        "summary": "Five successor kingdoms carved out of the Bahmani Sultanate—Ahmadnagar, Berar, Bidar, Bijapur, and Golconda. Though often rivals, they briefly united to defeat Vijayanagara at Talikota in 1565."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.9,
+              19.6
+            ],
+            [
+              72.9,
+              18.4
+            ],
+            [
+              73.3,
+              16.9
+            ],
+            [
+              73.7,
+              15.5
+            ],
+            [
+              74.2,
+              15.3
+            ],
+            [
+              75.2,
+              16
+            ],
+            [
+              76.9,
+              16.4
+            ],
+            [
+              78.8,
+              16.1
+            ],
+            [
+              80.6,
+              16.1
+            ],
+            [
+              82.2,
+              16.8
+            ],
+            [
+              83.1,
+              17.8
+            ],
+            [
+              81.8,
+              19
+            ],
+            [
+              80.3,
+              20.2
+            ],
+            [
+              78.5,
+              20.8
+            ],
+            [
+              76.5,
+              20.6
+            ],
+            [
+              74.5,
+              20.4
+            ],
+            [
+              72.9,
+              19.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "deccan-1566",
+        "polity_group": "deccan",
+        "name": "Deccan Sultanates",
+        "short_name": "Deccan Sultanates",
+        "era": "Mughal Era",
+        "territory_type": "sultanate",
+        "start_year": 1566,
+        "end_year": 1687,
+        "color": "#3C7A72",
+        "border_color": "#234E49",
+        "capital": "Bijapur & Golconda (Hyderabad)",
+        "ruler": "Ibrahim Adil Shah II & Muhammad Quli Qutb Shah",
+        "peak_year": 1610,
+        "label_lon": 77.6,
+        "label_lat": 16.4,
+        "z_index": 2,
+        "summary": "Following their victory at Talikota (1565), Bijapur and Golconda expanded southward across the Karnataka plateau and Andhra coast, presiding over a golden era of Deccani architecture and diamond commerce until conquered by Aurangzeb in 1686–1687."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1,
+              18.2
+            ],
+            [
+              73.4,
+              16.8
+            ],
+            [
+              73.8,
+              15.4
+            ],
+            [
+              74.6,
+              14.4
+            ],
+            [
+              76,
+              13.8
+            ],
+            [
+              77.5,
+              13
+            ],
+            [
+              79.2,
+              12.6
+            ],
+            [
+              80.2,
+              13
+            ],
+            [
+              80.1,
+              14.5
+            ],
+            [
+              81.1,
+              15.9
+            ],
+            [
+              82.3,
+              16.9
+            ],
+            [
+              83.3,
+              17.7
+            ],
+            [
+              82.4,
+              18.2
+            ],
+            [
+              80.8,
+              19.2
+            ],
+            [
+              78.8,
+              19.9
+            ],
+            [
+              76.5,
+              20.3
+            ],
+            [
+              74.4,
+              19.6
+            ],
+            [
+              73.1,
+              18.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "vijayanagara-1336",
+        "polity_group": "vijayanagara",
+        "name": "Vijayanagara Empire",
+        "short_name": "Vijayanagara",
+        "era": "Late Medieval & Early Modern",
+        "territory_type": "empire",
+        "start_year": 1336,
+        "end_year": 1565,
+        "color": "#C4952C",
+        "border_color": "#7F5D14",
+        "capital": "Vijayanagara (Hampi)",
+        "ruler": "Harihara I, Deva Raya II & Krishnadevaraya (1509–1529)",
+        "peak_year": 1525,
+        "label_lon": 77.2,
+        "label_lat": 13.4,
+        "z_index": 3,
+        "summary": "Founded by Harihara and Bukka in 1336, Vijayanagara became the dominant southern empire—renowned for its monumental capital at Hampi, thriving spice and diamond trade, Telugu and Kannada literature, and fortified frontier against the Deccan Sultanates."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.2,
+              14.8
+            ],
+            [
+              74.3,
+              14.3
+            ],
+            [
+              74.8,
+              12.9
+            ],
+            [
+              75.5,
+              11.7
+            ],
+            [
+              76.2,
+              10
+            ],
+            [
+              76.9,
+              8.5
+            ],
+            [
+              77.55,
+              8.08
+            ],
+            [
+              77.55,
+              8.08
+            ],
+            [
+              78.6,
+              8.9
+            ],
+            [
+              79.8,
+              10.3
+            ],
+            [
+              79.8,
+              11.9
+            ],
+            [
+              80.3,
+              13.1
+            ],
+            [
+              80.1,
+              14.5
+            ],
+            [
+              81.1,
+              15.9
+            ],
+            [
+              82.3,
+              16.9
+            ],
+            [
+              82.6,
+              17.2
+            ],
+            [
+              82,
+              16.8
+            ],
+            [
+              80.9,
+              16.2
+            ],
+            [
+              79.8,
+              16
+            ],
+            [
+              78.4,
+              16.2
+            ],
+            [
+              77,
+              16.5
+            ],
+            [
+              75.6,
+              16.2
+            ],
+            [
+              74.6,
+              15.6
+            ],
+            [
+              74.2,
+              14.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mughal-1526",
+        "polity_group": "mughal",
+        "name": "Mughal Empire",
+        "short_name": "Mughal Empire",
+        "era": "Early Mughal",
+        "territory_type": "empire",
+        "start_year": 1526,
+        "end_year": 1555,
+        "color": "#9E352B",
+        "border_color": "#641E17",
+        "capital": "Agra / Delhi",
+        "ruler": "Babur (1526–1530) & Humayun",
+        "peak_year": 1530,
+        "label_lon": 75.5,
+        "label_lat": 30.2,
+        "z_index": 3,
+        "summary": "Founded by Babur after defeating Ibrahim Lodi at Panipat in 1526, the early Mughal state controlled Kabul, Punjab, and the upper Gangetic plain—enduring a brief Sur dynasty interlude before Humayun's return in 1555."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              68.8,
+              34.4
+            ],
+            [
+              69.6,
+              32.4
+            ],
+            [
+              71.4,
+              30.6
+            ],
+            [
+              73.2,
+              28.8
+            ],
+            [
+              75.2,
+              27.2
+            ],
+            [
+              77.2,
+              26.2
+            ],
+            [
+              79.5,
+              25.2
+            ],
+            [
+              82.6,
+              24.8
+            ],
+            [
+              84.8,
+              25.6
+            ],
+            [
+              83,
+              27
+            ],
+            [
+              80.2,
+              28.8
+            ],
+            [
+              77.8,
+              30.8
+            ],
+            [
+              75.5,
+              32.6
+            ],
+            [
+              73.8,
+              34
+            ],
+            [
+              71.2,
+              34.6
+            ],
+            [
+              68.8,
+              34.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mughal-1556",
+        "polity_group": "mughal",
+        "name": "Mughal Empire",
+        "short_name": "Mughal Empire",
+        "era": "Mughal Zenith",
+        "territory_type": "empire",
+        "start_year": 1556,
+        "end_year": 1605,
+        "color": "#9E352B",
+        "border_color": "#641E17",
+        "capital": "Agra / Fatehpur Sikri / Lahore",
+        "ruler": "Akbar the Great (1556–1605)",
+        "peak_year": 1605,
+        "label_lon": 78.6,
+        "label_lat": 25.4,
+        "z_index": 3,
+        "summary": "Under Akbar, the empire expanded from Kabul and Kashmir to Gujarat, Malwa, and Bengal. Akbar institutionalized the mansabdari revenue system, forged alliances with Rajput houses, and promoted religious synthesis (sulh-i-kul)."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              66.8,
+              33.8
+            ],
+            [
+              66.2,
+              30.2
+            ],
+            [
+              66.4,
+              26.5
+            ],
+            [
+              67.2,
+              24.5
+            ],
+            [
+              68.2,
+              23.6
+            ],
+            [
+              69,
+              22.9
+            ],
+            [
+              68.9,
+              22.3
+            ],
+            [
+              70,
+              21
+            ],
+            [
+              71.5,
+              20.7
+            ],
+            [
+              72.2,
+              21.6
+            ],
+            [
+              72.6,
+              21.8
+            ],
+            [
+              72.8,
+              20.8
+            ],
+            [
+              72.8,
+              20.8
+            ],
+            [
+              74.5,
+              20.5
+            ],
+            [
+              77.5,
+              20.8
+            ],
+            [
+              80.8,
+              21.8
+            ],
+            [
+              84,
+              22.4
+            ],
+            [
+              86.4,
+              22.2
+            ],
+            [
+              88.2,
+              21.6
+            ],
+            [
+              89.4,
+              21.7
+            ],
+            [
+              90.7,
+              22
+            ],
+            [
+              91.8,
+              22.3
+            ],
+            [
+              92.2,
+              22.8
+            ],
+            [
+              91.8,
+              25.4
+            ],
+            [
+              89.4,
+              26.8
+            ],
+            [
+              86,
+              27.2
+            ],
+            [
+              82.4,
+              28.8
+            ],
+            [
+              79.5,
+              30.8
+            ],
+            [
+              77.4,
+              32.8
+            ],
+            [
+              75.4,
+              34.8
+            ],
+            [
+              72.8,
+              35.8
+            ],
+            [
+              69.5,
+              35
+            ],
+            [
+              66.8,
+              33.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mughal-1606",
+        "polity_group": "mughal",
+        "name": "Mughal Empire",
+        "short_name": "Mughal Empire",
+        "era": "Mughal Zenith",
+        "territory_type": "empire",
+        "start_year": 1606,
+        "end_year": 1680,
+        "color": "#9E352B",
+        "border_color": "#641E17",
+        "capital": "Agra / Shahjahanabad (Delhi)",
+        "ruler": "Jahangir (1605–1627) & Shah Jahan (1628–1658)",
+        "peak_year": 1658,
+        "label_lon": 78.6,
+        "label_lat": 24.8,
+        "z_index": 3,
+        "summary": "The classical apex of Mughal art, court culture, and architecture—culminating in Shah Jahan's Taj Mahal and Red Fort. Imperial authority pushed into Ahmadnagar and parts of the northern Deccan while dominating global textile trade."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              66.6,
+              33.8
+            ],
+            [
+              66.2,
+              30.2
+            ],
+            [
+              66.4,
+              26.6
+            ],
+            [
+              67.2,
+              24.5
+            ],
+            [
+              68.2,
+              23.6
+            ],
+            [
+              69,
+              22.9
+            ],
+            [
+              68.9,
+              22.3
+            ],
+            [
+              70,
+              21
+            ],
+            [
+              71.5,
+              20.7
+            ],
+            [
+              72.2,
+              21.6
+            ],
+            [
+              72.6,
+              21.8
+            ],
+            [
+              72.8,
+              20.8
+            ],
+            [
+              72.8,
+              20.8
+            ],
+            [
+              73,
+              19.6
+            ],
+            [
+              74.4,
+              19
+            ],
+            [
+              76.8,
+              19.2
+            ],
+            [
+              79.8,
+              19.6
+            ],
+            [
+              83,
+              20.4
+            ],
+            [
+              85.8,
+              21.2
+            ],
+            [
+              87,
+              21.5
+            ],
+            [
+              88.2,
+              21.6
+            ],
+            [
+              89.4,
+              21.7
+            ],
+            [
+              90.7,
+              22
+            ],
+            [
+              91.8,
+              22.3
+            ],
+            [
+              92.4,
+              22.6
+            ],
+            [
+              92.2,
+              25.4
+            ],
+            [
+              89.8,
+              26.8
+            ],
+            [
+              86,
+              27.2
+            ],
+            [
+              82.6,
+              28.8
+            ],
+            [
+              79.6,
+              30.8
+            ],
+            [
+              77.6,
+              32.8
+            ],
+            [
+              75.5,
+              34.8
+            ],
+            [
+              72.8,
+              35.8
+            ],
+            [
+              69.5,
+              35
+            ],
+            [
+              66.6,
+              33.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mughal-1681",
+        "polity_group": "mughal",
+        "name": "Mughal Empire",
+        "short_name": "Mughal Empire",
+        "era": "Late Classical Mughal",
+        "territory_type": "empire",
+        "start_year": 1681,
+        "end_year": 1707,
+        "color": "#9E352B",
+        "border_color": "#641E17",
+        "capital": "Delhi / Aurangabad",
+        "ruler": "Aurangzeb Alamgir (1658–1707)",
+        "peak_year": 1700,
+        "label_lon": 78.6,
+        "label_lat": 23.4,
+        "z_index": 3,
+        "summary": "At its greatest territorial extent, Aurangzeb's empire absorbed Bijapur (1686) and Golconda (1687), encompassing nearly the entire subcontinent. However, decades of costly Deccan campaigns against the Marathas strained imperial finances."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              66.6,
+              33.8
+            ],
+            [
+              66.2,
+              30.2
+            ],
+            [
+              66.4,
+              26.6
+            ],
+            [
+              67.2,
+              24.5
+            ],
+            [
+              68.2,
+              23.6
+            ],
+            [
+              69,
+              22.9
+            ],
+            [
+              68.9,
+              22.3
+            ],
+            [
+              70,
+              21
+            ],
+            [
+              71.5,
+              20.7
+            ],
+            [
+              72.2,
+              21.6
+            ],
+            [
+              72.6,
+              21.8
+            ],
+            [
+              72.8,
+              20.8
+            ],
+            [
+              72.8,
+              20.8
+            ],
+            [
+              73.8,
+              17.5
+            ],
+            [
+              74.4,
+              15.2
+            ],
+            [
+              75.6,
+              13.8
+            ],
+            [
+              76.6,
+              12.2
+            ],
+            [
+              78.2,
+              11.4
+            ],
+            [
+              79.8,
+              11.9
+            ],
+            [
+              80.3,
+              13.1
+            ],
+            [
+              80.1,
+              14.5
+            ],
+            [
+              81.1,
+              15.9
+            ],
+            [
+              82.3,
+              16.9
+            ],
+            [
+              83.3,
+              17.7
+            ],
+            [
+              83.3,
+              17.7
+            ],
+            [
+              84.8,
+              19.1
+            ],
+            [
+              86.4,
+              20.3
+            ],
+            [
+              87,
+              21.5
+            ],
+            [
+              88.2,
+              21.6
+            ],
+            [
+              89.4,
+              21.7
+            ],
+            [
+              90.7,
+              22
+            ],
+            [
+              91.8,
+              22.3
+            ],
+            [
+              92.4,
+              22.4
+            ],
+            [
+              92.2,
+              25.4
+            ],
+            [
+              89.8,
+              26.8
+            ],
+            [
+              86,
+              27.2
+            ],
+            [
+              82.6,
+              28.8
+            ],
+            [
+              79.6,
+              30.8
+            ],
+            [
+              77.6,
+              32.8
+            ],
+            [
+              75.5,
+              34.8
+            ],
+            [
+              72.8,
+              35.8
+            ],
+            [
+              69.5,
+              35
+            ],
+            [
+              66.6,
+              33.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mughal-1708",
+        "polity_group": "mughal",
+        "name": "Mughal Empire",
+        "short_name": "Mughal Empire",
+        "era": "Imperial Fragmentation",
+        "territory_type": "empire",
+        "start_year": 1708,
+        "end_year": 1760,
+        "color": "#9E352B",
+        "border_color": "#641E17",
+        "capital": "Delhi (Shahjahanabad)",
+        "ruler": "Bahadur Shah I to Alamgir II",
+        "peak_year": 1712,
+        "label_lon": 78.8,
+        "label_lat": 27.2,
+        "z_index": 3,
+        "summary": "Following Aurangzeb's death in 1707, succession wars and Nader Shah's 1739 invasion accelerated imperial collapse. Regional powers—the Marathas, Nizam of Hyderabad, Awadh, Bengal, and Sikhs—rose as de facto sovereign states."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.5,
+              31.4
+            ],
+            [
+              72.6,
+              28.4
+            ],
+            [
+              74.4,
+              26.8
+            ],
+            [
+              76.2,
+              25.6
+            ],
+            [
+              78.6,
+              25
+            ],
+            [
+              81.4,
+              24.4
+            ],
+            [
+              84.2,
+              24.4
+            ],
+            [
+              85.6,
+              26.4
+            ],
+            [
+              83,
+              27.8
+            ],
+            [
+              79.6,
+              29.8
+            ],
+            [
+              77,
+              31.5
+            ],
+            [
+              74.2,
+              32.8
+            ],
+            [
+              71.5,
+              31.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "british-1757",
+        "polity_group": "british",
+        "name": "British East India Company",
+        "short_name": "British EIC",
+        "era": "Company Expansion",
+        "territory_type": "colonial",
+        "start_year": 1757,
+        "end_year": 1798,
+        "color": "#456B8F",
+        "border_color": "#26425E",
+        "capital": "Calcutta (Fort William)",
+        "ruler": "Robert Clive, Warren Hastings & Lord Cornwallis",
+        "peak_year": 1792,
+        "label_lon": 87.2,
+        "label_lat": 24.4,
+        "z_index": 3,
+        "summary": "Following victories at Plassey (1757) and Buxar (1764), the East India Company transformed from a coastal merchant corporation into a territorial sovereign ruling Bengal, Bihar, and strategic coastal presidencies at Madras and Bombay."
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                83.4,
+                26.2
+              ],
+              [
+                84.2,
+                23.6
+              ],
+              [
+                86,
+                22.6
+              ],
+              [
+                87,
+                21.5
+              ],
+              [
+                88.2,
+                21.6
+              ],
+              [
+                89.4,
+                21.7
+              ],
+              [
+                90.7,
+                22
+              ],
+              [
+                91.8,
+                22.3
+              ],
+              [
+                91.8,
+                22.3
+              ],
+              [
+                91.4,
+                25.2
+              ],
+              [
+                89.4,
+                26.6
+              ],
+              [
+                86.4,
+                27
+              ],
+              [
+                83.4,
+                26.2
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                79.2,
+                13.6
+              ],
+              [
+                78.8,
+                12.2
+              ],
+              [
+                79.7,
+                11.4
+              ],
+              [
+                80.3,
+                12.8
+              ],
+              [
+                80.2,
+                14.2
+              ],
+              [
+                81.1,
+                15.8
+              ],
+              [
+                83.5,
+                16.9
+              ],
+              [
+                83.2,
+                17.6
+              ],
+              [
+                81.8,
+                16.5
+              ],
+              [
+                80.2,
+                14.6
+              ],
+              [
+                79.2,
+                13.6
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                72.5,
+                21.5
+              ],
+              [
+                72.7,
+                18.6
+              ],
+              [
+                73.4,
+                18.6
+              ],
+              [
+                73.2,
+                21.4
+              ],
+              [
+                72.5,
+                21.5
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "british-1799",
+        "polity_group": "british",
+        "name": "British East India Company",
+        "short_name": "British EIC",
+        "era": "Company Expansion",
+        "territory_type": "colonial",
+        "start_year": 1799,
+        "end_year": 1817,
+        "color": "#456B8F",
+        "border_color": "#26425E",
+        "capital": "Calcutta",
+        "ruler": "Richard Wellesley & Marquess of Hastings",
+        "peak_year": 1815,
+        "label_lon": 85.2,
+        "label_lat": 24.6,
+        "z_index": 3,
+        "summary": "After the fall of Tipu Sultan at Seringapatam (1799) and treaties of subsidiary alliance, Company control linked Bengal up the Gangetic Doab toward Delhi while sweeping down the Coromandel and Malabar coasts."
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                77.2,
+                29.8
+              ],
+              [
+                77.8,
+                27.6
+              ],
+              [
+                79.6,
+                26.2
+              ],
+              [
+                82,
+                24.6
+              ],
+              [
+                84.2,
+                22.8
+              ],
+              [
+                85,
+                20.6
+              ],
+              [
+                82.4,
+                18
+              ],
+              [
+                80.2,
+                16
+              ],
+              [
+                79.4,
+                14
+              ],
+              [
+                78.2,
+                12.4
+              ],
+              [
+                76.2,
+                12.6
+              ],
+              [
+                75.5,
+                11.7
+              ],
+              [
+                76.2,
+                10
+              ],
+              [
+                76.9,
+                8.5
+              ],
+              [
+                77.55,
+                8.08
+              ],
+              [
+                78.6,
+                8.9
+              ],
+              [
+                79.8,
+                10.3
+              ],
+              [
+                79.8,
+                11.9
+              ],
+              [
+                80.3,
+                13.1
+              ],
+              [
+                80.1,
+                14.5
+              ],
+              [
+                81.1,
+                15.9
+              ],
+              [
+                82.3,
+                16.9
+              ],
+              [
+                83.3,
+                17.7
+              ],
+              [
+                83.3,
+                17.7
+              ],
+              [
+                84.8,
+                19.1
+              ],
+              [
+                86.4,
+                20.3
+              ],
+              [
+                87,
+                21.5
+              ],
+              [
+                88.2,
+                21.6
+              ],
+              [
+                89.4,
+                21.7
+              ],
+              [
+                90.7,
+                22
+              ],
+              [
+                91.8,
+                22.3
+              ],
+              [
+                91.8,
+                22.3
+              ],
+              [
+                92,
+                25.4
+              ],
+              [
+                89.8,
+                26.6
+              ],
+              [
+                86.2,
+                27
+              ],
+              [
+                82.8,
+                27.6
+              ],
+              [
+                79.8,
+                29.2
+              ],
+              [
+                77.2,
+                29.8
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                72.4,
+                21.6
+              ],
+              [
+                72.7,
+                18.5
+              ],
+              [
+                73.6,
+                18.4
+              ],
+              [
+                73.4,
+                21.4
+              ],
+              [
+                72.4,
+                21.6
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "maratha-1674",
+        "polity_group": "maratha",
+        "name": "Maratha Confederacy",
+        "short_name": "Maratha Swarajya",
+        "era": "Rise of the Marathas",
+        "territory_type": "confederacy",
+        "start_year": 1674,
+        "end_year": 1719,
+        "color": "#D47324",
+        "border_color": "#8C420E",
+        "capital": "Raigad / Satara",
+        "ruler": "Chhatrapati Shivaji Maharaj, Sambhaji & Shahu I",
+        "peak_year": 1680,
+        "label_lon": 74.1,
+        "label_lat": 17.6,
+        "z_index": 4,
+        "summary": "Sparked by Shivaji Maharaj's coronation at Raigad in 1674, the Marathas carved a resilient mountain and coastal domain across the Sahyadris and Konkan—outlasting Aurangzeb's 27-year Deccan war."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8,
+              19.6
+            ],
+            [
+              72.8,
+              19
+            ],
+            [
+              73.1,
+              17.7
+            ],
+            [
+              73.5,
+              16.4
+            ],
+            [
+              73.8,
+              15.4
+            ],
+            [
+              73.8,
+              15.4
+            ],
+            [
+              74.2,
+              15.2
+            ],
+            [
+              74.8,
+              16
+            ],
+            [
+              75.2,
+              17.8
+            ],
+            [
+              74.8,
+              19.2
+            ],
+            [
+              73.8,
+              20
+            ],
+            [
+              72.8,
+              19.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "maratha-1720",
+        "polity_group": "maratha",
+        "name": "Maratha Confederacy",
+        "short_name": "Maratha Confederacy",
+        "era": "Maratha Zenith",
+        "territory_type": "confederacy",
+        "start_year": 1720,
+        "end_year": 1760,
+        "color": "#D47324",
+        "border_color": "#8C420E",
+        "capital": "Pune (Shaniwar Wada)",
+        "ruler": "Peshwa Baji Rao I & Balaji Baji Rao (Nana Saheb)",
+        "peak_year": 1758,
+        "label_lon": 76.2,
+        "label_lat": 21.8,
+        "z_index": 4,
+        "summary": "Under the Peshwas in Pune and allied houses (Scindia, Holkar, Gaekwad, Bhonsle), the Marathas became India's preeminent power—stretching from Tamil country and Odisha to Gujarat, Malwa, and the Indus frontier by 1758."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.5,
+              22.8
+            ],
+            [
+              71.5,
+              21
+            ],
+            [
+              72.2,
+              21.6
+            ],
+            [
+              72.6,
+              21.8
+            ],
+            [
+              72.8,
+              20.8
+            ],
+            [
+              72.8,
+              19
+            ],
+            [
+              73.1,
+              17.7
+            ],
+            [
+              73.5,
+              16.4
+            ],
+            [
+              73.8,
+              15.4
+            ],
+            [
+              73.8,
+              15.4
+            ],
+            [
+              74.6,
+              15
+            ],
+            [
+              75.4,
+              16.4
+            ],
+            [
+              76.2,
+              18.6
+            ],
+            [
+              78.2,
+              19.8
+            ],
+            [
+              80.8,
+              19.6
+            ],
+            [
+              83.2,
+              18.6
+            ],
+            [
+              84.8,
+              19.1
+            ],
+            [
+              86.4,
+              20.3
+            ],
+            [
+              87,
+              21.5
+            ],
+            [
+              87,
+              21.5
+            ],
+            [
+              86.2,
+              22.4
+            ],
+            [
+              83.2,
+              23.8
+            ],
+            [
+              80.6,
+              25
+            ],
+            [
+              79.2,
+              27
+            ],
+            [
+              78.4,
+              29.4
+            ],
+            [
+              76.4,
+              31.8
+            ],
+            [
+              74.5,
+              32
+            ],
+            [
+              75.8,
+              29.8
+            ],
+            [
+              74.6,
+              26.8
+            ],
+            [
+              73.2,
+              24.4
+            ],
+            [
+              71.5,
+              22.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "maratha-1761",
+        "polity_group": "maratha",
+        "name": "Maratha Confederacy",
+        "short_name": "Maratha Confederacy",
+        "era": "Confederacy & Anglo-Maratha Wars",
+        "territory_type": "confederacy",
+        "start_year": 1761,
+        "end_year": 1818,
+        "color": "#D47324",
+        "border_color": "#8C420E",
+        "capital": "Pune / Gwalior / Indore / Nagpur / Baroda",
+        "ruler": "Madhavrao I, Mahadji Scindia & Baji Rao II",
+        "peak_year": 1775,
+        "label_lon": 76.2,
+        "label_lat": 21.4,
+        "z_index": 4,
+        "summary": "After recovering from the Third Battle of Panipat (1761), a decentralized confederacy of Maratha houses dominated western and central India for half a century before succumbing to the East India Company in 1818."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              70.8,
+              22.2
+            ],
+            [
+              71.2,
+              21.4
+            ],
+            [
+              72.6,
+              21.8
+            ],
+            [
+              72.8,
+              20.8
+            ],
+            [
+              72.8,
+              19
+            ],
+            [
+              73.1,
+              17.7
+            ],
+            [
+              73.5,
+              16.4
+            ],
+            [
+              73.8,
+              15.4
+            ],
+            [
+              73.8,
+              15.4
+            ],
+            [
+              74.8,
+              15.8
+            ],
+            [
+              75.8,
+              17.8
+            ],
+            [
+              77.8,
+              19.6
+            ],
+            [
+              80.6,
+              19.6
+            ],
+            [
+              83.6,
+              19.6
+            ],
+            [
+              85.6,
+              21
+            ],
+            [
+              83.8,
+              22.4
+            ],
+            [
+              81.6,
+              24.4
+            ],
+            [
+              79.2,
+              26.2
+            ],
+            [
+              77.4,
+              26.8
+            ],
+            [
+              74.8,
+              25
+            ],
+            [
+              72.8,
+              23.8
+            ],
+            [
+              70.8,
+              22.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mughal-1761",
+        "polity_group": "mughal",
+        "name": "Mughal Empire (Residual)",
+        "short_name": "Mughal (Delhi)",
+        "era": "Twilight of the Mughals",
+        "territory_type": "empire",
+        "start_year": 1761,
+        "end_year": 1857,
+        "color": "#9E352B",
+        "border_color": "#641E17",
+        "capital": "Delhi (Red Fort)",
+        "ruler": "Shah Alam II, Akbar II & Bahadur Shah Zafar",
+        "peak_year": 1772,
+        "label_lon": 77.2,
+        "label_lat": 28.5,
+        "z_index": 5,
+        "summary": "Reduced to the environs of Delhi—first under Maratha protection and after 1803 as a British pensionary—the Mughal court retained immense symbolic legitimacy until the 1857 Rebellion ended the dynasty formally."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1,
+              29.5
+            ],
+            [
+              75.9,
+              28.5
+            ],
+            [
+              76.6,
+              27.5
+            ],
+            [
+              78.2,
+              27.4
+            ],
+            [
+              78.6,
+              28.4
+            ],
+            [
+              77.8,
+              29.6
+            ],
+            [
+              76.1,
+              29.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mewar-1509",
+        "polity_group": "mewar",
+        "name": "Kingdom of Mewar (Maharana Sanga Peak)",
+        "short_name": "Mewar",
+        "era": "Rajput Confederation",
+        "territory_type": "kingdom",
+        "start_year": 1509,
+        "end_year": 1528,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Chittorgarh",
+        "ruler": "Maharana Sanga (Sangram Singh, 1509–1528)",
+        "peak_year": 1520,
+        "label_lon": 75.05,
+        "label_lat": 25.35,
+        "z_index": 6,
+        "summary": "Ascending 24 May 1509 CE, Maharana Sanga held Ajmer, Parbatsar, Mandal, Phulia, Banera, Ranthambore, Khandar, Gagron, Chanderi, Sarangpur, Bhilsa, and Dholpur—capturing Malwa's Sultan Mahmud Khalji II at Gagron (1519 CE) and defeating Ibrahim Lodi before clashing with Babur at Khanwa (1527 CE).",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 347–374"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.72,
+              24.48
+            ],
+            [
+              73.02,
+              24.08
+            ],
+            [
+              74.15,
+              23.88
+            ],
+            [
+              75.35,
+              23.85
+            ],
+            [
+              76.75,
+              23.48
+            ],
+            [
+              77.95,
+              24.25
+            ],
+            [
+              78.15,
+              25.72
+            ],
+            [
+              77.78,
+              26.78
+            ],
+            [
+              76.68,
+              27.22
+            ],
+            [
+              75.08,
+              27.1
+            ],
+            [
+              73.85,
+              26.52
+            ],
+            [
+              72.92,
+              25.55
+            ],
+            [
+              72.72,
+              24.48
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mewar-1529",
+        "polity_group": "mewar",
+        "name": "Kingdom of Mewar (Crisis & Resistance)",
+        "short_name": "Mewar",
+        "era": "Sisodia Resistance",
+        "territory_type": "kingdom",
+        "start_year": 1529,
+        "end_year": 1585,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Chittorgarh (until 1568) · Udaipur & Kumbhalgarh",
+        "ruler": "Vikramaditya, Udai Singh II (1537–1572) & Maharana Pratap",
+        "peak_year": 1576,
+        "label_lon": 74.22,
+        "label_lat": 24.82,
+        "z_index": 6,
+        "summary": "After Bahadur Shah's sieges of Chittorgarh (1533, 1535 CE), Udai Singh II recovered Chittor at Mavli (1540 CE), founded Udaipur by Lake Pichola, and resisted Akbar until Chittorgarh (25 Feb 1568) and Ranthambore (21 Mar 1569) fell. Maharana Pratap fought Haldighati (June 1576) and launched his counter-offensive from Dewair (1582).",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 393–449"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.02,
+              24.18
+            ],
+            [
+              73.42,
+              23.95
+            ],
+            [
+              74.22,
+              23.9
+            ],
+            [
+              75.02,
+              24.15
+            ],
+            [
+              75.48,
+              24.75
+            ],
+            [
+              75.32,
+              25.38
+            ],
+            [
+              74.68,
+              25.72
+            ],
+            [
+              73.85,
+              25.65
+            ],
+            [
+              73.22,
+              25.18
+            ],
+            [
+              73.02,
+              24.18
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mewar-1586",
+        "polity_group": "mewar",
+        "name": "Kingdom of Mewar (Pratap Recovery & Amar Singh I)",
+        "short_name": "Mewar",
+        "era": "Chavand Resurgence",
+        "territory_type": "kingdom",
+        "start_year": 1586,
+        "end_year": 1614,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Chavand · Udaipur",
+        "ruler": "Maharana Pratap (until 1597) & Amar Singh I (1597–1620)",
+        "peak_year": 1590,
+        "label_lon": 74.08,
+        "label_lat": 24.65,
+        "z_index": 6,
+        "summary": "Following Jagannath Kachhwaha's withdrawal (1586 CE), Maharana Pratap ruled from Chavand and recovered nearly all of Mewar—except Chittorgarh and Mandalgarh—restoring suzerainty over Dungarpur and Banswara. Amar Singh I continued resistance against Salim, Parvez, Mahabat Khan, Abdullah Khan, and Khurram until the 1615 peace.",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 449, 460–495"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.02,
+              23.95
+            ],
+            [
+              73.55,
+              23.72
+            ],
+            [
+              74.22,
+              23.75
+            ],
+            [
+              74.55,
+              24.22
+            ],
+            [
+              74.62,
+              24.95
+            ],
+            [
+              74.38,
+              25.48
+            ],
+            [
+              73.68,
+              25.55
+            ],
+            [
+              73.12,
+              25.08
+            ],
+            [
+              73.02,
+              23.95
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mewar-1615",
+        "polity_group": "mewar",
+        "name": "Kingdom of Mewar (Post-Treaty Autonomy)",
+        "short_name": "Mewar",
+        "era": "Autonomous Kingdom",
+        "territory_type": "kingdom",
+        "start_year": 1615,
+        "end_year": 1817,
+        "color": "#5E7B3F",
+        "border_color": "#33471E",
+        "capital": "Udaipur",
+        "ruler": "Amar Singh I, Karan Singh, Raj Singh I & Amar Singh II",
+        "peak_year": 1615,
+        "label_lon": 74.45,
+        "label_lat": 24.85,
+        "z_index": 6,
+        "summary": "Under the Treaty of Gogunda (5 Feb 1615 CE) and Jahangir's farman (11 May 1615), Mewar recovered Chittorgarh (unrepaired), Sadri, Begun, Bagore, Phulia, and Kapasan, plus external jagir parganas (Ratlam, Banswara, Jiran, Neemuch, Arnod). Amar Singh II formalized the Solah (16) and Battis (32) hereditary thikanas.",
+        "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 20–22, 495–508"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.02,
+              23.82
+            ],
+            [
+              73.85,
+              23.72
+            ],
+            [
+              74.68,
+              23.48
+            ],
+            [
+              75.32,
+              24.05
+            ],
+            [
+              75.85,
+              24.75
+            ],
+            [
+              75.78,
+              25.48
+            ],
+            [
+              74.85,
+              25.68
+            ],
+            [
+              73.65,
+              25.52
+            ],
+            [
+              73.02,
+              24.95
+            ],
+            [
+              73.02,
+              23.82
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

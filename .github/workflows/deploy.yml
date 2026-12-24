@@ -30,6 +30,12 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Validate historical datasets
+        run: npm run data:validate
+
+      - name: Lint source code
+        run: npm run lint
+
       - name: Build static site
         run: npm run build
 

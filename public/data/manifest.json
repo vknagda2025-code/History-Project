@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T03:30:00.417Z",
+  "timeline": [
+    -1800,
+    1947
+  ],
+  "totals": {
+    "polities": 50,
+    "events": 48,
+    "polity_modules": [
+      "mewar.geojson",
+      "pan-india.geojson"
+    ],
+    "event_modules": [
+      "mewar.json",
+      "pan-india.json"
+    ],
+    "fallback_bytes": 149567
+  },
+  "sources": {
+    "ojha-udaipur-vol1": {
+      "title": "Udaipur Rajya ka Itihas — Part I",
+      "author": "Gaurishankar Hirachand Ojha",
+      "language": "Hindi",
+      "coverage": "Ancient Sibi/Medapata through Maharana Amar Singh I (1620 CE) + 1921 administrative snapshot",
+      "storage_role": "Raw PDFs, searchable OCR PDFs, and full plain-text extract archived offline / Google Drive",
+      "verified_extract": "Ojha_Udaipur_Rajya_Vol1_Territorial_Extract.json (38 records)"
+    },
+    "starter-placeholders": {
+      "title": "Bharatvarsha Starter Placeholder Geometries",
+      "author": "Project Maintainers",
+      "language": "English",
+      "coverage": "Pan-India overview (1800 BCE – 1947 CE)",
+      "storage_role": "Placeholder polygons pending digitization from vetted historical atlases (e.g., Schwartzberg, HGIS, OpenHistoricalMap)"
+    }
+  },
+  "reference_layers": {
+    "modern_states": "india-states.geojson"
+  },
+  "fallback": {
+    "polities": "polities.geojson",
+    "events": "events.json"
+  },
+  "shards": [
+    {
+      "id": "ancient",
+      "label": "Ancient India",
+      "start_year": -1800,
+      "end_year": 549,
+      "polities_file": "shards/ancient.polities.geojson",
+      "events_file": "shards/ancient.events.json",
+      "polity_count": 15,
+      "event_count": 11,
+      "bytes": 39416
+    },
+    {
+      "id": "medieval",
+      "label": "Early Medieval & Sultanates",
+      "start_year": 550,
+      "end_year": 1525,
+      "polities_file": "shards/medieval.polities.geojson",
+      "events_file": "shards/medieval.events.json",
+      "polity_count": 19,
+      "event_count": 15,
+      "bytes": 50917
+    },
+    {
+      "id": "early-modern",
+      "label": "Mughal & Maratha Era",
+      "start_year": 1526,
+      "end_year": 1817,
+      "polities_file": "shards/early-modern.polities.geojson",
+      "events_file": "shards/early-modern.events.json",
+      "polity_count": 18,
+      "event_count": 18,
+      "bytes": 57483
+    },
+    {
+      "id": "modern",
+      "label": "Company Rule & British Raj",
+      "start_year": 1818,
+      "end_year": 1947,
+      "polities_file": "shards/modern.polities.geojson",
+      "events_file": "shards/modern.events.json",
+      "polity_count": 5,
+      "event_count": 4,
+      "bytes": 17852
+    }
+  ]
+}
