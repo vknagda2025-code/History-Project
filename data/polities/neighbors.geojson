@@ -1,0 +1,398 @@
+{
+  "type": "FeatureCollection",
+  "name": "neighbors",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ctx-nanda-maurya-500bce",
+        "polity_group": "neighbor",
+        "name": "Magadha & Mauryan Sphere (Context)",
+        "short_name": "Maurya / Magadha",
+        "era": "Ancient Context",
+        "territory_type": "empire",
+        "start_year": -500,
+        "end_year": -185,
+        "color": "#9A332B",
+        "border_color": "#611A14",
+        "capital": "Pataliputra",
+        "ruler": "Nandas · Chandragupta Maurya · Ashoka",
+        "peak_year": -250,
+        "label_lon": 79.2,
+        "label_lat": 25.5,
+        "z_index": 1,
+        "summary": "Regional context layer: Eastern Gangetic empires whose western sphere brushed ancient Rajputana janapadas (Matsya, Sibi, Malava, Arjunayana)."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              58.0,
+              14.0
+            ],
+            [
+              89.0,
+              14.0
+            ],
+            [
+              89.0,
+              38.0
+            ],
+            [
+              58.0,
+              38.0
+            ],
+            [
+              58.0,
+              14.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ctx-indo-saka-kushan-184bce",
+        "polity_group": "neighbor",
+        "name": "Post-Mauryan Frontier (Shunga / Saka / Kushan)",
+        "short_name": "Saka / Kushan",
+        "era": "Post-Mauryan Context",
+        "territory_type": "empire",
+        "start_year": -184,
+        "end_year": 319,
+        "color": "#6D4C7D",
+        "border_color": "#41294D",
+        "capital": "Mathura · Ujjayini · Purushapura",
+        "ruler": "Indo-Greeks, Western Kshatrapas & Kushans",
+        "peak_year": 135,
+        "label_lon": 77.5,
+        "label_lat": 28.8,
+        "z_index": 1,
+        "summary": "Regional context layer: Surrounding northwestern and Malwa powers bordering the Sibi, Malava, and Yaudheya republics of ancient Rajputana."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              58.0,
+              14.0
+            ],
+            [
+              89.0,
+              14.0
+            ],
+            [
+              89.0,
+              38.0
+            ],
+            [
+              58.0,
+              38.0
+            ],
+            [
+              58.0,
+              14.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ctx-gupta-320",
+        "polity_group": "neighbor",
+        "name": "Gupta Empire (Context)",
+        "short_name": "Gupta Empire",
+        "era": "Classical Context",
+        "territory_type": "empire",
+        "start_year": 320,
+        "end_year": 550,
+        "color": "#C98C28",
+        "border_color": "#7F5410",
+        "capital": "Pataliputra & Ujjayini",
+        "ruler": "Samudragupta · Chandragupta II",
+        "peak_year": 400,
+        "label_lon": 79.0,
+        "label_lat": 25.0,
+        "z_index": 1,
+        "summary": "Regional context layer: Classical Gupta imperial supremacy across northern India, with Rajputana polities noted as tributary frontier states in the Allahabad Pillar inscription."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              58.0,
+              14.0
+            ],
+            [
+              89.0,
+              14.0
+            ],
+            [
+              89.0,
+              38.0
+            ],
+            [
+              58.0,
+              38.0
+            ],
+            [
+              58.0,
+              14.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ctx-harsha-pratihara-551",
+        "polity_group": "neighbor",
+        "name": "Gurjara-Pratihara & Northern Context",
+        "short_name": "Pratiharas",
+        "era": "Early Medieval Context",
+        "territory_type": "empire",
+        "start_year": 551,
+        "end_year": 1036,
+        "color": "#8C6D46",
+        "border_color": "#5C4226",
+        "capital": "Bhinmal · Ujjayini · Kannauj",
+        "ruler": "Harsha · Nagabhata · Mihira Bhoja",
+        "peak_year": 880,
+        "label_lon": 78.6,
+        "label_lat": 27.6,
+        "z_index": 1,
+        "summary": "Regional context layer: Surrounding imperial powers (Maitrakas, Harsha, Gurjara-Pratiharas) framing the rise of early Guhila, Chauhan, and Bhati lineages across Rajputana."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              58.0,
+              14.0
+            ],
+            [
+              89.0,
+              14.0
+            ],
+            [
+              89.0,
+              38.0
+            ],
+            [
+              58.0,
+              38.0
+            ],
+            [
+              58.0,
+              14.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ctx-sultanates-1037",
+        "polity_group": "neighbor",
+        "name": "Delhi, Malwa & Gujarat Sultanates (Context)",
+        "short_name": "Delhi / Malwa / Gujarat",
+        "era": "Sultanate Context",
+        "territory_type": "sultanate",
+        "start_year": 1037,
+        "end_year": 1525,
+        "color": "#55717E",
+        "border_color": "#2E434D",
+        "capital": "Delhi · Mandu · Ahmedabad",
+        "ruler": "Ghaznavids · Ghurids · Khaljis · Tughlaqs · Lodis",
+        "peak_year": 1330,
+        "label_lon": 77.9,
+        "label_lat": 28.6,
+        "z_index": 1,
+        "summary": "Regional context layer: Surrounding sultanates of Delhi, Malwa, and Gujarat whose campaigns shaped the frontiers of Mewar, Marwar, Hadoti, and Vagad."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              58.0,
+              14.0
+            ],
+            [
+              89.0,
+              14.0
+            ],
+            [
+              89.0,
+              38.0
+            ],
+            [
+              58.0,
+              38.0
+            ],
+            [
+              58.0,
+              14.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ctx-mughal-1526",
+        "polity_group": "neighbor",
+        "name": "Mughal Empire (Context)",
+        "short_name": "Mughal Empire",
+        "era": "Imperial Context",
+        "territory_type": "empire",
+        "start_year": 1526,
+        "end_year": 1756,
+        "color": "#7B4F5A",
+        "border_color": "#4A2B33",
+        "capital": "Agra · Delhi · Fatehpur Sikri",
+        "ruler": "Babur · Akbar · Jahangir · Shah Jahan · Aurangzeb",
+        "peak_year": 1605,
+        "label_lon": 79.0,
+        "label_lat": 27.9,
+        "z_index": 1,
+        "summary": "Regional context layer: Imperial Mughal subahs (Ajmer, Agra, Malwa, Gujarat) bordering and interacting with the Rajputana kingdoms."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              58.0,
+              14.0
+            ],
+            [
+              89.0,
+              14.0
+            ],
+            [
+              89.0,
+              38.0
+            ],
+            [
+              58.0,
+              38.0
+            ],
+            [
+              58.0,
+              14.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ctx-maratha-1757",
+        "polity_group": "neighbor",
+        "name": "Maratha & Company Transition (Context)",
+        "short_name": "Maratha / Company",
+        "era": "18th c. Context",
+        "territory_type": "confederacy",
+        "start_year": 1757,
+        "end_year": 1817,
+        "color": "#B9733D",
+        "border_color": "#6E3E18",
+        "capital": "Pune · Gwalior · Indore",
+        "ruler": "Scindia · Holkar · East India Company",
+        "peak_year": 1785,
+        "label_lon": 77.6,
+        "label_lat": 22.8,
+        "z_index": 1,
+        "summary": "Regional context layer: Maratha houses (Scindia, Holkar) and rising East India Company power surrounding Rajputana before the Treaties of 1818."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              58.0,
+              14.0
+            ],
+            [
+              89.0,
+              14.0
+            ],
+            [
+              89.0,
+              38.0
+            ],
+            [
+              58.0,
+              38.0
+            ],
+            [
+              58.0,
+              14.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ctx-british-raj-1818",
+        "polity_group": "neighbor",
+        "name": "British India & Rajputana Agency (Context)",
+        "short_name": "British India",
+        "era": "Colonial Context",
+        "territory_type": "colonial",
+        "start_year": 1818,
+        "end_year": 1949,
+        "color": "#6D7E8A",
+        "border_color": "#3E4C56",
+        "capital": "Calcutta · New Delhi · Ajmer (Agency)",
+        "ruler": "British Paramountcy / Dominion of India (1947–49)",
+        "peak_year": 1911,
+        "label_lon": 78.6,
+        "label_lat": 28.4,
+        "z_index": 1,
+        "summary": "Regional context layer: British provinces (incl. Ajmer-Merwara enclave) framing the princely states of Rajputana through Independence (1947) and integration into Rajasthan (1949)."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              58.0,
+              14.0
+            ],
+            [
+              89.0,
+              14.0
+            ],
+            [
+              89.0,
+              38.0
+            ],
+            [
+              58.0,
+              38.0
+            ],
+            [
+              58.0,
+              14.0
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

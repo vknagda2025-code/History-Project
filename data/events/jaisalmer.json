@@ -1,0 +1,20 @@
+[
+  {
+    "id": "jaisalmer-1156",
+    "title": "Founding of Jaisalmer Fort",
+    "year": 1156,
+    "date_label": "1156 CE",
+    "type": "founding",
+    "location": "Jaisalmer, Rajasthan",
+    "lat": 26.9124,
+    "lon": 70.9126,
+    "polities": [
+      "Kingdom of Jaisalmer (Bhati)"
+    ],
+    "key_figures": [
+      "Rawal Jaisal"
+    ],
+    "summary": "Rawal Jaisal moved the Bhati capital from Lodurva to the golden sandstone fortress on Trikuta Hill, overlooking the Thar trade routes.",
+    "source": "Starter entry (pending primary-source verification)"
+  }
+]

@@ -1,23 +1,23 @@
 import type { EraJump } from '../types';
 
-export const MIN_YEAR = -1800;
-export const MAX_YEAR = 1947;
-export const INITIAL_YEAR = -1800;
+export const MIN_YEAR = -500;
+export const MAX_YEAR = 1949;
+export const INITIAL_YEAR = 1520;
 
 export const ERA_JUMPS: EraJump[] = [
-  { id: 'vedic', label: 'Vedic', year: -1500, subtitle: 'Early Vedic & Late Harappan' },
-  { id: 'maurya', label: 'Maurya', year: -261, subtitle: 'Ashoka & Battle of Kalinga' },
-  { id: 'gupta', label: 'Gupta', year: 400, subtitle: 'Classical Golden Age' },
-  { id: 'chola', label: 'Chola', year: 1025, subtitle: 'Rajendra Chola Zenith' },
-  { id: 'mughal', label: 'Mughal', year: 1556, subtitle: 'Accession of Akbar' },
-  { id: 'maratha', label: 'Maratha', year: 1758, subtitle: 'Height of Peshwa Expansion' },
-  { id: 'british', label: 'Raj', year: 1858, subtitle: 'British Crown Rule Begins' },
-  { id: '1947', label: '1947', year: 1947, subtitle: 'Independence & Partition' },
+  { id: 'ancient', label: 'Sibi', year: -200, subtitle: 'Madhyamika (Nagari) Republic' },
+  { id: 'guhila', label: 'Guhila', year: 734, subtitle: 'Bapa Rawal & Chittorgarh' },
+  { id: 'kumbha', label: 'Kumbha', year: 1458, subtitle: 'Kumbhalgarh & Founding of Jodhpur' },
+  { id: 'sanga', label: 'Sanga', year: 1520, subtitle: 'Mewar Apex & Rajput Confederacy' },
+  { id: 'pratap', label: 'Pratap', year: 1576, subtitle: 'Battle of Haldighati' },
+  { id: 'treaty-1615', label: '1615', year: 1615, subtitle: 'Treaty of Gogunda & Restoration' },
+  { id: 'jaipur', label: 'Jaipur', year: 1727, subtitle: 'Sawai Jai Singh II Founds Jaipur' },
+  { id: '1949', label: '1949', year: 1949, subtitle: 'Integration of Greater Rajasthan' },
 ];
 
-export const TIMELINE_TICKS = [-1800, -1000, -322, 320, 750, 1206, 1526, 1947];
+export const TIMELINE_TICKS = [-500, 1, 566, 734, 1156, 1326, 1526, 1727, 1949];
 
-export const MOBILE_TIMELINE_TICKS = new Set([-1800, -322, 320, 1206, 1947]);
+export const MOBILE_TIMELINE_TICKS = new Set([-500, 566, 1156, 1526, 1949]);
 
 export function formatYear(year: number): string {
   if (year < 0) return `${Math.abs(year)} BCE`;
@@ -45,197 +45,137 @@ export function stepYear(year: number, delta: number): number {
 }
 
 export function getManualStepSize(year: number): number {
-  if (year < -600) return 25;
+  if (year < 550) return 20;
   if (year < 1200) return 10;
-  if (year < 1500) return 5;
+  if (year < 1450) return 5;
   return 1;
 }
 
 export function getPlaybackStep(year: number, speed: number): number {
-  if (year < -600) return 20 * speed;
-  if (year < 1200) return 12 * speed;
-  if (year < 1500) return 4 * speed;
+  if (year < 550) return 15 * speed;
+  if (year < 1200) return 10 * speed;
+  if (year < 1450) return 4 * speed;
   return 1 * speed;
 }
 
 export function isEventNearYear(eventYear: number, currentYear: number): boolean {
   const diff = Math.abs(eventYear - currentYear);
-  if (currentYear < -600) return diff <= 75;
-  if (currentYear < 1200) return diff <= 45;
-  if (currentYear < 1500) return diff <= 15;
-  return diff <= 3;
+  if (currentYear < 550) return diff <= 55;
+  if (currentYear < 1200) return diff <= 35;
+  if (currentYear < 1450) return diff <= 15;
+  return diff <= 4;
 }
 
 export function getPeriodLabel(year: number): { era: string; context: string } {
-  if (year < -1500) {
+  if (year < -150) {
     return {
-      era: 'Late Harappan Age',
-      context: 'Post-urban Indus & Gujarat settlements',
-    };
-  }
-  if (year < -1000) {
-    return {
-      era: 'Early Vedic Period',
-      context: 'Sapta Sindhu & Rigvedic tribes',
-    };
-  }
-  if (year < -600) {
-    return {
-      era: 'Later Vedic Age',
-      context: 'Kuru–Panchala & Gangetic kingdoms',
-    };
-  }
-  if (year < -322) {
-    return {
-      era: 'Mahajanapada Era',
-      context: 'Rise of Magadha, Buddhism & Jainism',
-    };
-  }
-  if (year <= -185) {
-    return {
-      era: 'Maurya Empire',
-      context: year <= -261 ? 'Age of Ashoka & Dhamma' : 'Chandragupta & Chanakya',
-    };
-  }
-  if (year < 30) {
-    return {
-      era: 'Post-Mauryan Era',
-      context: 'Shungas, Satavahanas & Sangam Tamil kingdoms',
+      era: 'Ancient Janapadas',
+      context: 'Sibi (Madhyamika), Matsya & early republics',
     };
   }
   if (year < 320) {
     return {
-      era: 'Silk Road & Classical South',
-      context: 'Kushan, Satavahana & Sangam ages',
+      era: 'Post-Mauryan Frontier',
+      context: 'Early republics & Western Kshatrapa borderlands',
     };
   }
-  if (year <= 550) {
+  if (year < 566) {
     return {
-      era: 'Gupta Golden Age',
-      context: 'Classical Sanskrit, science & Ajanta art',
+      era: 'Gupta & Classical Era',
+      context: 'Imperial frontier & early Aravalli polities',
     };
   }
-  if (year <= 749) {
+  if (year < 734) {
     return {
-      era: 'Harsha, Chalukyas & Pallavas',
-      context: 'Kannauj, Badami & Mamallapuram era',
+      era: 'Early Guhila Era',
+      context: 'Nagda, Samoli & Bhomat inscriptions',
     };
   }
-  if (year <= 1050) {
+  if (year < 1150) {
     return {
-      era: 'Tripartite & Chola Zenith',
-      context: 'Pratiharas, Palas, Rashtrakutas & Cholas',
+      era: 'Early Medieval Rajputana',
+      context: 'Guhilas of Mewar, Chauhans & Pratiharas',
     };
   }
-  if (year < 1206) {
+  if (year < 1303) {
     return {
-      era: 'Late Chola & Rajput Realms',
-      context: 'Maritime Cholas, Mewar & northern kingdoms',
+      era: 'Age of the Kingdoms',
+      context: 'Mewar, Jaisalmer, Amber, Vagad & Marwar',
     };
   }
-  if (year < 1336) {
+  if (year < 1326) {
     return {
-      era: 'Delhi Sultanate Era',
-      context: 'Mamluk, Khalji & early Tughlaq dynasties',
+      era: 'Khalji & Sonigara Chittor',
+      context: 'Alauddin Khalji, Khizr Khan & Maldeo Sonigara',
     };
   }
-  if (year < 1526) {
+  if (year < 1433) {
     return {
-      era: 'Vijayanagara & Sultanates',
-      context: 'Bahmani, Mewar (Rana Kumbha) & Lodi Delhi',
+      era: 'Sisodia Restoration',
+      context: 'Hammir, Kheta, Lakha, Mokal & Mandore',
     };
   }
-  if (year < 1556) {
+  if (year < 1509) {
     return {
-      era: 'Early Mughal Era',
-      context: 'Babur, Humayun & Rana Sanga’s Mewar',
+      era: 'Kumbha, Jodha & Bika',
+      context: 'Kumbhalgarh, Jodhpur, Bikaner & Sirohi',
     };
   }
-  if (year <= 1605) {
+  if (year < 1529) {
     return {
-      era: 'Mughal Zenith',
-      context: 'Akbar the Great & Maharana Pratap',
+      era: 'Maharana Sanga Peak',
+      context: 'Rajput confederacy & Battle of Khanwa',
     };
   }
-  if (year <= 1658) {
+  if (year < 1586) {
     return {
-      era: 'Classical Mughal Age',
-      context: 'Jahangir & Shah Jahan · Deccan contest',
+      era: 'Mewar Resistance',
+      context: 'Udai Singh II, Udaipur, Haldighati & Dewair',
     };
   }
-  if (year <= 1673) {
+  if (year < 1615) {
     return {
-      era: 'Late Mughal Expansion',
-      context: 'Early reign of Aurangzeb Alamgir',
+      era: 'Chavand & Amar Singh I',
+      context: 'Recovery of Mewar & Mughal campaigns',
     };
   }
-  if (year <= 1707) {
+  if (year < 1727) {
     return {
-      era: 'Mughal–Maratha Wars',
-      context: 'Imperial apex & rise of Swarajya',
+      era: 'Post-Treaty Rajputana',
+      context: 'Treaty of 1615, Kota creation & autonomous states',
     };
   }
-  if (year <= 1756) {
+  if (year < 1818) {
     return {
-      era: 'Rise of the Marathas',
-      context: 'Peshwa expansion & Mughal fragmentation',
-    };
-  }
-  if (year <= 1761) {
-    return {
-      era: 'Maratha Zenith & Plassey',
-      context: 'Subcontinental turning point',
-    };
-  }
-  if (year <= 1798) {
-    return {
-      era: 'Age of Transition',
-      context: 'Maratha Confederacy & Company foothold',
-    };
-  }
-  if (year <= 1817) {
-    return {
-      era: 'Company Expansion',
-      context: 'Anglo-Mysore & Anglo-Maratha wars',
-    };
-  }
-  if (year <= 1856) {
-    return {
-      era: 'Company Paramountcy',
-      context: 'East India Company supremacy',
-    };
-  }
-  if (year === 1857) {
-    return {
-      era: 'The Great Uprising',
-      context: 'Indian Rebellion of 1857',
-    };
-  }
-  if (year < 1930) {
-    return {
-      era: 'British Raj',
-      context: 'Crown rule & princely states',
+      era: 'Jaipur & 18th c. Shifts',
+      context: 'Sawai Jai Singh II & Maratha pressures',
     };
   }
   if (year < 1947) {
     return {
-      era: 'Independence Struggle',
-      context: 'Civil Disobedience & Quit India',
+      era: 'Rajputana Princely States',
+      context: 'Treaties of 1818 & British Rajputana Agency',
+    };
+  }
+  if (year < 1949) {
+    return {
+      era: 'Independence & Accession',
+      context: 'Phased unions leading to Rajasthan',
     };
   }
   return {
-    era: 'Independence & Partition',
-    context: 'End of the Raj · 15 August 1947',
+    era: 'Greater Rajasthan',
+    context: 'Rajputana states integrated · 30 March 1949',
   };
 }
 
 export const TERRITORY_TYPE_LABELS: Record<string, string> = {
   civilization: 'Civilization / Culture',
-  empire: 'Empire',
-  confederacy: 'Confederacy',
-  sultanate: 'Sultanate',
-  kingdom: 'Kingdom',
-  colonial: 'Colonial Rule',
+  empire: 'Context Empire',
+  confederacy: 'Context Confederacy',
+  sultanate: 'Context Sultanate',
+  kingdom: 'Rajputana Kingdom',
+  colonial: 'Colonial Context',
 };
 
 export const EVENT_TYPE_LABELS: Record<string, string> = {
@@ -244,5 +184,5 @@ export const EVENT_TYPE_LABELS: Record<string, string> = {
   founding: 'Founding / Milestone',
   uprising: 'Uprising',
   turning_point: 'Turning Point',
-  independence: 'Independence',
+  independence: 'Integration / Independence',
 };

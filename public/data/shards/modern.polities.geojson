@@ -4,491 +4,54 @@
     "shard": "modern",
     "timeline": [
       1818,
-      1947
+      1949
     ]
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "id": "british-1818",
-        "polity_group": "british",
-        "name": "British India (Company Rule)",
+        "id": "ctx-british-raj-1818",
+        "polity_group": "neighbor",
+        "name": "British India & Rajputana Agency (Context)",
         "short_name": "British India",
-        "era": "Company Paramountcy",
+        "era": "Colonial Context",
         "territory_type": "colonial",
         "start_year": 1818,
-        "end_year": 1857,
-        "color": "#456B8F",
-        "border_color": "#26425E",
-        "capital": "Calcutta",
-        "ruler": "Lord William Bentinck & Lord Dalhousie",
-        "peak_year": 1856,
-        "label_lon": 79.4,
-        "label_lat": 22.4,
-        "z_index": 2,
-        "summary": "Following the defeat of the Maratha Confederacy in 1818, the East India Company became paramount across India—annexing Sind (1843), Punjab (1849), and Awadh (1856) while maintaining treaty suzerainty over hundreds of princely states."
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              67.4,
-              26
-            ],
-            [
-              67.2,
-              24.4
-            ],
-            [
-              68.2,
-              23.6
-            ],
-            [
-              69,
-              22.9
-            ],
-            [
-              68.9,
-              22.3
-            ],
-            [
-              70,
-              21
-            ],
-            [
-              71.5,
-              20.7
-            ],
-            [
-              72.2,
-              21.6
-            ],
-            [
-              72.6,
-              21.8
-            ],
-            [
-              72.8,
-              20.8
-            ],
-            [
-              72.8,
-              20.8
-            ],
-            [
-              72.8,
-              19
-            ],
-            [
-              73.1,
-              17.7
-            ],
-            [
-              73.5,
-              16.4
-            ],
-            [
-              73.8,
-              15.4
-            ],
-            [
-              73.8,
-              15.4
-            ],
-            [
-              74.3,
-              14.3
-            ],
-            [
-              74.8,
-              12.9
-            ],
-            [
-              75.5,
-              11.7
-            ],
-            [
-              76.2,
-              10
-            ],
-            [
-              76.9,
-              8.5
-            ],
-            [
-              77.55,
-              8.08
-            ],
-            [
-              77.55,
-              8.08
-            ],
-            [
-              78.6,
-              8.9
-            ],
-            [
-              79.8,
-              10.3
-            ],
-            [
-              79.8,
-              11.9
-            ],
-            [
-              80.3,
-              13.1
-            ],
-            [
-              80.1,
-              14.5
-            ],
-            [
-              81.1,
-              15.9
-            ],
-            [
-              82.3,
-              16.9
-            ],
-            [
-              83.3,
-              17.7
-            ],
-            [
-              83.3,
-              17.7
-            ],
-            [
-              84.8,
-              19.1
-            ],
-            [
-              86.4,
-              20.3
-            ],
-            [
-              87,
-              21.5
-            ],
-            [
-              88.2,
-              21.6
-            ],
-            [
-              89.4,
-              21.7
-            ],
-            [
-              90.7,
-              22
-            ],
-            [
-              91.8,
-              22.3
-            ],
-            [
-              91.8,
-              22.3
-            ],
-            [
-              93.2,
-              22.4
-            ],
-            [
-              95.4,
-              25
-            ],
-            [
-              94,
-              27.2
-            ],
-            [
-              90.2,
-              26.8
-            ],
-            [
-              86.8,
-              27.2
-            ],
-            [
-              83.2,
-              28
-            ],
-            [
-              80,
-              30.2
-            ],
-            [
-              77.6,
-              32
-            ],
-            [
-              75.2,
-              34
-            ],
-            [
-              72,
-              33.4
-            ],
-            [
-              69.6,
-              30.2
-            ],
-            [
-              67.4,
-              26
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "id": "british-1858",
-        "polity_group": "british",
-        "name": "British Raj",
-        "short_name": "British Raj",
-        "era": "British Crown Rule",
-        "territory_type": "colonial",
-        "start_year": 1858,
-        "end_year": 1947,
-        "color": "#456B8F",
-        "border_color": "#26425E",
-        "capital": "Calcutta (until 1911) · New Delhi",
-        "ruler": "British Crown via Viceroys (Canning to Mountbatten)",
+        "end_year": 1949,
+        "color": "#6D7E8A",
+        "border_color": "#3E4C56",
+        "capital": "Calcutta · New Delhi · Ajmer (Agency)",
+        "ruler": "British Paramountcy / Dominion of India (1947–49)",
         "peak_year": 1911,
-        "label_lon": 78.9,
-        "label_lat": 22.2,
-        "z_index": 2,
-        "summary": "Established after the 1857 Rebellion, the British Raj placed direct provinces and over 560 princely states under the British Crown. This era saw railways, modern constitutionalism, and the mass independence movement culminating in Partition and freedom on 15 August 1947."
+        "label_lon": 78.6,
+        "label_lat": 28.4,
+        "z_index": 1,
+        "summary": "Regional context layer: British provinces (incl. Ajmer-Merwara enclave) framing the princely states of Rajputana through Independence (1947) and integration into Rajasthan (1949)."
       },
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              66.8,
-              25.4
+              58,
+              14
             ],
             [
-              67,
-              24.4
+              89,
+              14
             ],
             [
-              68.2,
-              23.6
+              89,
+              38
             ],
             [
-              69,
-              22.9
+              58,
+              38
             ],
             [
-              68.9,
-              22.3
-            ],
-            [
-              70,
-              21
-            ],
-            [
-              71.5,
-              20.7
-            ],
-            [
-              72.2,
-              21.6
-            ],
-            [
-              72.6,
-              21.8
-            ],
-            [
-              72.8,
-              20.8
-            ],
-            [
-              72.8,
-              20.8
-            ],
-            [
-              72.8,
-              19
-            ],
-            [
-              73.1,
-              17.7
-            ],
-            [
-              73.5,
-              16.4
-            ],
-            [
-              73.8,
-              15.4
-            ],
-            [
-              73.8,
-              15.4
-            ],
-            [
-              74.3,
-              14.3
-            ],
-            [
-              74.8,
-              12.9
-            ],
-            [
-              75.5,
-              11.7
-            ],
-            [
-              76.2,
-              10
-            ],
-            [
-              76.9,
-              8.5
-            ],
-            [
-              77.55,
-              8.08
-            ],
-            [
-              77.55,
-              8.08
-            ],
-            [
-              78.6,
-              8.9
-            ],
-            [
-              79.8,
-              10.3
-            ],
-            [
-              79.8,
-              11.9
-            ],
-            [
-              80.3,
-              13.1
-            ],
-            [
-              80.1,
-              14.5
-            ],
-            [
-              81.1,
-              15.9
-            ],
-            [
-              82.3,
-              16.9
-            ],
-            [
-              83.3,
-              17.7
-            ],
-            [
-              83.3,
-              17.7
-            ],
-            [
-              84.8,
-              19.1
-            ],
-            [
-              86.4,
-              20.3
-            ],
-            [
-              87,
-              21.5
-            ],
-            [
-              88.2,
-              21.6
-            ],
-            [
-              89.4,
-              21.7
-            ],
-            [
-              90.7,
-              22
-            ],
-            [
-              91.8,
-              22.3
-            ],
-            [
-              91.8,
-              22.3
-            ],
-            [
-              92.8,
-              21.8
-            ],
-            [
-              94.8,
-              23.6
-            ],
-            [
-              96.8,
-              26.2
-            ],
-            [
-              95.8,
-              28.2
-            ],
-            [
-              92.4,
-              27.6
-            ],
-            [
-              89.8,
-              27
-            ],
-            [
-              86.8,
-              27.4
-            ],
-            [
-              83.2,
-              28.2
-            ],
-            [
-              80.6,
-              31.2
-            ],
-            [
-              78.6,
-              35.2
-            ],
-            [
-              75.2,
-              36.2
-            ],
-            [
-              72.2,
-              34.8
-            ],
-            [
-              69.5,
-              32.8
-            ],
-            [
-              66.8,
-              29.8
-            ],
-            [
-              66.8,
-              25.4
+              58,
+              14
             ]
           ]
         ]
@@ -497,172 +60,412 @@
     {
       "type": "Feature",
       "properties": {
-        "id": "maratha-1761",
-        "polity_group": "maratha",
-        "name": "Maratha Confederacy",
-        "short_name": "Maratha Confederacy",
-        "era": "Confederacy & Anglo-Maratha Wars",
-        "territory_type": "confederacy",
-        "start_year": 1761,
-        "end_year": 1818,
-        "color": "#D47324",
-        "border_color": "#8C420E",
-        "capital": "Pune / Gwalior / Indore / Nagpur / Baroda",
-        "ruler": "Madhavrao I, Mahadji Scindia & Baji Rao II",
-        "peak_year": 1775,
-        "label_lon": 76.2,
-        "label_lat": 21.4,
-        "z_index": 4,
-        "summary": "After recovering from the Third Battle of Panipat (1761), a decentralized confederacy of Maratha houses dominated western and central India for half a century before succumbing to the East India Company in 1818."
+        "id": "vagad-1179",
+        "polity_group": "vagad",
+        "name": "Vagad (Dungarpur & Banswara Guhilas)",
+        "short_name": "Vagad",
+        "era": "Guhila Branch",
+        "territory_type": "kingdom",
+        "start_year": 1179,
+        "end_year": 1949,
+        "color": "#4F7B68",
+        "border_color": "#294A3B",
+        "capital": "Baroda · Dungarpur · Banswara",
+        "ruler": "Samantasimha line (Dungarpur, Banswara & Pratapgarh)",
+        "peak_year": 1520,
+        "label_lon": 74.05,
+        "label_lat": 23.58,
+        "z_index": 5,
+        "summary": "Cross-referenced in G. H. Ojha Vol. I: After leaving Mewar, Samantasimha founded the Guhila state of Vagad (Dungarpur), whose descendants annexed Arthuna and later split into Dungarpur and Banswara (c. 1527 CE).",
+        "source": "Starter placeholder + G. H. Ojha Vol. I cross-ref (pp. 87, 159, 208)"
       },
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              70.8,
-              22.2
+              73.35,
+              23.15
             ],
             [
-              71.2,
-              21.4
+              74,
+              22.95
             ],
             [
-              72.6,
-              21.8
+              74.8,
+              23.05
             ],
             [
-              72.8,
-              20.8
+              74.85,
+              23.75
             ],
             [
-              72.8,
-              19
+              74.35,
+              24
+            ],
+            [
+              73.4,
+              23.95
+            ],
+            [
+              73.35,
+              23.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sirohi-1425",
+        "polity_group": "sirohi",
+        "name": "Kingdom of Sirohi (Deora Chauhans)",
+        "short_name": "Sirohi",
+        "era": "Deora Chauhan",
+        "territory_type": "kingdom",
+        "start_year": 1425,
+        "end_year": 1949,
+        "color": "#8B7D5B",
+        "border_color": "#4F452E",
+        "capital": "Chandravati · Sirohi",
+        "ruler": "Rao Sainsmal, Rao Surtan & Maharaos of Sirohi",
+        "peak_year": 1583,
+        "label_lon": 72.85,
+        "label_lat": 24.82,
+        "z_index": 5,
+        "summary": "Starter placeholder: Deora Chauhans ruled the Mount Abu and southern Aravalli corridor from Sirohi (founded 1425 CE by Sainsmal), frequently contesting border tracts with Mewar, Marwar, and Gujarat.",
+        "source": "Starter placeholder (pending Ojha's Sirohi Rajya ka Itihas extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.25,
+              24.45
+            ],
+            [
+              72.65,
+              24.25
+            ],
+            [
+              73.15,
+              24.35
             ],
             [
               73.1,
-              17.7
+              25.2
             ],
             [
-              73.5,
-              16.4
+              72.3,
+              25.25
             ],
             [
-              73.8,
-              15.4
+              72.25,
+              24.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hadoti-1631",
+        "polity_group": "hadoti",
+        "name": "Hadoti (Bundi & Kota States)",
+        "short_name": "Bundi & Kota",
+        "era": "Twin Hada States",
+        "territory_type": "kingdom",
+        "start_year": 1631,
+        "end_year": 1949,
+        "color": "#3D7A74",
+        "border_color": "#1F4A46",
+        "capital": "Bundi · Kota",
+        "ruler": "Rao Madho Singh (Kota, 1631) · Maharaos of Bundi & Kota",
+        "peak_year": 1750,
+        "label_lon": 76.28,
+        "label_lat": 25.25,
+        "z_index": 5,
+        "summary": "Starter placeholder: Emperor Shah Jahan separated Kota from Bundi in 1631 CE for Madho Singh Hada. Both Hada states retained distinct traditions in architecture and miniature painting until joining Rajasthan in 1948.",
+        "source": "Starter placeholder (pending primary-source extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.35,
+              24.75
             ],
             [
-              73.8,
-              15.4
+              75.85,
+              24.45
             ],
             [
-              74.8,
-              15.8
+              76.95,
+              24.35
             ],
             [
-              75.8,
-              17.8
+              77.15,
+              25.2
             ],
             [
-              77.8,
-              19.6
+              76.45,
+              25.95
             ],
             [
-              80.6,
-              19.6
+              75.35,
+              25.85
             ],
             [
-              83.6,
-              19.6
+              75.35,
+              24.75
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jaipur-1727",
+        "polity_group": "jaipur",
+        "name": "Kingdom of Jaipur (Dhundhar)",
+        "short_name": "Jaipur",
+        "era": "Sawais of Jaipur",
+        "territory_type": "kingdom",
+        "start_year": 1727,
+        "end_year": 1949,
+        "color": "#C9932B",
+        "border_color": "#7B5310",
+        "capital": "Jaipur",
+        "ruler": "Sawai Jai Singh II (1699–1743) to Sawai Man Singh II",
+        "peak_year": 1740,
+        "label_lon": 75.85,
+        "label_lat": 26.9,
+        "z_index": 5,
+        "summary": "Starter placeholder: Founded by Sawai Jai Singh II in 1727 CE as a planned walled city and astronomical center (Jantar Mantar), Jaipur entered the Treaty of 1818 and merged into Greater Rajasthan in March 1949.",
+        "source": "Starter placeholder (pending primary-source extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.85,
+              26.1
             ],
             [
-              85.6,
-              21
+              75.95,
+              25.85
             ],
             [
-              83.8,
-              22.4
+              77.05,
+              26.05
             ],
             [
-              81.6,
-              24.4
+              77.15,
+              27.35
             ],
             [
-              79.2,
-              26.2
+              76.25,
+              28.05
             ],
             [
-              77.4,
-              26.8
+              74.95,
+              27.75
             ],
             [
-              74.8,
+              74.85,
+              26.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bikaner-1818",
+        "polity_group": "bikaner",
+        "name": "Bikaner State",
+        "short_name": "Bikaner",
+        "era": "Princely State",
+        "territory_type": "kingdom",
+        "start_year": 1818,
+        "end_year": 1949,
+        "color": "#7A4E78",
+        "border_color": "#462846",
+        "capital": "Bikaner",
+        "ruler": "Maharajas of Bikaner (Surat Singh to Sadul Singh)",
+        "peak_year": 1927,
+        "label_lon": 73.5,
+        "label_lat": 28.45,
+        "z_index": 5,
+        "summary": "Starter placeholder: Noted for modernization and the Gang Canal (1927) under Maharaja Ganga Singh; signed the Treaty of 1818 and merged into Greater Rajasthan in March 1949.",
+        "source": "Starter placeholder (pending primary-source extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.05,
+              27.55
+            ],
+            [
+              73.4,
+              27.45
+            ],
+            [
+              74.85,
+              27.55
+            ],
+            [
+              75.15,
+              28.95
+            ],
+            [
+              73.95,
+              29.95
+            ],
+            [
+              72.35,
+              29.25
+            ],
+            [
+              72.05,
+              27.55
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jaisalmer-1818",
+        "polity_group": "jaisalmer",
+        "name": "Jaisalmer State",
+        "short_name": "Jaisalmer",
+        "era": "Princely State",
+        "territory_type": "kingdom",
+        "start_year": 1818,
+        "end_year": 1949,
+        "color": "#C0885B",
+        "border_color": "#734A2A",
+        "capital": "Jaisalmer",
+        "ruler": "Maharawals of Jaisalmer (Mulraj II to Jawahar Singh)",
+        "peak_year": 1850,
+        "label_lon": 70.75,
+        "label_lat": 27.05,
+        "z_index": 5,
+        "summary": "Starter placeholder: Westernmost princely state of Rajputana along the Thar frontier; signed the Treaty of 1818 and integrated into Greater Rajasthan on 30 March 1949.",
+        "source": "Starter placeholder (pending primary-source extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              69.45,
+              26.55
+            ],
+            [
+              70.15,
+              26.05
+            ],
+            [
+              71.45,
+              26.15
+            ],
+            [
+              71.85,
+              27.35
+            ],
+            [
+              71.15,
+              28.15
+            ],
+            [
+              69.65,
+              27.85
+            ],
+            [
+              69.45,
+              26.55
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "marwar-1818",
+        "polity_group": "marwar",
+        "name": "Jodhpur State (Marwar)",
+        "short_name": "Marwar",
+        "era": "Princely State",
+        "territory_type": "kingdom",
+        "start_year": 1818,
+        "end_year": 1949,
+        "color": "#B85A3A",
+        "border_color": "#6E2E19",
+        "capital": "Jodhpur",
+        "ruler": "Maharajas of Jodhpur (Man Singh to Hanwant Singh)",
+        "peak_year": 1885,
+        "label_lon": 72.75,
+        "label_lat": 26.25,
+        "z_index": 5,
+        "summary": "Starter placeholder: Largest princely state in Rajputana by area after signing the Treaty of 1818 with the East India Company, integrating into Greater Rajasthan on 30 March 1949.",
+        "source": "Starter placeholder (pending primary-source extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              70.9,
+              25.05
+            ],
+            [
+              71.15,
+              24.75
+            ],
+            [
+              72.15,
+              24.65
+            ],
+            [
+              73.35,
               25
             ],
             [
-              72.8,
-              23.8
+              74.2,
+              25.85
             ],
             [
-              70.8,
-              22.2
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "id": "mughal-1761",
-        "polity_group": "mughal",
-        "name": "Mughal Empire (Residual)",
-        "short_name": "Mughal (Delhi)",
-        "era": "Twilight of the Mughals",
-        "territory_type": "empire",
-        "start_year": 1761,
-        "end_year": 1857,
-        "color": "#9E352B",
-        "border_color": "#641E17",
-        "capital": "Delhi (Red Fort)",
-        "ruler": "Shah Alam II, Akbar II & Bahadur Shah Zafar",
-        "peak_year": 1772,
-        "label_lon": 77.2,
-        "label_lat": 28.5,
-        "z_index": 5,
-        "summary": "Reduced to the environs of Delhi—first under Maratha protection and after 1803 as a British pensionary—the Mughal court retained immense symbolic legitimacy until the 1857 Rebellion ended the dynasty formally."
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              76.1,
-              29.5
+              74.35,
+              27.1
             ],
             [
-              75.9,
-              28.5
+              73.45,
+              27.65
             ],
             [
-              76.6,
-              27.5
+              71.95,
+              27.45
             ],
             [
-              78.2,
-              27.4
+              70.85,
+              26.55
             ],
             [
-              78.6,
-              28.4
-            ],
-            [
-              77.8,
-              29.6
-            ],
-            [
-              76.1,
-              29.5
+              70.9,
+              25.05
             ]
           ]
         ]
@@ -678,7 +481,7 @@
         "era": "Princely State (16 Zilas)",
         "territory_type": "kingdom",
         "start_year": 1818,
-        "end_year": 1947,
+        "end_year": 1949,
         "color": "#5E7B3F",
         "border_color": "#33471E",
         "capital": "Udaipur",
@@ -687,7 +490,7 @@
         "label_lon": 74.4,
         "label_lat": 24.78,
         "z_index": 6,
-        "summary": "Following the Treaty of 1818, Udaipur State spanned 12,691 sq mi (23°49'–25°28' N, 73°1'–75°49' E) across 16 zilas/parganas: Girwa, Chhoti Sadri, Kapasan, Chittor, Rashmi, Bhilwara, Sahada, Mandalgarh, Jahazpur, Rajnagar, Sayra, Kumbhalgarh, Magra, Bagore, Asind, and Kuakheda—excluding earlier detached tracts such as Nimbahera, Neemuch, Nandwas, Merwara, and Ghanerao.",
+        "summary": "Following the Treaty of 1818, Udaipur State spanned 12,691 sq mi (23°49'–25°28' N, 73°1'–75°49' E) across 16 zilas/parganas: Girwa, Chhoti Sadri, Kapasan, Chittor, Rashmi, Bhilwara, Sahada, Mandalgarh, Jahazpur, Rajnagar, Sayra, Kumbhalgarh, Magra, Bagore, Asind, and Kuakheda—until joining the United State of Rajasthan (1948–1949).",
         "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 1–5, 17–22"
       },
       "geometry": {

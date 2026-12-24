@@ -7,7 +7,7 @@ import type { StyleSpecification } from 'maplibre-gl';
  */
 export const PARCHMENT_STYLE: StyleSpecification = {
   version: 8,
-  name: 'Bharatvarsha Antique Parchment',
+  name: 'Rajputana Antique Parchment',
   glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
   sources: {
     ne2_shaded: {
@@ -258,9 +258,9 @@ export const PARCHMENT_STYLE: StyleSpecification = {
   ],
 };
 
-export const INDIA_INITIAL_CENTER: [number, number] = [79.2, 18.6];
-export const INDIA_INITIAL_ZOOM = 3.72;
-export const INDIA_MAX_BOUNDS: [[number, number], [number, number]] = [
-  [54.0, 1.0],
-  [108.0, 42.0],
+export const RAJPUTANA_INITIAL_CENTER: [number, number] = [74.0, 26.05];
+export const RAJPUTANA_INITIAL_ZOOM = 5.4;
+export const RAJPUTANA_MAX_BOUNDS: [[number, number], [number, number]] = [
+  [62.0, 17.5],
+  [85.5, 34.5],
 ];

@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "name": "amber-jaipur",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "amber-1150",
+        "polity_group": "jaipur",
+        "name": "Kingdom of Amber (Dhundhar)",
+        "short_name": "Amber",
+        "era": "Kachhwaha Dynasty",
+        "territory_type": "kingdom",
+        "start_year": 1150,
+        "end_year": 1726,
+        "color": "#C9932B",
+        "border_color": "#7B5310",
+        "capital": "Dausa · Amber",
+        "ruler": "Dulha Rai, Bharmal, Man Singh I & Mirza Raja Jai Singh",
+        "peak_year": 1600,
+        "label_lon": 75.85,
+        "label_lat": 26.95,
+        "z_index": 5,
+        "summary": "Starter placeholder: Kachhwaha Rajputs consolidated Dhundhar from Dausa and Amber; through alliance with Akbar (1562 CE), Amber commanders like Man Singh I and Jai Singh I became leading figures of the Mughal empire.",
+        "source": "Starter placeholder (pending primary-source extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.9,
+              26.2
+            ],
+            [
+              75.9,
+              25.9
+            ],
+            [
+              76.9,
+              26.2
+            ],
+            [
+              77.0,
+              27.3
+            ],
+            [
+              76.2,
+              27.9
+            ],
+            [
+              75.0,
+              27.6
+            ],
+            [
+              74.9,
+              26.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jaipur-1727",
+        "polity_group": "jaipur",
+        "name": "Kingdom of Jaipur (Dhundhar)",
+        "short_name": "Jaipur",
+        "era": "Sawais of Jaipur",
+        "territory_type": "kingdom",
+        "start_year": 1727,
+        "end_year": 1949,
+        "color": "#C9932B",
+        "border_color": "#7B5310",
+        "capital": "Jaipur",
+        "ruler": "Sawai Jai Singh II (1699–1743) to Sawai Man Singh II",
+        "peak_year": 1740,
+        "label_lon": 75.85,
+        "label_lat": 26.9,
+        "z_index": 5,
+        "summary": "Starter placeholder: Founded by Sawai Jai Singh II in 1727 CE as a planned walled city and astronomical center (Jantar Mantar), Jaipur entered the Treaty of 1818 and merged into Greater Rajasthan in March 1949.",
+        "source": "Starter placeholder (pending primary-source extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.85,
+              26.1
+            ],
+            [
+              75.95,
+              25.85
+            ],
+            [
+              77.05,
+              26.05
+            ],
+            [
+              77.15,
+              27.35
+            ],
+            [
+              76.25,
+              28.05
+            ],
+            [
+              74.95,
+              27.75
+            ],
+            [
+              74.85,
+              26.1
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

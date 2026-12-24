@@ -1,0 +1,45 @@
+[
+  {
+    "id": "jaipur-1727",
+    "title": "Founding of Jaipur City",
+    "year": 1727,
+    "date_label": "18 November 1727 CE",
+    "type": "founding",
+    "location": "Jaipur, Rajasthan",
+    "lat": 26.9124,
+    "lon": 75.7873,
+    "polities": [
+      "Kingdom of Jaipur (Dhundhar)"
+    ],
+    "key_figures": [
+      "Sawai Jai Singh II",
+      "Vidyadhar Bhattacharya"
+    ],
+    "summary": "Sawai Jai Singh II shifted the Kachhwaha capital from Amber onto the plains below, laying out India's famed grid-planned walled city of Jaipur and its Jantar Mantar observatory.",
+    "source": "Starter entry (pending primary-source verification)"
+  },
+  {
+    "id": "rajasthan-1949",
+    "title": "Formation of Greater Rajasthan",
+    "year": 1949,
+    "date_label": "30 March 1949 CE",
+    "type": "independence",
+    "location": "Jaipur, Rajasthan",
+    "lat": 26.9124,
+    "lon": 75.7873,
+    "polities": [
+      "Kingdom of Jaipur (Dhundhar)",
+      "Jodhpur State (Marwar)",
+      "Udaipur State (Mewar)",
+      "Bikaner State",
+      "Jaisalmer State"
+    ],
+    "key_figures": [
+      "Sardar Vallabhbhai Patel",
+      "Sawai Man Singh II",
+      "Maharana Bhupal Singh"
+    ],
+    "summary": "The major princely states of Rajputana integrated into Greater Rajasthan on 30 March 1949 (now celebrated as Rajasthan Day), with Jaipur designated as the state capital.",
+    "source": "Historical milestone (modern integration)"
+  }
+]

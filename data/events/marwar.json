@@ -1,0 +1,61 @@
+[
+  {
+    "id": "jodhpur-1459",
+    "title": "Founding of Jodhpur & Mehrangarh",
+    "year": 1459,
+    "date_label": "12 May 1459 CE",
+    "type": "founding",
+    "location": "Jodhpur, Rajasthan",
+    "lat": 26.2983,
+    "lon": 73.0189,
+    "polities": [
+      "Kingdom of Marwar (Jodhpur Zenith)"
+    ],
+    "key_figures": [
+      "Rao Jodha"
+    ],
+    "summary": "Rao Jodha shifted the Rathore capital from Mandore to the sandstone ridge of Chidia Tuk, laying the foundations of Mehrangarh Fort and Jodhpur.",
+    "source": "Starter entry (pending Ojha/Nainsi verification)"
+  },
+  {
+    "id": "sammel-1544",
+    "title": "Battle of Sammel (Giri-Sumel)",
+    "year": 1544,
+    "date_label": "January 1544 CE",
+    "type": "battle",
+    "location": "Giri-Sumel, Pali/Beawar region",
+    "lat": 26.15,
+    "lon": 74.16,
+    "polities": [
+      "Kingdom of Marwar (Jodhpur Zenith)",
+      "Sur Empire"
+    ],
+    "key_figures": [
+      "Rao Maldeo",
+      "Jaita",
+      "Kumpa",
+      "Sher Shah Sur"
+    ],
+    "summary": "Fierce clash between Sher Shah Sur and Rathore commanders Jaita and Kumpa defending Marwar, prompting Sher Shah's famous remark about risking an empire for a handful of millet.",
+    "source": "Starter entry (pending Ojha/Nainsi verification)"
+  },
+  {
+    "id": "auwa-1857",
+    "title": "Auwa Uprising of 1857",
+    "year": 1857,
+    "date_label": "September 1857 – January 1858",
+    "type": "uprising",
+    "location": "Auwa, Pali district",
+    "lat": 25.6761,
+    "lon": 73.7975,
+    "polities": [
+      "Jodhpur State (Marwar)",
+      "British Raj"
+    ],
+    "key_figures": [
+      "Thakur Kushal Singh of Auwa"
+    ],
+    "summary": "Led by Thakur Kushal Singh, Rajputana rebels defeated British and Jodhpur forces at Bithora and Chelawas during the 1857 uprising before Auwa fell in January 1858.",
+    "source": "Starter entry (pending primary-source verification)"
+  }
+]

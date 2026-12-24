@@ -147,8 +147,8 @@ export function MapControls({
           type="button"
           className="icon-btn"
           onClick={onResetView}
-          aria-label="Reset view to India"
-          title="Reset view to India"
+          aria-label="Reset view to Rajputana"
+          title="Reset view to Rajputana"
         >
           <RotateCcw size={14} />
         </button>

@@ -1,40 +1,36 @@
-# Bharatvarsha — Interactive Historical Atlas of India
+# Rajputana Atlas — Primary-Source Historical Atlas (500 BCE–1949 CE)
 
 ## Vision & Goal
-Build a **GeaCron-style interactive historical atlas for Indian history** — a fast, lightweight, mobile-friendly static web application that lets students, educators, and history enthusiasts scrub smoothly through centuries of South Asian geopolitics and explore how empires, confederacies, sultanates, presidencies, and princely states evolved over time.
+Rather than duplicating broad world/India map overlays already well served by [OldMapsOnline.org](https://www.oldmapsonline.org), **Rajputana Atlas** focuses deeply on **Rajputana**—built from primary historical sources (Ojha's state histories, *Muhnot Nainsi ri Khyat*, *Vir Vinod*, inscriptions, farmans, parganas, forts, and thikanas).
 
-Every interaction centers directly on the map: scrubbing time visibly shifts territorial frontiers, clicking any polity or event opens a concise cited dossier, modern state boundaries toggle lazily on demand, and every view is deep-linkable (`?year=1520&select=mewar-1509`).
+Surrounding imperial powers (Maurya, Gupta, Gurjara-Pratihara, Delhi/Malwa/Gujarat Sultanates, Mughal Empire, Marathas, and British India) appear as subtle, muted context washes so the Rajputana states stand out cleanly.
 
-## Current Scope (1800 BCE–1947 CE)
-- **Zero-key antique parchment basemap** rendered with MapLibre GL JS v6 over free OpenFreeMap vector tiles + Natural Earth shaded relief raster tiles, clipped cleanly beneath the `water` layer.
-- **Smooth timeline scrubber (1800 BCE–1947 CE)** with adaptive Play/Pause (`1×`, `2×`, `4×`), keyboard shortcuts (`Space`, `←`, `→`, `Esc`), era-jump buttons (**Vedic**, **Maurya**, **Gupta**, **Chola**, **Mughal**, **Maratha**, **Raj**, **1947**), and **URL deep-linking** (`?year=&select=`).
-- **Modular, source-backed data pipeline** (`data/` → `scripts/build-data.mjs` → `public/data/`):
-  - `data/polities/mewar.geojson` — **10 verified Mewar / Sibi / Guhila phases** from G. H. Ojha's *Udaipur Rajya ka Itihas — Part I*.
-  - `data/polities/pan-india.geojson` — **40 pan-India phases** (Late Harappan through British Raj).
-  - `data/events/mewar.json` — **21 Ojha-cited Mewar events** (Nagari, Samoli 646, Bapa Rawal 734, Bhutala 1227, Alauddin 1303, Hammir 1326, Bundi 1341, Zawar 1390, Sarangpur 1437, Kumbhalgarh 1458, Gagron 1519, Khanwa 1527, Second Saka 1535, Udaipur 1559, Chittor 1568, Ranthambore 1569, Haldighati 1576, Dewair 1582, Chavand 1585, Treaty & Farman of 1615).
-  - `data/events/pan-india.json` — **27 major pan-India events**.
-  - `data/sources.json` — centralized bibliography & archive references.
-- **Progressive era-sharded delivery**:
-  - `scripts/build-data.mjs` validates schema, closed geometry rings, bounds, unique IDs, and 0 timeline gaps, then emits `public/data/manifest.json` and 4 era shards (`ancient`, `medieval`, `early-modern`, `modern`) plus combined fallbacks.
-  - `src/data/atlasLoader.ts` loads only the active era shard first, quietly prefetches remaining shards in the background, lazy-loads `india-states.geojson` only when toggled ON, and supports `VITE_DATA_BASE_URL` for zero-code-change migration to Cloudflare R2 / external CDN.
-- **Slide-out cartographic info panel** displaying ruler, capital, span, key figures, summary, and source citations.
+## Current Scope (500 BCE–1949 CE)
+- **Viewport & Styling:** Centered on Rajputana (`74.0°E, 26.05°N`, zoom `5.4` desktop / `4.65` mobile, max zoom `12`), antique parchment basemap with zero paid API keys.
+- **Timeline:** `500 BCE` (Sibi / Madhyamika) through `1949 CE` (Greater Rajasthan integration, 30 March 1949), defaulting to **1520 CE** with Play/Pause (`1×`, `2×`, `4×`), keyboard shortcuts, deep-linkable URLs (`?year=1520&select=mewar-1509`), and Rajputana era jumps (**Sibi**, **Guhila**, **Kumbha**, **Sanga**, **Pratap**, **1615**, **Jaipur**, **1949**).
+- **Modular Data Pipeline (`data/` → `scripts/build-data.mjs` → `public/data/`):**
+  - `data/polities/mewar.geojson` & `data/events/mewar.json` — **10 phases & 21 events verified from G. H. Ojha, *Udaipur Rajya ka Itihas — Part I***.
+  - `data/polities/marwar.geojson` & `data/events/marwar.json` — starter module (Pali, Mandore, Jodhpur).
+  - `data/polities/amber-jaipur.geojson` & `data/events/amber-jaipur.json` — starter module (Amber, Jaipur, 1949 Rajasthan integration).
+  - `data/polities/hadoti.geojson` & `data/events/hadoti.json` — starter module (Bundi & Kota Hadas).
+  - `data/polities/bikaner.geojson` & `data/events/bikaner.json` — starter module (Jangladesh / Bikaner).
+  - `data/polities/jaisalmer.geojson` & `data/events/jaisalmer.json` — starter module (Bhatis of Jaisalmer).
+  - `data/polities/vagad-sirohi.geojson` & `data/events/vagad-sirohi.json` — starter module (Dungarpur, Banswara, Sirohi).
+  - `data/polities/neighbors.geojson` & `data/events/neighbors.json` — subtle surrounding context empires.
+  - `data/sources.json` — primary-source registry (`extracted_and_integrated` vs `planned`).
 
-## Architecture & Scaling
-See [DATA_GUIDE.md](./DATA_GUIDE.md) for the full storage strategy (Google Drive for raw PDFs/OCR archives vs Git for curated GeoJSON vs GitHub Pages / Cloudflare R2 + PMTiles for live serving).
-
-- **Frontend**: Vite 8 + React 19 + TypeScript + Vanilla CSS, split into cached `maplibre`, `react-vendor`, and `icons` chunks.
-- **CI/CD**: `.github/workflows/deploy.yml` runs `npm run data:validate`, `npm run lint`, and `npm run build` before deploying to GitHub Pages.
+## Storage & Scaling
+See [DATA_GUIDE.md](./DATA_GUIDE.md) for the Drive → Git → GitHub Pages / Cloudflare R2 + PMTiles architecture.
 
 ## Commands
 - `npm run dev` — start the Vite dev server
-- `npm run data:validate` — validate all modular files in `data/` without rebuilding outputs
-- `npm run data:build` — validate, merge, and generate `public/data/manifest.json`, shards, and fallbacks
+- `npm run data:validate` — validate modular datasets (0 errors, 0 timeline gaps)
+- `npm run data:build` — build `public/data/manifest.json`, 4 era shards, and fallbacks
 - `npm run lint` — run oxlint
-- `npm run build` — run `data:build`, type-check (`tsc -b`), and build `dist/`
-- `npm run preview` — preview the production build locally
+- `npm run build` — build data, type-check, and bundle `dist/`
 
-## Roadmap
-1. Add additional Rajputana, Deccan, Maratha, Sikh, Ahom, and coastal enclave modules under `data/polities/` & `data/events/`.
-2. Replace starter pan-India polygons with digitized historical boundaries (Schwartzberg / HGIS / OpenHistoricalMap) and higher temporal granularity.
-3. Add bilingual/Indic place-name toggles, historical trade routes, and campaign arrows.
-4. When total datasets pass ~20 MB, migrate compiled shards and `PMTiles` vector tiles to Cloudflare R2 via `VITE_DATA_BASE_URL`.
+## Next Primary-Source Milestones
+1. Extract Ojha's *Jodhpur Rajya ka Itihas* (`marwar`) and *Bikaner Rajya ka Itihas* (`bikaner`).
+2. Extract Ojha's *Sirohi Rajya ka Itihas* (`vagad-sirohi`) and *Udaipur Rajya ka Itihas — Part II* (1620–1921 CE).
+3. Add Alwar, Bharatpur, Dholpur, Karauli, Kishangarh, Jhalawar, Tonk, and Ajmer-Merwara modules.
+4. Refine starter polygons to exact pargana/tehsil boundaries with citation links per feature.

@@ -1,142 +1,5 @@
 [
   {
-    "id": "harappa-late-1800bce",
-    "title": "Late Harappan Transition",
-    "year": -1800,
-    "date_label": "c. 1800 BCE",
-    "type": "turning_point",
-    "location": "Harappa, Punjab",
-    "lat": 30.629,
-    "lon": 72.865,
-    "polities": [
-      "Late Harappan Culture"
-    ],
-    "key_figures": [
-      "Indus Urban & Post-Urban Communities"
-    ],
-    "summary": "Following shifts in monsoon patterns and river courses around 1900 BCE, great Indus cities gradually de-urbanized into regional Late Harappan farming settlements across Punjab, Haryana, and Gujarat (Cemetery H and Rangpur phases)."
-  },
-  {
-    "id": "dholavira-shift-1700bce",
-    "title": "Late Phase at Dholavira",
-    "year": -1700,
-    "date_label": "c. 1700 BCE",
-    "type": "turning_point",
-    "location": "Dholavira, Kutch (Gujarat)",
-    "lat": 23.8866,
-    "lon": 70.2121,
-    "polities": [
-      "Late Harappan Culture"
-    ],
-    "key_figures": [
-      "Kutch & Saurashtra Communities"
-    ],
-    "summary": "Once famous for monumental stone reservoirs and trade across the Arabian Sea, the southern Indus outpost at Dholavira shrank into smaller late-stage settlements as long-distance bronze trade declined."
-  },
-  {
-    "id": "rigveda-1500bce",
-    "title": "Composition of the Rigveda",
-    "year": -1500,
-    "date_label": "c. 1500 BCE",
-    "type": "turning_point",
-    "location": "Sapta Sindhu (Kurukshetra region)",
-    "lat": 29.9695,
-    "lon": 76.8783,
-    "polities": [
-      "Early Vedic Tribes"
-    ],
-    "key_figures": [
-      "Vedic Rishis (Visvamitra, Vasistha, Bharatas)"
-    ],
-    "summary": "Across the river valleys of Sapta Sindhu, pastoral-agrarian clans composed the earliest Sanskrit hymns of the Rigveda—preserved through extraordinary oral tradition and laying the foundations of classical Indian thought."
-  },
-  {
-    "id": "kuru-1000bce",
-    "title": "Rise of the Kuru Kingdom",
-    "year": -1000,
-    "date_label": "c. 1000 BCE",
-    "type": "founding",
-    "location": "Hastinapura, Uttar Pradesh",
-    "lat": 29.167,
-    "lon": 78.001,
-    "polities": [
-      "Later Vedic Kingdoms"
-    ],
-    "key_figures": [
-      "Kuru Lineage (Parikshit, Janamejaya)"
-    ],
-    "summary": "The Kuru realm emerged in the upper Gangetic plain as India's first state-level Vedic polity, codifying ritual texts, adopting iron tools, and clearing forests eastwards across the Doab."
-  },
-  {
-    "id": "mahavira-540bce",
-    "title": "Mahavira & Rise of Jainism",
-    "year": -540,
-    "date_label": "c. 540 BCE",
-    "type": "turning_point",
-    "location": "Vaishali, Bihar",
-    "lat": 25.99,
-    "lon": 85.13,
-    "polities": [
-      "Magadha & Mahajanapadas"
-    ],
-    "key_figures": [
-      "Vardhamana Mahavira"
-    ],
-    "summary": "Born near the Vajji republic of Vaishali, Vardhamana Mahavira revitalized Jain teachings centered on ahimsa (nonviolence), ascetic discipline, and ethical pluralism during India's vibrant Second Urbanization."
-  },
-  {
-    "id": "buddha-528bce",
-    "title": "Enlightenment of the Buddha",
-    "year": -528,
-    "date_label": "c. 528 BCE",
-    "type": "turning_point",
-    "location": "Bodh Gaya, Bihar",
-    "lat": 24.6961,
-    "lon": 84.9912,
-    "polities": [
-      "Magadha & Mahajanapadas"
-    ],
-    "key_figures": [
-      "Siddhartha Gautama (the Buddha)"
-    ],
-    "summary": "Under the Bodhi tree in Magadha, Siddhartha Gautama attained enlightenment, launching a philosophical and monastic movement that transformed South Asian art, ethics, trade, and diplomacy across Asia."
-  },
-  {
-    "id": "maurya-322bce",
-    "title": "Founding of the Maurya Empire",
-    "year": -322,
-    "date_label": "c. 322 BCE",
-    "type": "founding",
-    "location": "Pataliputra (Patna), Bihar",
-    "lat": 25.5941,
-    "lon": 85.1376,
-    "polities": [
-      "Maurya Empire"
-    ],
-    "key_figures": [
-      "Chandragupta Maurya",
-      "Chanakya (Kautilya)"
-    ],
-    "summary": "Guided by strategist Chanakya, Chandragupta Maurya overthrew the Nanda dynasty at Pataliputra and soon unified northern India and the Indus frontier into the subcontinent's first pan-Indian empire."
-  },
-  {
-    "id": "kalinga-261bce",
-    "title": "Battle of Kalinga",
-    "year": -261,
-    "date_label": "c. 261 BCE",
-    "type": "battle",
-    "location": "Dhauli, Odisha",
-    "lat": 20.1927,
-    "lon": 85.8396,
-    "polities": [
-      "Maurya Empire"
-    ],
-    "key_figures": [
-      "Emperor Ashoka"
-    ],
-    "summary": "Appalled by the immense bloodshed of his conquest of Kalinga, Emperor Ashoka embraced Buddhism and championed Dhamma—inscribing edicts of tolerance, welfare, and nonviolence on rocks and pillars across the empire."
-  },
-  {
     "id": "sibi-nagari-200bce",
     "title": "Sibi Republic at Madhyamika (Nagari)",
     "year": -200,
@@ -155,38 +18,41 @@
     "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 1, 54"
   },
   {
-    "id": "gupta-320",
-    "title": "Founding of the Gupta Empire",
-    "year": 320,
-    "date_label": "320 CE",
-    "type": "founding",
-    "location": "Pataliputra (Patna), Bihar",
-    "lat": 25.5941,
-    "lon": 85.1376,
+    "id": "samoli-646",
+    "title": "Samoli Inscription of Shiladitya",
+    "year": 646,
+    "date_label": "646 CE (VS 703)",
+    "type": "turning_point",
+    "location": "Samoli (Bhomat), Udaipur district",
+    "lat": 24.09,
+    "lon": 73.24,
     "polities": [
-      "Gupta Empire"
+      "Guhila Dynasty (Early Medapata)"
     ],
     "key_figures": [
-      "Chandragupta I",
-      "Samudragupta"
+      "Shiladitya (Shila)"
     ],
-    "summary": "Chandragupta I ushered in India's Classical Golden Age—an era of flourishing Sanskrit drama, temple architecture, decimal mathematics, astronomy, and maritime trade linking the subcontinent to Rome and Southeast Asia."
+    "summary": "Earliest securely dated Guhila inscription anchoring Ojha's chronology for the dynasty across the Bhomat Aravalli hills prior to the capture of Chittorgarh.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 96–105"
   },
   {
-    "id": "nalanda-427",
-    "title": "Rise of Nalanda Mahavihara",
-    "year": 427,
-    "date_label": "c. 427 CE",
-    "type": "turning_point",
-    "location": "Nalanda, Bihar",
-    "lat": 25.1357,
-    "lon": 85.4439,
+    "id": "bapa-rawal-734",
+    "title": "Bapa Rawal Captures Chittorgarh",
+    "year": 734,
+    "date_label": "c. 734 CE (abdicated 753 CE / VS 810)",
+    "type": "founding",
+    "location": "Chittorgarh Fort, Rajasthan",
+    "lat": 24.8879,
+    "lon": 74.6451,
     "polities": [
-      "Gupta Empire"
+      "Kingdom of Mewar (Guhila Dynasty)",
+      "Mori Dynasty"
     ],
     "key_figures": [
-      "Kumaragupta I"
+      "Kalabhoja (Bapa Rawal)",
+      "Man Mori"
     ],
-    "summary": "Patronized by Gupta rulers and later Harsha and the Palas, Nalanda grew into one of the ancient world's great residential universities—attracting scholars from China, Korea, Tibet, and Central Asia."
+    "summary": "Identified by Ojha with Kalabhoja, Bapa Rawal captured Chitrakut (Chittorgarh) from Man Mori and established Guhila sovereignty centered on Nagda and Eklingji.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 45, 100–107"
   }
 ]

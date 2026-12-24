@@ -1,0 +1,60 @@
+[
+  {
+    "id": "tarain-1191",
+    "title": "First Battle of Tarain",
+    "year": 1191,
+    "date_label": "1191 CE",
+    "type": "battle",
+    "location": "Taraori, Haryana (Chauhan frontier)",
+    "lat": 29.8058,
+    "lon": 76.9325,
+    "polities": [
+      "Delhi, Malwa & Gujarat Sultanates (Context)"
+    ],
+    "key_figures": [
+      "Prithviraj Chauhan (Ajmer)",
+      "Muhammad of Ghor"
+    ],
+    "summary": "Prithviraj Chauhan of Ajmer defeated Muhammad of Ghor at Tarain; his defeat the following year (1192) transformed Ajmer and Rajputana's northern frontier.",
+    "source": "Context event"
+  },
+  {
+    "id": "panipat-1526",
+    "title": "First Battle of Panipat",
+    "year": 1526,
+    "date_label": "21 April 1526",
+    "type": "battle",
+    "location": "Panipat, Haryana",
+    "lat": 29.3909,
+    "lon": 76.9635,
+    "polities": [
+      "Mughal Empire (Context)"
+    ],
+    "key_figures": [
+      "Babur",
+      "Ibrahim Lodi"
+    ],
+    "summary": "Babur ended the Lodi Sultanate and established Mughal power at Delhi/Agra, setting the stage for the clash with Rana Sanga at Khanwa (1527).",
+    "source": "Context event"
+  },
+  {
+    "id": "independence-1947",
+    "title": "Independence & Partition",
+    "year": 1947,
+    "date_label": "15 August 1947",
+    "type": "independence",
+    "location": "New Delhi",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "polities": [
+      "British India & Rajputana Agency (Context)"
+    ],
+    "key_figures": [
+      "Jawaharlal Nehru",
+      "Sardar Vallabhbhai Patel",
+      "Lord Mountbatten"
+    ],
+    "summary": "End of British paramountcy set in motion the accession and phased integration of the princely states of Rajputana into Rajasthan (1948–1949).",
+    "source": "Context event"
+  }
+]

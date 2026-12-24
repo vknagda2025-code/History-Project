@@ -1,0 +1,118 @@
+{
+  "type": "FeatureCollection",
+  "name": "vagad-sirohi",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "vagad-1179",
+        "polity_group": "vagad",
+        "name": "Vagad (Dungarpur & Banswara Guhilas)",
+        "short_name": "Vagad",
+        "era": "Guhila Branch",
+        "territory_type": "kingdom",
+        "start_year": 1179,
+        "end_year": 1949,
+        "color": "#4F7B68",
+        "border_color": "#294A3B",
+        "capital": "Baroda · Dungarpur · Banswara",
+        "ruler": "Samantasimha line (Dungarpur, Banswara & Pratapgarh)",
+        "peak_year": 1520,
+        "label_lon": 74.05,
+        "label_lat": 23.58,
+        "z_index": 5,
+        "summary": "Cross-referenced in G. H. Ojha Vol. I: After leaving Mewar, Samantasimha founded the Guhila state of Vagad (Dungarpur), whose descendants annexed Arthuna and later split into Dungarpur and Banswara (c. 1527 CE).",
+        "source": "Starter placeholder + G. H. Ojha Vol. I cross-ref (pp. 87, 159, 208)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.35,
+              23.15
+            ],
+            [
+              74.0,
+              22.95
+            ],
+            [
+              74.8,
+              23.05
+            ],
+            [
+              74.85,
+              23.75
+            ],
+            [
+              74.35,
+              24.0
+            ],
+            [
+              73.4,
+              23.95
+            ],
+            [
+              73.35,
+              23.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sirohi-1425",
+        "polity_group": "sirohi",
+        "name": "Kingdom of Sirohi (Deora Chauhans)",
+        "short_name": "Sirohi",
+        "era": "Deora Chauhan",
+        "territory_type": "kingdom",
+        "start_year": 1425,
+        "end_year": 1949,
+        "color": "#8B7D5B",
+        "border_color": "#4F452E",
+        "capital": "Chandravati · Sirohi",
+        "ruler": "Rao Sainsmal, Rao Surtan & Maharaos of Sirohi",
+        "peak_year": 1583,
+        "label_lon": 72.85,
+        "label_lat": 24.82,
+        "z_index": 5,
+        "summary": "Starter placeholder: Deora Chauhans ruled the Mount Abu and southern Aravalli corridor from Sirohi (founded 1425 CE by Sainsmal), frequently contesting border tracts with Mewar, Marwar, and Gujarat.",
+        "source": "Starter placeholder (pending Ojha's Sirohi Rajya ka Itihas extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.25,
+              24.45
+            ],
+            [
+              72.65,
+              24.25
+            ],
+            [
+              73.15,
+              24.35
+            ],
+            [
+              73.1,
+              25.2
+            ],
+            [
+              72.3,
+              25.25
+            ],
+            [
+              72.25,
+              24.45
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

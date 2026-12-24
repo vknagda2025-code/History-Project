@@ -1,142 +1,5 @@
 [
   {
-    "id": "harappa-late-1800bce",
-    "title": "Late Harappan Transition",
-    "year": -1800,
-    "date_label": "c. 1800 BCE",
-    "type": "turning_point",
-    "location": "Harappa, Punjab",
-    "lat": 30.629,
-    "lon": 72.865,
-    "polities": [
-      "Late Harappan Culture"
-    ],
-    "key_figures": [
-      "Indus Urban & Post-Urban Communities"
-    ],
-    "summary": "Following shifts in monsoon patterns and river courses around 1900 BCE, great Indus cities gradually de-urbanized into regional Late Harappan farming settlements across Punjab, Haryana, and Gujarat (Cemetery H and Rangpur phases)."
-  },
-  {
-    "id": "dholavira-shift-1700bce",
-    "title": "Late Phase at Dholavira",
-    "year": -1700,
-    "date_label": "c. 1700 BCE",
-    "type": "turning_point",
-    "location": "Dholavira, Kutch (Gujarat)",
-    "lat": 23.8866,
-    "lon": 70.2121,
-    "polities": [
-      "Late Harappan Culture"
-    ],
-    "key_figures": [
-      "Kutch & Saurashtra Communities"
-    ],
-    "summary": "Once famous for monumental stone reservoirs and trade across the Arabian Sea, the southern Indus outpost at Dholavira shrank into smaller late-stage settlements as long-distance bronze trade declined."
-  },
-  {
-    "id": "rigveda-1500bce",
-    "title": "Composition of the Rigveda",
-    "year": -1500,
-    "date_label": "c. 1500 BCE",
-    "type": "turning_point",
-    "location": "Sapta Sindhu (Kurukshetra region)",
-    "lat": 29.9695,
-    "lon": 76.8783,
-    "polities": [
-      "Early Vedic Tribes"
-    ],
-    "key_figures": [
-      "Vedic Rishis (Visvamitra, Vasistha, Bharatas)"
-    ],
-    "summary": "Across the river valleys of Sapta Sindhu, pastoral-agrarian clans composed the earliest Sanskrit hymns of the Rigveda—preserved through extraordinary oral tradition and laying the foundations of classical Indian thought."
-  },
-  {
-    "id": "kuru-1000bce",
-    "title": "Rise of the Kuru Kingdom",
-    "year": -1000,
-    "date_label": "c. 1000 BCE",
-    "type": "founding",
-    "location": "Hastinapura, Uttar Pradesh",
-    "lat": 29.167,
-    "lon": 78.001,
-    "polities": [
-      "Later Vedic Kingdoms"
-    ],
-    "key_figures": [
-      "Kuru Lineage (Parikshit, Janamejaya)"
-    ],
-    "summary": "The Kuru realm emerged in the upper Gangetic plain as India's first state-level Vedic polity, codifying ritual texts, adopting iron tools, and clearing forests eastwards across the Doab."
-  },
-  {
-    "id": "mahavira-540bce",
-    "title": "Mahavira & Rise of Jainism",
-    "year": -540,
-    "date_label": "c. 540 BCE",
-    "type": "turning_point",
-    "location": "Vaishali, Bihar",
-    "lat": 25.99,
-    "lon": 85.13,
-    "polities": [
-      "Magadha & Mahajanapadas"
-    ],
-    "key_figures": [
-      "Vardhamana Mahavira"
-    ],
-    "summary": "Born near the Vajji republic of Vaishali, Vardhamana Mahavira revitalized Jain teachings centered on ahimsa (nonviolence), ascetic discipline, and ethical pluralism during India's vibrant Second Urbanization."
-  },
-  {
-    "id": "buddha-528bce",
-    "title": "Enlightenment of the Buddha",
-    "year": -528,
-    "date_label": "c. 528 BCE",
-    "type": "turning_point",
-    "location": "Bodh Gaya, Bihar",
-    "lat": 24.6961,
-    "lon": 84.9912,
-    "polities": [
-      "Magadha & Mahajanapadas"
-    ],
-    "key_figures": [
-      "Siddhartha Gautama (the Buddha)"
-    ],
-    "summary": "Under the Bodhi tree in Magadha, Siddhartha Gautama attained enlightenment, launching a philosophical and monastic movement that transformed South Asian art, ethics, trade, and diplomacy across Asia."
-  },
-  {
-    "id": "maurya-322bce",
-    "title": "Founding of the Maurya Empire",
-    "year": -322,
-    "date_label": "c. 322 BCE",
-    "type": "founding",
-    "location": "Pataliputra (Patna), Bihar",
-    "lat": 25.5941,
-    "lon": 85.1376,
-    "polities": [
-      "Maurya Empire"
-    ],
-    "key_figures": [
-      "Chandragupta Maurya",
-      "Chanakya (Kautilya)"
-    ],
-    "summary": "Guided by strategist Chanakya, Chandragupta Maurya overthrew the Nanda dynasty at Pataliputra and soon unified northern India and the Indus frontier into the subcontinent's first pan-Indian empire."
-  },
-  {
-    "id": "kalinga-261bce",
-    "title": "Battle of Kalinga",
-    "year": -261,
-    "date_label": "c. 261 BCE",
-    "type": "battle",
-    "location": "Dhauli, Odisha",
-    "lat": 20.1927,
-    "lon": 85.8396,
-    "polities": [
-      "Maurya Empire"
-    ],
-    "key_figures": [
-      "Emperor Ashoka"
-    ],
-    "summary": "Appalled by the immense bloodshed of his conquest of Kalinga, Emperor Ashoka embraced Buddhism and championed Dhamma—inscribing edicts of tolerance, welfare, and nonviolence on rocks and pillars across the empire."
-  },
-  {
     "id": "sibi-nagari-200bce",
     "title": "Sibi Republic at Madhyamika (Nagari)",
     "year": -200,
@@ -153,41 +16,6 @@
     ],
     "summary": "Ancient Sibi republic minted Brahmi coins at Madhyamika (modern Nagari) by the Berach River, later attacked by Yavanas (Indo-Greeks) as referenced in Patanjali's Mahabhashya.",
     "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 1, 54"
-  },
-  {
-    "id": "gupta-320",
-    "title": "Founding of the Gupta Empire",
-    "year": 320,
-    "date_label": "320 CE",
-    "type": "founding",
-    "location": "Pataliputra (Patna), Bihar",
-    "lat": 25.5941,
-    "lon": 85.1376,
-    "polities": [
-      "Gupta Empire"
-    ],
-    "key_figures": [
-      "Chandragupta I",
-      "Samudragupta"
-    ],
-    "summary": "Chandragupta I ushered in India's Classical Golden Age—an era of flourishing Sanskrit drama, temple architecture, decimal mathematics, astronomy, and maritime trade linking the subcontinent to Rome and Southeast Asia."
-  },
-  {
-    "id": "nalanda-427",
-    "title": "Rise of Nalanda Mahavihara",
-    "year": 427,
-    "date_label": "c. 427 CE",
-    "type": "turning_point",
-    "location": "Nalanda, Bihar",
-    "lat": 25.1357,
-    "lon": 85.4439,
-    "polities": [
-      "Gupta Empire"
-    ],
-    "key_figures": [
-      "Kumaragupta I"
-    ],
-    "summary": "Patronized by Gupta rulers and later Harsha and the Palas, Nalanda grew into one of the ancient world's great residential universities—attracting scholars from China, Korea, Tibet, and Central Asia."
   },
   {
     "id": "samoli-646",
@@ -228,21 +56,40 @@
     "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 45, 100–107"
   },
   {
-    "id": "chola-1010",
-    "title": "Brihadeeswarar Temple Consecrated",
-    "year": 1010,
-    "date_label": "1010 CE",
+    "id": "jaisalmer-1156",
+    "title": "Founding of Jaisalmer Fort",
+    "year": 1156,
+    "date_label": "1156 CE",
     "type": "founding",
-    "location": "Thanjavur, Tamil Nadu",
-    "lat": 10.7828,
-    "lon": 79.1318,
+    "location": "Jaisalmer, Rajasthan",
+    "lat": 26.9124,
+    "lon": 70.9126,
     "polities": [
-      "Chola Empire"
+      "Kingdom of Jaisalmer (Bhati)"
     ],
     "key_figures": [
-      "Rajaraja Chola I"
+      "Rawal Jaisal"
     ],
-    "summary": "At the height of Chola power, Rajaraja I consecrated the monumental granite Brihadeeswarar Temple at Thanjavur—symbolizing Chola mastery over South India, bronze sculpture, and Indian Ocean naval trade."
+    "summary": "Rawal Jaisal moved the Bhati capital from Lodurva to the golden sandstone fortress on Trikuta Hill, overlooking the Thar trade routes.",
+    "source": "Starter entry (pending primary-source verification)"
+  },
+  {
+    "id": "dungarpur-1179",
+    "title": "Guhila Line Founded in Vagad",
+    "year": 1179,
+    "date_label": "c. 1179 CE",
+    "type": "founding",
+    "location": "Dungarpur / Arthuna region",
+    "lat": 23.8431,
+    "lon": 73.7147,
+    "polities": [
+      "Vagad (Dungarpur & Banswara Guhilas)"
+    ],
+    "key_figures": [
+      "Samantasimha"
+    ],
+    "summary": "After departing Mewar, Samantasimha founded the Vagad Guhila kingdom; his descendants later took Arthuna from the Paramaras.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 159, 208"
   },
   {
     "id": "tarain-1191",
@@ -250,36 +97,18 @@
     "year": 1191,
     "date_label": "1191 CE",
     "type": "battle",
-    "location": "Taraori, Haryana",
+    "location": "Taraori, Haryana (Chauhan frontier)",
     "lat": 29.8058,
     "lon": 76.9325,
     "polities": [
-      "Gurjara-Pratihara / Rajput Realms",
-      "Ghurid Empire"
+      "Delhi, Malwa & Gujarat Sultanates (Context)"
     ],
     "key_figures": [
-      "Prithviraj Chauhan",
+      "Prithviraj Chauhan (Ajmer)",
       "Muhammad of Ghor"
     ],
-    "summary": "Prithviraj Chauhan defeated Muhammad of Ghor in the first clash at Tarain, though the Ghurid victory the following year (1192) opened the Gangetic plain to permanent Turkic rule."
-  },
-  {
-    "id": "delhi-sultanate-1206",
-    "title": "Founding of the Delhi Sultanate",
-    "year": 1206,
-    "date_label": "1206 CE",
-    "type": "founding",
-    "location": "Delhi (Mehrauli)",
-    "lat": 28.5245,
-    "lon": 77.1855,
-    "polities": [
-      "Delhi Sultanate"
-    ],
-    "key_figures": [
-      "Qutb ud-Din Aibak",
-      "Iltutmish"
-    ],
-    "summary": "Qutb ud-Din Aibak established the Mamluk dynasty at Delhi, beginning over three centuries of five successive sultanates that reshaped North Indian architecture, administration, and Indo-Persian culture."
+    "summary": "Prithviraj Chauhan of Ajmer defeated Muhammad of Ghor at Tarain; his defeat the following year (1192) transformed Ajmer and Rajputana's northern frontier.",
+    "source": "Context event"
   },
   {
     "id": "bhutala-1227",
@@ -342,24 +171,6 @@
     "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 234–237"
   },
   {
-    "id": "vijayanagara-1336",
-    "title": "Founding of Vijayanagara",
-    "year": 1336,
-    "date_label": "1336 CE",
-    "type": "founding",
-    "location": "Hampi, Karnataka",
-    "lat": 15.335,
-    "lon": 76.46,
-    "polities": [
-      "Vijayanagara Empire"
-    ],
-    "key_figures": [
-      "Harihara I",
-      "Bukka Raya I"
-    ],
-    "summary": "Along the banks of the Tungabhadra River, the Sangama brothers Harihara and Bukka founded Vijayanagara—rising quickly into a wealthy, fortified empire that dominated southern India for over two centuries."
-  },
-  {
     "id": "bundi-1341",
     "title": "Hada Devisingh Takes Bundi",
     "year": 1341,
@@ -396,6 +207,24 @@
     ],
     "summary": "Rich silver and lead deposits discovered at Zawar (Magra zila) fueled Mewar's economic resurgence, enabling temple patronage, Badnor expansion, and redemption of Gaya pilgrim taxes.",
     "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, p. 260"
+  },
+  {
+    "id": "sirohi-1425",
+    "title": "Founding of Sirohi",
+    "year": 1425,
+    "date_label": "1425 CE",
+    "type": "founding",
+    "location": "Sirohi, Rajasthan",
+    "lat": 24.8851,
+    "lon": 72.8625,
+    "polities": [
+      "Kingdom of Sirohi (Deora Chauhans)"
+    ],
+    "key_figures": [
+      "Rao Sainsmal Deora"
+    ],
+    "summary": "Rao Sainsmal Deora founded the fortified capital of Sirohi near Mount Abu, which became the long-standing seat of the Deora Chauhans.",
+    "source": "Starter entry (pending Ojha's Sirohi history verification)"
   },
   {
     "id": "sarangpur-1437",
@@ -454,6 +283,42 @@
     "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 2–3, 37–38"
   },
   {
+    "id": "jodhpur-1459",
+    "title": "Founding of Jodhpur & Mehrangarh",
+    "year": 1459,
+    "date_label": "12 May 1459 CE",
+    "type": "founding",
+    "location": "Jodhpur, Rajasthan",
+    "lat": 26.2983,
+    "lon": 73.0189,
+    "polities": [
+      "Kingdom of Marwar (Jodhpur Zenith)"
+    ],
+    "key_figures": [
+      "Rao Jodha"
+    ],
+    "summary": "Rao Jodha shifted the Rathore capital from Mandore to the sandstone ridge of Chidia Tuk, laying the foundations of Mehrangarh Fort and Jodhpur.",
+    "source": "Starter entry (pending Ojha/Nainsi verification)"
+  },
+  {
+    "id": "bikaner-1488",
+    "title": "Founding of Bikaner",
+    "year": 1488,
+    "date_label": "1488 CE",
+    "type": "founding",
+    "location": "Bikaner, Rajasthan",
+    "lat": 28.0229,
+    "lon": 73.3119,
+    "polities": [
+      "Kingdom of Bikaner (Jangladesh)"
+    ],
+    "key_figures": [
+      "Rao Bika"
+    ],
+    "summary": "Rao Bika Rathore established the city of Bikaner in Jangladesh after expanding northward from Kodamdesar.",
+    "source": "Starter entry (pending Ojha's Bikaner history verification)"
+  },
+  {
     "id": "gagron-1519",
     "title": "Battle of Gagron",
     "year": 1519,
@@ -484,14 +349,14 @@
     "lat": 29.3909,
     "lon": 76.9635,
     "polities": [
-      "Mughal Empire",
-      "Delhi Sultanate"
+      "Mughal Empire (Context)"
     ],
     "key_figures": [
       "Babur",
       "Ibrahim Lodi"
     ],
-    "summary": "Babur's smaller Timurid army defeated Sultan Ibrahim Lodi using field artillery and the tulughma flanking tactic, ending the Delhi Sultanate and founding the Mughal Empire in northern India."
+    "summary": "Babur ended the Lodi Sultanate and established Mughal power at Delhi/Agra, setting the stage for the clash with Rana Sanga at Khanwa (1527).",
+    "source": "Context event"
   },
   {
     "id": "khanwa-1527",
@@ -535,24 +400,26 @@
     "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 397–399"
   },
   {
-    "id": "panipat-1556",
-    "title": "Second Battle of Panipat",
-    "year": 1556,
-    "date_label": "5 November 1556",
+    "id": "sammel-1544",
+    "title": "Battle of Sammel (Giri-Sumel)",
+    "year": 1544,
+    "date_label": "January 1544 CE",
     "type": "battle",
-    "location": "Panipat, Haryana",
-    "lat": 29.3909,
-    "lon": 76.9635,
+    "location": "Giri-Sumel, Pali/Beawar region",
+    "lat": 26.15,
+    "lon": 74.16,
     "polities": [
-      "Mughal Empire",
-      "Sur Dynasty"
+      "Kingdom of Marwar (Jodhpur Zenith)",
+      "Sur Empire"
     ],
     "key_figures": [
-      "Akbar",
-      "Bairam Khan",
-      "Hemu"
+      "Rao Maldeo",
+      "Jaita",
+      "Kumpa",
+      "Sher Shah Sur"
     ],
-    "summary": "Fighting on behalf of the young emperor Akbar, Bairam Khan's forces defeated Hemu after a stray arrow struck him during battle, firmly restoring Mughal supremacy across North India."
+    "summary": "Fierce clash between Sher Shah Sur and Rathore commanders Jaita and Kumpa defending Marwar, prompting Sher Shah's famous remark about risking an empire for a handful of millet.",
+    "source": "Starter entry (pending Ojha/Nainsi verification)"
   },
   {
     "id": "udaipur-1559",
@@ -571,26 +438,6 @@
     ],
     "summary": "Recognizing Chittorgarh's vulnerability to prolonged siege, Maharana Udai Singh II established the mountain-ringed capital of Udaipur beside Lake Pichola and began Udaisagar lake.",
     "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 25, 409"
-  },
-  {
-    "id": "talikota-1565",
-    "title": "Battle of Talikota",
-    "year": 1565,
-    "date_label": "23 January 1565",
-    "type": "battle",
-    "location": "Talikota, Karnataka",
-    "lat": 16.475,
-    "lon": 76.31,
-    "polities": [
-      "Vijayanagara Empire",
-      "Deccan Sultanates"
-    ],
-    "key_figures": [
-      "Rama Raya",
-      "Ali Adil Shah I",
-      "Hussain Nizam Shah I"
-    ],
-    "summary": "A rare coalition of the Deccan Sultanates (Bijapur, Ahmadnagar, Golconda, and Bidar) shattered Vijayanagara's main army, leading to the sack of Hampi and ending the empire's golden age."
   },
   {
     "id": "chittor-1568",
@@ -718,186 +565,65 @@
     "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 495–497, 502–504"
   },
   {
-    "id": "shivaji-coronation-1674",
-    "title": "Coronation of Shivaji Maharaj",
-    "year": 1674,
-    "date_label": "6 June 1674",
+    "id": "kota-1631",
+    "title": "Creation of Kota State",
+    "year": 1631,
+    "date_label": "1631 CE",
     "type": "founding",
-    "location": "Raigad Fort, Maharashtra",
-    "lat": 18.2347,
-    "lon": 73.4464,
+    "location": "Kota, Rajasthan",
+    "lat": 25.2138,
+    "lon": 75.8648,
     "polities": [
-      "Maratha Confederacy"
+      "Hadoti (Bundi & Kota States)"
     ],
     "key_figures": [
-      "Chhatrapati Shivaji Maharaj",
-      "Gaga Bhatt"
+      "Rao Madho Singh Hada",
+      "Shah Jahan"
     ],
-    "summary": "Shivaji was formally crowned Chhatrapati (sovereign monarch) at Raigad Fort, proclaiming an independent Maratha polity (Hindavi Swarajya) with its own administrative council and coastal navy."
+    "summary": "Emperor Shah Jahan carved out the separate Hada kingdom of Kota east of the Chambal River from Bundi, granting it to Rao Madho Singh.",
+    "source": "Starter entry (pending primary-source verification)"
   },
   {
-    "id": "nader-shah-1739",
-    "title": "Nader Shah's Sack of Delhi",
-    "year": 1739,
-    "date_label": "24 February 1739",
-    "type": "turning_point",
-    "location": "Delhi (Shahjahanabad)",
-    "lat": 28.6562,
-    "lon": 77.241,
+    "id": "jaipur-1727",
+    "title": "Founding of Jaipur City",
+    "year": 1727,
+    "date_label": "18 November 1727 CE",
+    "type": "founding",
+    "location": "Jaipur, Rajasthan",
+    "lat": 26.9124,
+    "lon": 75.7873,
     "polities": [
-      "Mughal Empire",
-      "Afsharid Persia"
+      "Kingdom of Jaipur (Dhundhar)"
     ],
     "key_figures": [
-      "Nader Shah",
-      "Muhammad Shah"
+      "Sawai Jai Singh II",
+      "Vidyadhar Bhattacharya"
     ],
-    "summary": "After victory at Karnal, Persian ruler Nader Shah entered Delhi and carried off vast treasure—including the Peacock Throne and Koh-i-Noor—exposing the irreversible decline of Mughal imperial power."
+    "summary": "Sawai Jai Singh II shifted the Kachhwaha capital from Amber onto the plains below, laying out India's famed grid-planned walled city of Jaipur and its Jantar Mantar observatory.",
+    "source": "Starter entry (pending primary-source verification)"
   },
   {
-    "id": "plassey-1757",
-    "title": "Battle of Plassey",
-    "year": 1757,
-    "date_label": "23 June 1757",
-    "type": "battle",
-    "location": "Palashi, West Bengal",
-    "lat": 23.8,
-    "lon": 88.25,
-    "polities": [
-      "British India",
-      "Nawab of Bengal"
-    ],
-    "key_figures": [
-      "Robert Clive",
-      "Siraj-ud-Daulah",
-      "Mir Jafar"
-    ],
-    "summary": "Through military action and secret conspiracy with Mir Jafar, Robert Clive defeated Nawab Siraj-ud-Daulah—giving the East India Company decisive political leverage over wealthy Bengal."
-  },
-  {
-    "id": "panipat-1761",
-    "title": "Third Battle of Panipat",
-    "year": 1761,
-    "date_label": "14 January 1761",
-    "type": "battle",
-    "location": "Panipat, Haryana",
-    "lat": 29.3909,
-    "lon": 76.9635,
-    "polities": [
-      "Maratha Confederacy",
-      "Durrani Empire"
-    ],
-    "key_figures": [
-      "Ahmad Shah Durrani",
-      "Sadashivrao Bhau",
-      "Shuja-ud-Daulah"
-    ],
-    "summary": "One of the largest pitched battles of the 18th century halted Maratha expansion into northern India and created a power vacuum across the subcontinent that the British East India Company later exploited."
-  },
-  {
-    "id": "buxar-1764",
-    "title": "Battle of Buxar",
-    "year": 1764,
-    "date_label": "22 October 1764",
-    "type": "treaty",
-    "location": "Buxar, Bihar",
-    "lat": 25.5647,
-    "lon": 83.9777,
-    "polities": [
-      "British India",
-      "Mughal Empire"
-    ],
-    "key_figures": [
-      "Hector Munro",
-      "Shah Alam II",
-      "Mir Qasim",
-      "Shuja-ud-Daulah"
-    ],
-    "summary": "The East India Company defeated the combined armies of Bengal, Awadh, and the Mughal Emperor. The resulting 1765 Treaty of Allahabad granted the Company revenue-collection (Diwani) rights over Bengal, Bihar, and Orissa."
-  },
-  {
-    "id": "seringapatam-1799",
-    "title": "Fall of Seringapatam",
-    "year": 1799,
-    "date_label": "4 May 1799",
-    "type": "battle",
-    "location": "Srirangapatna, Karnataka",
-    "lat": 12.4237,
-    "lon": 76.6829,
-    "polities": [
-      "British India",
-      "Kingdom of Mysore"
-    ],
-    "key_figures": [
-      "Tipu Sultan",
-      "Richard Wellesley",
-      "Arthur Wellesley"
-    ],
-    "summary": "In the Fourth Anglo-Mysore War, British and allied troops breached Seringapatam's fortress walls and killed Tipu Sultan, dismantling the last major southern obstacle to British supremacy."
-  },
-  {
-    "id": "maratha-end-1818",
-    "title": "End of the Third Anglo-Maratha War",
-    "year": 1818,
-    "date_label": "3 June 1818",
-    "type": "treaty",
-    "location": "Pune, Maharashtra",
-    "lat": 18.5196,
-    "lon": 73.8554,
-    "polities": [
-      "British India",
-      "Maratha Confederacy"
-    ],
-    "key_figures": [
-      "Baji Rao II",
-      "Mountstuart Elphinstone",
-      "Marquess of Hastings"
-    ],
-    "summary": "With the surrender of Peshwa Baji Rao II, the East India Company annexed core Maratha territories into the Bombay Presidency, making the British the paramount power across almost all of India."
-  },
-  {
-    "id": "rebellion-1857",
-    "title": "Indian Rebellion of 1857",
+    "id": "auwa-1857",
+    "title": "Auwa Uprising of 1857",
     "year": 1857,
-    "date_label": "10 May 1857",
+    "date_label": "September 1857 – January 1858",
     "type": "uprising",
-    "location": "Meerut, Uttar Pradesh",
-    "lat": 28.9845,
-    "lon": 77.7064,
+    "location": "Auwa, Pali district",
+    "lat": 25.6761,
+    "lon": 73.7975,
     "polities": [
-      "British India",
-      "Mughal Empire"
+      "Jodhpur State (Marwar)",
+      "British Raj"
     ],
     "key_figures": [
-      "Mangal Pandey",
-      "Bahadur Shah Zafar",
-      "Rani Lakshmibai",
-      "Nana Sahib"
+      "Thakur Kushal Singh of Auwa"
     ],
-    "summary": "Sepoys in Meerut rose against East India Company rule and marched to Delhi, sparking a widespread northern and central uprising. Its suppression led the British Crown to dissolve Company rule in 1858 and establish the British Raj."
-  },
-  {
-    "id": "dandi-march-1930",
-    "title": "The Salt March to Dandi",
-    "year": 1930,
-    "date_label": "12 March – 6 April 1930",
-    "type": "turning_point",
-    "location": "Dandi, Gujarat",
-    "lat": 20.8842,
-    "lon": 72.8114,
-    "polities": [
-      "British India"
-    ],
-    "key_figures": [
-      "Mahatma Gandhi",
-      "Sarojini Naidu",
-      "Abbas Tyabji"
-    ],
-    "summary": "Mahatma Gandhi led a 240-mile nonviolent march from Sabarmati Ashram to the Arabian Sea coast at Dandi to defy the British salt monopoly, igniting the nationwide Civil Disobedience Movement."
+    "summary": "Led by Thakur Kushal Singh, Rajputana rebels defeated British and Jodhpur forces at Bithora and Chelawas during the 1857 uprising before Auwa fell in January 1858.",
+    "source": "Starter entry (pending primary-source verification)"
   },
   {
     "id": "independence-1947",
-    "title": "Independence & Partition of India",
+    "title": "Independence & Partition",
     "year": 1947,
     "date_label": "15 August 1947",
     "type": "independence",
@@ -905,14 +631,38 @@
     "lat": 28.6139,
     "lon": 77.209,
     "polities": [
-      "British India"
+      "British India & Rajputana Agency (Context)"
     ],
     "key_figures": [
       "Jawaharlal Nehru",
-      "Mahatma Gandhi",
-      "Muhammad Ali Jinnah",
+      "Sardar Vallabhbhai Patel",
       "Lord Mountbatten"
     ],
-    "summary": "After nearly two centuries of British rule, the Indian Independence Act ended the Raj and partitioned the subcontinent into the independent dominions of India and Pakistan amid massive displacement and celebration."
+    "summary": "End of British paramountcy set in motion the accession and phased integration of the princely states of Rajputana into Rajasthan (1948–1949).",
+    "source": "Context event"
+  },
+  {
+    "id": "rajasthan-1949",
+    "title": "Formation of Greater Rajasthan",
+    "year": 1949,
+    "date_label": "30 March 1949 CE",
+    "type": "independence",
+    "location": "Jaipur, Rajasthan",
+    "lat": 26.9124,
+    "lon": 75.7873,
+    "polities": [
+      "Kingdom of Jaipur (Dhundhar)",
+      "Jodhpur State (Marwar)",
+      "Udaipur State (Mewar)",
+      "Bikaner State",
+      "Jaisalmer State"
+    ],
+    "key_figures": [
+      "Sardar Vallabhbhai Patel",
+      "Sawai Man Singh II",
+      "Maharana Bhupal Singh"
+    ],
+    "summary": "The major princely states of Rajputana integrated into Greater Rajasthan on 30 March 1949 (now celebrated as Rajasthan Day), with Jaipur designated as the state capital.",
+    "source": "Historical milestone (modern integration)"
   }
 ]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "bikaner-1488",
+    "title": "Founding of Bikaner",
+    "year": 1488,
+    "date_label": "1488 CE",
+    "type": "founding",
+    "location": "Bikaner, Rajasthan",
+    "lat": 28.0229,
+    "lon": 73.3119,
+    "polities": [
+      "Kingdom of Bikaner (Jangladesh)"
+    ],
+    "key_figures": [
+      "Rao Bika"
+    ],
+    "summary": "Rao Bika Rathore established the city of Bikaner in Jangladesh after expanding northward from Kodamdesar.",
+    "source": "Starter entry (pending Ojha's Bikaner history verification)"
+  }
+]

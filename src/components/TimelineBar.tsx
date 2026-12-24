@@ -171,7 +171,7 @@ export function TimelineBar({
               step={1}
               value={year}
               onChange={(e) => onYearChange(normalizeYear(Number(e.target.value)))}
-              aria-label="Year slider from 1800 BCE to 1947 CE"
+              aria-label="Year slider from 500 BCE to 1949 CE"
             />
 
             <div className="slider-ticks" aria-hidden="true">

@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "name": "bikaner",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bikaner-1488",
+        "polity_group": "bikaner",
+        "name": "Kingdom of Bikaner (Jangladesh)",
+        "short_name": "Bikaner",
+        "era": "Bika Rathores",
+        "territory_type": "kingdom",
+        "start_year": 1488,
+        "end_year": 1817,
+        "color": "#7A4E78",
+        "border_color": "#462846",
+        "capital": "Bikaner (Junagarh)",
+        "ruler": "Rao Bika (1465–1504), Rai Singh & Anup Singh",
+        "peak_year": 1590,
+        "label_lon": 73.5,
+        "label_lat": 28.45,
+        "z_index": 5,
+        "summary": "Starter placeholder: Founded in the arid Jangladesh region by Rao Bika (son of Rao Jodha of Marwar), Bikaner prospered along northern caravan routes between Delhi, Multan, and Gujarat.",
+        "source": "Starter placeholder (pending Ojha's Bikaner Rajya ka Itihas extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.0,
+              27.6
+            ],
+            [
+              73.4,
+              27.5
+            ],
+            [
+              74.9,
+              27.6
+            ],
+            [
+              75.2,
+              29.0
+            ],
+            [
+              73.9,
+              29.9
+            ],
+            [
+              72.3,
+              29.2
+            ],
+            [
+              72.0,
+              27.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bikaner-1818",
+        "polity_group": "bikaner",
+        "name": "Bikaner State",
+        "short_name": "Bikaner",
+        "era": "Princely State",
+        "territory_type": "kingdom",
+        "start_year": 1818,
+        "end_year": 1949,
+        "color": "#7A4E78",
+        "border_color": "#462846",
+        "capital": "Bikaner",
+        "ruler": "Maharajas of Bikaner (Surat Singh to Sadul Singh)",
+        "peak_year": 1927,
+        "label_lon": 73.5,
+        "label_lat": 28.45,
+        "z_index": 5,
+        "summary": "Starter placeholder: Noted for modernization and the Gang Canal (1927) under Maharaja Ganga Singh; signed the Treaty of 1818 and merged into Greater Rajasthan in March 1949.",
+        "source": "Starter placeholder (pending primary-source extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.05,
+              27.55
+            ],
+            [
+              73.4,
+              27.45
+            ],
+            [
+              74.85,
+              27.55
+            ],
+            [
+              75.15,
+              28.95
+            ],
+            [
+              73.95,
+              29.95
+            ],
+            [
+              72.35,
+              29.25
+            ],
+            [
+              72.05,
+              27.55
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

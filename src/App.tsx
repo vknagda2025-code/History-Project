@@ -312,8 +312,8 @@ export default function App() {
           </svg>
         </div>
         <div className="atlas-title-block">
-          <h1 className="atlas-title">Bharatvarsha</h1>
-          <p className="atlas-subtitle">Historical Atlas of India · 1800 BCE–1947 CE</p>
+          <h1 className="atlas-title">Rajputana Atlas</h1>
+          <p className="atlas-subtitle">Historical Atlas · 500 BCE–1949 CE</p>
         </div>
       </header>
 

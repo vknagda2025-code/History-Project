@@ -1,0 +1,208 @@
+{
+  "type": "FeatureCollection",
+  "name": "marwar",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "marwar-1240",
+        "polity_group": "marwar",
+        "name": "Kingdom of Marwar (Rathore — Pali & Mandore)",
+        "short_name": "Marwar",
+        "era": "Early Rathore",
+        "territory_type": "kingdom",
+        "start_year": 1240,
+        "end_year": 1458,
+        "color": "#B85A3A",
+        "border_color": "#6E2E19",
+        "capital": "Pali · Mandore",
+        "ruler": "Rao Siha, Rao Chunda & Rao Ranmal",
+        "peak_year": 1395,
+        "label_lon": 72.9,
+        "label_lat": 26.25,
+        "z_index": 5,
+        "summary": "Starter placeholder: Rathore lineage settled near Pali under Rao Siha and later acquired Mandore under Rao Chunda (c. 1395 CE), forming the nucleus of Marwar prior to the founding of Jodhpur.",
+        "source": "Starter placeholder (pending Ojha's Jodhpur Rajya ka Itihas / Nainsi extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4,
+              25.4
+            ],
+            [
+              72.0,
+              25.0
+            ],
+            [
+              73.0,
+              25.1
+            ],
+            [
+              73.8,
+              25.7
+            ],
+            [
+              73.8,
+              26.8
+            ],
+            [
+              72.8,
+              27.4
+            ],
+            [
+              71.6,
+              26.9
+            ],
+            [
+              71.4,
+              25.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "marwar-1459",
+        "polity_group": "marwar",
+        "name": "Kingdom of Marwar (Jodhpur Zenith)",
+        "short_name": "Marwar",
+        "era": "Rathore Golden Age",
+        "territory_type": "kingdom",
+        "start_year": 1459,
+        "end_year": 1817,
+        "color": "#B85A3A",
+        "border_color": "#6E2E19",
+        "capital": "Jodhpur (Mehrangarh)",
+        "ruler": "Rao Jodha (1438–1489), Rao Maldeo (1532–1562), Jaswant Singh & Ajit Singh",
+        "peak_year": 1542,
+        "label_lon": 72.8,
+        "label_lat": 26.3,
+        "z_index": 5,
+        "summary": "Starter placeholder: Founded by Rao Jodha in 1459 CE, Jodhpur expanded sharply under Rao Maldeo across western Rajputana (Nagaur, Merta, Ajmer, Jalore) and later navigated Mughal alliances and the War of Independence under Durgadas Rathore.",
+        "source": "Starter placeholder (pending primary-source extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              70.9,
+              25.1
+            ],
+            [
+              71.2,
+              24.8
+            ],
+            [
+              72.2,
+              24.7
+            ],
+            [
+              73.4,
+              25.0
+            ],
+            [
+              74.3,
+              25.8
+            ],
+            [
+              74.4,
+              27.2
+            ],
+            [
+              73.4,
+              27.8
+            ],
+            [
+              71.8,
+              27.5
+            ],
+            [
+              70.8,
+              26.6
+            ],
+            [
+              70.9,
+              25.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "marwar-1818",
+        "polity_group": "marwar",
+        "name": "Jodhpur State (Marwar)",
+        "short_name": "Marwar",
+        "era": "Princely State",
+        "territory_type": "kingdom",
+        "start_year": 1818,
+        "end_year": 1949,
+        "color": "#B85A3A",
+        "border_color": "#6E2E19",
+        "capital": "Jodhpur",
+        "ruler": "Maharajas of Jodhpur (Man Singh to Hanwant Singh)",
+        "peak_year": 1885,
+        "label_lon": 72.75,
+        "label_lat": 26.25,
+        "z_index": 5,
+        "summary": "Starter placeholder: Largest princely state in Rajputana by area after signing the Treaty of 1818 with the East India Company, integrating into Greater Rajasthan on 30 March 1949.",
+        "source": "Starter placeholder (pending primary-source extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              70.9,
+              25.05
+            ],
+            [
+              71.15,
+              24.75
+            ],
+            [
+              72.15,
+              24.65
+            ],
+            [
+              73.35,
+              25.0
+            ],
+            [
+              74.2,
+              25.85
+            ],
+            [
+              74.35,
+              27.1
+            ],
+            [
+              73.45,
+              27.65
+            ],
+            [
+              71.95,
+              27.45
+            ],
+            [
+              70.85,
+              26.55
+            ],
+            [
+              70.9,
+              25.05
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

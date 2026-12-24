@@ -3,15 +3,42 @@
     "title": "Udaipur Rajya ka Itihas — Part I",
     "author": "Gaurishankar Hirachand Ojha",
     "language": "Hindi",
-    "coverage": "Ancient Sibi/Medapata through Maharana Amar Singh I (1620 CE) + 1921 administrative snapshot",
-    "storage_role": "Raw PDFs, searchable OCR PDFs, and full plain-text extract archived offline / Google Drive",
-    "verified_extract": "Ojha_Udaipur_Rajya_Vol1_Territorial_Extract.json (38 records)"
+    "status": "extracted_and_integrated",
+    "coverage": "Sibi/Medapata through Amar Singh I (1620 CE) + 1921 administrative snapshot (Mewar)"
   },
-  "starter-placeholders": {
-    "title": "Bharatvarsha Starter Placeholder Geometries",
-    "author": "Project Maintainers",
-    "language": "English",
-    "coverage": "Pan-India overview (1800 BCE – 1947 CE)",
-    "storage_role": "Placeholder polygons pending digitization from vetted historical atlases (e.g., Schwartzberg, HGIS, OpenHistoricalMap)"
+  "ojha-jodhpur-planned": {
+    "title": "Jodhpur Rajya ka Itihas",
+    "author": "Gaurishankar Hirachand Ojha",
+    "language": "Hindi",
+    "status": "planned",
+    "coverage": "Marwar (Mandore / Jodhpur) Rathores"
+  },
+  "ojha-bikaner-planned": {
+    "title": "Bikaner Rajya ka Itihas",
+    "author": "Gaurishankar Hirachand Ojha",
+    "language": "Hindi",
+    "status": "planned",
+    "coverage": "Bikaner Rathores"
+  },
+  "ojha-sirohi-planned": {
+    "title": "Sirohi Rajya ka Itihas",
+    "author": "Gaurishankar Hirachand Ojha",
+    "language": "Hindi",
+    "status": "planned",
+    "coverage": "Sirohi Deora Chauhans"
+  },
+  "nainsi-khyat-planned": {
+    "title": "Muhnot Nainsi ri Khyat",
+    "author": "Muhnot Nainsi",
+    "language": "Rajasthani / Hindi",
+    "status": "planned",
+    "coverage": "Cross-Rajputana parganas, lineages & forts"
+  },
+  "vir-vinod-planned": {
+    "title": "Vir Vinod",
+    "author": "Kaviraja Shyamaldas",
+    "language": "Hindi",
+    "status": "planned",
+    "coverage": "Mewar treaties, farmans & Rajputana affairs"
   }
 }

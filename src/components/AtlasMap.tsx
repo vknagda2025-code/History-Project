@@ -5,9 +5,9 @@ import type { FilterSpecification, GeoJSONSource, MapLayerMouseEvent, MapMouseEv
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import {
-  INDIA_INITIAL_CENTER,
-  INDIA_INITIAL_ZOOM,
-  INDIA_MAX_BOUNDS,
+  RAJPUTANA_INITIAL_CENTER,
+  RAJPUTANA_INITIAL_ZOOM,
+  RAJPUTANA_MAX_BOUNDS,
   PARCHMENT_STYLE,
 } from '../map/parchmentStyle';
 import { formatYear, isEventNearYear } from '../data/eras';
@@ -57,8 +57,9 @@ function buildLabelGeoJSON(polities: PolityCollection | null, year: number): Fea
         label: f.properties.short_name.toUpperCase(),
         border_color: f.properties.border_color,
         z_index: f.properties.z_index,
+        is_neighbor: f.properties.polity_group === 'neighbor' ? 1 : 0,
         is_small:
-          f.properties.id === 'mughal-1761' || f.properties.territory_type === 'kingdom' ? 1 : 0,
+          f.properties.polity_group === 'neighbor' || f.properties.territory_type === 'kingdom' ? 0 : 1,
       },
       geometry: {
         type: 'Point',
@@ -174,14 +175,14 @@ export const AtlasMap = forwardRef<AtlasMapHandle, AtlasMapProps>(function Atlas
     zoomOut: () => mapRef.current?.zoomOut({ duration: 260 }),
     resetView: () =>
       mapRef.current?.flyTo({
-        center: INDIA_INITIAL_CENTER,
-        zoom: window.innerWidth < 768 ? 3.55 : INDIA_INITIAL_ZOOM,
+        center: RAJPUTANA_INITIAL_CENTER,
+        zoom: window.innerWidth < 768 ? 4.65 : RAJPUTANA_INITIAL_ZOOM,
         duration: 550,
       }),
     flyTo: (lon: number, lat: number, zoom?: number) =>
       mapRef.current?.flyTo({
         center: [lon, lat],
-        zoom: zoom ?? Math.max(mapRef.current.getZoom(), 5.0),
+        zoom: zoom ?? Math.max(mapRef.current.getZoom(), 6.2),
         duration: 600,
       }),
   }));
@@ -190,15 +191,15 @@ export const AtlasMap = forwardRef<AtlasMapHandle, AtlasMapProps>(function Atlas
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
 
-    const initialZoom = window.innerWidth < 768 ? 3.55 : INDIA_INITIAL_ZOOM;
+    const initialZoom = window.innerWidth < 768 ? 4.65 : RAJPUTANA_INITIAL_ZOOM;
     const map = new maplibregl.Map({
       container: containerRef.current,
       style: PARCHMENT_STYLE,
-      center: INDIA_INITIAL_CENTER,
+      center: RAJPUTANA_INITIAL_CENTER,
       zoom: initialZoom,
-      minZoom: 3.1,
-      maxZoom: 10.5,
-      maxBounds: INDIA_MAX_BOUNDS,
+      minZoom: 4.1,
+      maxZoom: 12.0,
+      maxBounds: RAJPUTANA_MAX_BOUNDS,
       attributionControl: false,
       pitchWithRotate: false,
       dragRotate: false,
@@ -207,7 +208,7 @@ export const AtlasMap = forwardRef<AtlasMapHandle, AtlasMapProps>(function Atlas
     map.addControl(
       new maplibregl.AttributionControl({
         compact: true,
-        customAttribution: 'Simplified placeholder borders',
+        customAttribution: 'Rajputana Atlas · Primary-source & starter borders',
       }),
       'bottom-right',
     );
@@ -227,7 +228,7 @@ export const AtlasMap = forwardRef<AtlasMapHandle, AtlasMapProps>(function Atlas
       if (initialized) return;
       initialized = true;
       // Historical polity layers placed BELOW 'water' so OpenStreetMap coastlines
-      // cleanly clip every empire silhouette along India's real shoreline!
+      // cleanly clip every silhouette along real shorelines & lakes.
       const beforeWater = map.getLayer('water') ? 'water' : undefined;
 
       map.addSource(POLITY_SOURCE_ID, {
@@ -250,12 +251,14 @@ export const AtlasMap = forwardRef<AtlasMapHandle, AtlasMapProps>(function Atlas
             'fill-opacity': [
               'case',
               ['boolean', ['feature-state', 'selected'], false],
-              0.82,
+              ['case', ['==', ['get', 'polity_group'], 'neighbor'], 0.28, 0.84],
               ['boolean', ['feature-state', 'hover'], false],
-              0.72,
+              ['case', ['==', ['get', 'polity_group'], 'neighbor'], 0.22, 0.76],
+              ['==', ['get', 'polity_group'], 'neighbor'],
+              0.12,
               ['==', ['get', 'polity_group'], 'mewar'],
-              0.78,
-              0.46,
+              0.76,
+              0.62,
             ],
             'fill-opacity-transition': { duration: 220 },
           },
@@ -279,14 +282,21 @@ export const AtlasMap = forwardRef<AtlasMapHandle, AtlasMapProps>(function Atlas
             'line-width': [
               'case',
               ['boolean', ['feature-state', 'selected'], false],
-              2.9,
+              2.8,
               ['boolean', ['feature-state', 'hover'], false],
-              2.4,
+              2.3,
+              ['==', ['get', 'polity_group'], 'neighbor'],
+              0.9,
               ['==', ['get', 'polity_group'], 'mewar'],
-              2.0,
-              1.45,
+              2.1,
+              1.6,
             ],
-            'line-opacity': 0.9,
+            'line-opacity': [
+              'case',
+              ['==', ['get', 'polity_group'], 'neighbor'],
+              0.3,
+              0.9,
+            ],
           },
         },
         beforeWater,
@@ -358,21 +368,32 @@ export const AtlasMap = forwardRef<AtlasMapHandle, AtlasMapProps>(function Atlas
             'interpolate',
             ['linear'],
             ['zoom'],
-            3.5,
-            ['case', ['==', ['get', 'is_small'], 1], 9, 11.5],
-            6.5,
-            ['case', ['==', ['get', 'is_small'], 1], 12, 16],
+            4.5,
+            ['case', ['==', ['get', 'is_neighbor'], 1], 9.5, 11],
+            7.5,
+            ['case', ['==', ['get', 'is_neighbor'], 1], 11.5, 15.5],
           ],
-          'text-letter-spacing': 0.18,
+          'text-letter-spacing': 0.16,
           'text-max-width': 9,
           'text-allow-overlap': true,
           'text-ignore-placement': true,
           'symbol-sort-key': ['*', -1, ['get', 'z_index']],
         },
         paint: {
-          'text-color': '#2B1D12',
+          'text-color': [
+            'case',
+            ['==', ['get', 'is_neighbor'], 1],
+            '#5F4C3C',
+            '#24180F',
+          ],
+          'text-opacity': [
+            'case',
+            ['==', ['get', 'is_neighbor'], 1],
+            0.48,
+            0.96,
+          ],
           'text-halo-color': 'rgba(249, 242, 226, 0.92)',
-          'text-halo-width': 2.1,
+          'text-halo-width': 2.0,
           'text-halo-blur': 0.5,
         },
       });
@@ -551,5 +572,5 @@ export const AtlasMap = forwardRef<AtlasMapHandle, AtlasMapProps>(function Atlas
     }
   }, [mapReady, positionedEvents, year, selection]);
 
-  return <div ref={containerRef} className="atlas-map-container" aria-label="Interactive historical map of India" />;
+  return <div ref={containerRef} className="atlas-map-container" aria-label="Interactive historical map of Rajputana" />;
 });

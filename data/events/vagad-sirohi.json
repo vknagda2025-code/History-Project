@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dungarpur-1179",
+    "title": "Guhila Line Founded in Vagad",
+    "year": 1179,
+    "date_label": "c. 1179 CE",
+    "type": "founding",
+    "location": "Dungarpur / Arthuna region",
+    "lat": 23.8431,
+    "lon": 73.7147,
+    "polities": [
+      "Vagad (Dungarpur & Banswara Guhilas)"
+    ],
+    "key_figures": [
+      "Samantasimha"
+    ],
+    "summary": "After departing Mewar, Samantasimha founded the Vagad Guhila kingdom; his descendants later took Arthuna from the Paramaras.",
+    "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 159, 208"
+  },
+  {
+    "id": "sirohi-1425",
+    "title": "Founding of Sirohi",
+    "year": 1425,
+    "date_label": "1425 CE",
+    "type": "founding",
+    "location": "Sirohi, Rajasthan",
+    "lat": 24.8851,
+    "lon": 72.8625,
+    "polities": [
+      "Kingdom of Sirohi (Deora Chauhans)"
+    ],
+    "key_figures": [
+      "Rao Sainsmal Deora"
+    ],
+    "summary": "Rao Sainsmal Deora founded the fortified capital of Sirohi near Mount Abu, which became the long-standing seat of the Deora Chauhans.",
+    "source": "Starter entry (pending Ojha's Sirohi history verification)"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "kota-1631",
+    "title": "Creation of Kota State",
+    "year": 1631,
+    "date_label": "1631 CE",
+    "type": "founding",
+    "location": "Kota, Rajasthan",
+    "lat": 25.2138,
+    "lon": 75.8648,
+    "polities": [
+      "Hadoti (Bundi & Kota States)"
+    ],
+    "key_figures": [
+      "Rao Madho Singh Hada",
+      "Shah Jahan"
+    ],
+    "summary": "Emperor Shah Jahan carved out the separate Hada kingdom of Kota east of the Chambal River from Bundi, granting it to Rao Madho Singh.",
+    "source": "Starter entry (pending primary-source verification)"
+  }
+]

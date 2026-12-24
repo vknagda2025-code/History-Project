@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "name": "jaisalmer",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jaisalmer-1156",
+        "polity_group": "jaisalmer",
+        "name": "Kingdom of Jaisalmer (Bhati)",
+        "short_name": "Jaisalmer",
+        "era": "Bhati Dynasty",
+        "territory_type": "kingdom",
+        "start_year": 1156,
+        "end_year": 1817,
+        "color": "#C0885B",
+        "border_color": "#734A2A",
+        "capital": "Jaisalmer (Sonar Qila)",
+        "ruler": "Rawal Jaisal (1156) & Bhati Rawals",
+        "peak_year": 1250,
+        "label_lon": 70.75,
+        "label_lat": 27.05,
+        "z_index": 5,
+        "summary": "Starter placeholder: Founded by Rawal Jaisal in 1156 CE atop Trikuta Hill in the Thar Desert, Jaisalmer controlled vital trans-desert trade routes linking Sindh, Punjab, and Gujarat.",
+        "source": "Starter placeholder (pending primary-source extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              69.4,
+              26.5
+            ],
+            [
+              70.1,
+              26.0
+            ],
+            [
+              71.5,
+              26.1
+            ],
+            [
+              71.9,
+              27.4
+            ],
+            [
+              71.2,
+              28.2
+            ],
+            [
+              69.6,
+              27.9
+            ],
+            [
+              69.4,
+              26.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jaisalmer-1818",
+        "polity_group": "jaisalmer",
+        "name": "Jaisalmer State",
+        "short_name": "Jaisalmer",
+        "era": "Princely State",
+        "territory_type": "kingdom",
+        "start_year": 1818,
+        "end_year": 1949,
+        "color": "#C0885B",
+        "border_color": "#734A2A",
+        "capital": "Jaisalmer",
+        "ruler": "Maharawals of Jaisalmer (Mulraj II to Jawahar Singh)",
+        "peak_year": 1850,
+        "label_lon": 70.75,
+        "label_lat": 27.05,
+        "z_index": 5,
+        "summary": "Starter placeholder: Westernmost princely state of Rajputana along the Thar frontier; signed the Treaty of 1818 and integrated into Greater Rajasthan on 30 March 1949.",
+        "source": "Starter placeholder (pending primary-source extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              69.45,
+              26.55
+            ],
+            [
+              70.15,
+              26.05
+            ],
+            [
+              71.45,
+              26.15
+            ],
+            [
+              71.85,
+              27.35
+            ],
+            [
+              71.15,
+              28.15
+            ],
+            [
+              69.65,
+              27.85
+            ],
+            [
+              69.45,
+              26.55
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

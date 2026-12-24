@@ -27,8 +27,8 @@ const SHARD_DIR = path.join(OUT_DIR, 'shards');
 
 const VALIDATE_ONLY = process.argv.includes('--validate-only');
 
-const MIN_YEAR = -1800;
-const MAX_YEAR = 1947;
+const MIN_YEAR = -500;
+const MAX_YEAR = 1949;
 
 const VALID_TERRITORY_TYPES = new Set([
   'civilization',
@@ -48,13 +48,13 @@ const VALID_EVENT_TYPES = new Set([
   'independence',
 ]);
 
-// Era shards balance historical density across 3,747 years so mobile clients
+// Era shards balance historical density across 500 BCE – 1949 CE so mobile clients
 // only fetch the active slice before prefetching adjacent eras in the background.
 const SHARDS = [
-  { id: 'ancient', label: 'Ancient India', start_year: -1800, end_year: 549 },
-  { id: 'medieval', label: 'Early Medieval & Sultanates', start_year: 550, end_year: 1525 },
-  { id: 'early-modern', label: 'Mughal & Maratha Era', start_year: 1526, end_year: 1817 },
-  { id: 'modern', label: 'Company Rule & British Raj', start_year: 1818, end_year: 1947 },
+  { id: 'ancient', label: 'Ancient Janapadas & Early Guhilas', start_year: -500, end_year: 1149 },
+  { id: 'medieval', label: 'Rise of Rajput Kingdoms', start_year: 1150, end_year: 1525 },
+  { id: 'early-modern', label: 'Sanga, Pratap & Mughal Era', start_year: 1526, end_year: 1817 },
+  { id: 'modern', label: 'Princely States & Rajasthan (1949)', start_year: 1818, end_year: 1949 },
 ];
 
 function listFiles(dir, ext) {

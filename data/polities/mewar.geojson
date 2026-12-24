@@ -348,8 +348,8 @@
         "capital": "Chittorgarh",
         "ruler": "Maharana Sanga (Sangram Singh, 1509–1528)",
         "peak_year": 1520,
-        "label_lon": 75.05,
-        "label_lat": 25.35,
+        "label_lon": 74.7,
+        "label_lat": 25.55,
         "z_index": 6,
         "summary": "Ascending 24 May 1509 CE, Maharana Sanga held Ajmer, Parbatsar, Mandal, Phulia, Banera, Ranthambore, Khandar, Gagron, Chanderi, Sarangpur, Bhilsa, and Dholpur—capturing Malwa's Sultan Mahmud Khalji II at Gagron (1519 CE) and defeating Ibrahim Lodi before clashing with Babur at Khanwa (1527 CE).",
         "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 347–374"
@@ -630,7 +630,7 @@
         "era": "Princely State (16 Zilas)",
         "territory_type": "kingdom",
         "start_year": 1818,
-        "end_year": 1947,
+        "end_year": 1949,
         "color": "#5E7B3F",
         "border_color": "#33471E",
         "capital": "Udaipur",
@@ -639,7 +639,7 @@
         "label_lon": 74.4,
         "label_lat": 24.78,
         "z_index": 6,
-        "summary": "Following the Treaty of 1818, Udaipur State spanned 12,691 sq mi (23°49'–25°28' N, 73°1'–75°49' E) across 16 zilas/parganas: Girwa, Chhoti Sadri, Kapasan, Chittor, Rashmi, Bhilwara, Sahada, Mandalgarh, Jahazpur, Rajnagar, Sayra, Kumbhalgarh, Magra, Bagore, Asind, and Kuakheda—excluding earlier detached tracts such as Nimbahera, Neemuch, Nandwas, Merwara, and Ghanerao.",
+        "summary": "Following the Treaty of 1818, Udaipur State spanned 12,691 sq mi (23°49'–25°28' N, 73°1'–75°49' E) across 16 zilas/parganas: Girwa, Chhoti Sadri, Kapasan, Chittor, Rashmi, Bhilwara, Sahada, Mandalgarh, Jahazpur, Rajnagar, Sayra, Kumbhalgarh, Magra, Bagore, Asind, and Kuakheda—until joining the United State of Rajasthan (1948–1949).",
         "source": "G. H. Ojha, Udaipur Rajya ka Itihas — Part I, pp. 1–5, 17–22"
       },
       "geometry": {

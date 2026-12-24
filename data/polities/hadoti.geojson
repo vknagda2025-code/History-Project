@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "name": "hadoti",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hadoti-1341",
+        "polity_group": "hadoti",
+        "name": "Hadoti (Bundi — Hada Chauhans)",
+        "short_name": "Bundi / Hadoti",
+        "era": "Hada Dynasty",
+        "territory_type": "kingdom",
+        "start_year": 1341,
+        "end_year": 1630,
+        "color": "#3D7A74",
+        "border_color": "#1F4A46",
+        "capital": "Bundi (Taragarh)",
+        "ruler": "Rao Devisingh, Rao Surjan Hada & Rao Ratan",
+        "peak_year": 1560,
+        "label_lon": 76.28,
+        "label_lat": 25.25,
+        "z_index": 5,
+        "summary": "Starter placeholder (cross-referenced with Ojha Vol. I): Hada Devisingh captured Bundi c. 1341 CE with Mewar aid; Rao Surjan Hada later surrendered Ranthambore to Akbar (1569 CE) and forged an imperial alliance.",
+        "source": "Starter placeholder + G. H. Ojha Vol. I cross-ref (pp. 239–240, 406–407, 418–419)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.35,
+              24.8
+            ],
+            [
+              75.85,
+              24.55
+            ],
+            [
+              76.75,
+              24.6
+            ],
+            [
+              76.95,
+              25.3
+            ],
+            [
+              76.35,
+              25.95
+            ],
+            [
+              75.35,
+              25.8
+            ],
+            [
+              75.35,
+              24.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hadoti-1631",
+        "polity_group": "hadoti",
+        "name": "Hadoti (Bundi & Kota States)",
+        "short_name": "Bundi & Kota",
+        "era": "Twin Hada States",
+        "territory_type": "kingdom",
+        "start_year": 1631,
+        "end_year": 1949,
+        "color": "#3D7A74",
+        "border_color": "#1F4A46",
+        "capital": "Bundi · Kota",
+        "ruler": "Rao Madho Singh (Kota, 1631) · Maharaos of Bundi & Kota",
+        "peak_year": 1750,
+        "label_lon": 76.28,
+        "label_lat": 25.25,
+        "z_index": 5,
+        "summary": "Starter placeholder: Emperor Shah Jahan separated Kota from Bundi in 1631 CE for Madho Singh Hada. Both Hada states retained distinct traditions in architecture and miniature painting until joining Rajasthan in 1948.",
+        "source": "Starter placeholder (pending primary-source extraction)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.35,
+              24.75
+            ],
+            [
+              75.85,
+              24.45
+            ],
+            [
+              76.95,
+              24.35
+            ],
+            [
+              77.15,
+              25.2
+            ],
+            [
+              76.45,
+              25.95
+            ],
+            [
+              75.35,
+              25.85
+            ],
+            [
+              75.35,
+              24.75
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

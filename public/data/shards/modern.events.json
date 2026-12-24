@@ -1,67 +1,26 @@
 [
   {
-    "id": "maratha-end-1818",
-    "title": "End of the Third Anglo-Maratha War",
-    "year": 1818,
-    "date_label": "3 June 1818",
-    "type": "treaty",
-    "location": "Pune, Maharashtra",
-    "lat": 18.5196,
-    "lon": 73.8554,
-    "polities": [
-      "British India",
-      "Maratha Confederacy"
-    ],
-    "key_figures": [
-      "Baji Rao II",
-      "Mountstuart Elphinstone",
-      "Marquess of Hastings"
-    ],
-    "summary": "With the surrender of Peshwa Baji Rao II, the East India Company annexed core Maratha territories into the Bombay Presidency, making the British the paramount power across almost all of India."
-  },
-  {
-    "id": "rebellion-1857",
-    "title": "Indian Rebellion of 1857",
+    "id": "auwa-1857",
+    "title": "Auwa Uprising of 1857",
     "year": 1857,
-    "date_label": "10 May 1857",
+    "date_label": "September 1857 – January 1858",
     "type": "uprising",
-    "location": "Meerut, Uttar Pradesh",
-    "lat": 28.9845,
-    "lon": 77.7064,
+    "location": "Auwa, Pali district",
+    "lat": 25.6761,
+    "lon": 73.7975,
     "polities": [
-      "British India",
-      "Mughal Empire"
+      "Jodhpur State (Marwar)",
+      "British Raj"
     ],
     "key_figures": [
-      "Mangal Pandey",
-      "Bahadur Shah Zafar",
-      "Rani Lakshmibai",
-      "Nana Sahib"
+      "Thakur Kushal Singh of Auwa"
     ],
-    "summary": "Sepoys in Meerut rose against East India Company rule and marched to Delhi, sparking a widespread northern and central uprising. Its suppression led the British Crown to dissolve Company rule in 1858 and establish the British Raj."
-  },
-  {
-    "id": "dandi-march-1930",
-    "title": "The Salt March to Dandi",
-    "year": 1930,
-    "date_label": "12 March – 6 April 1930",
-    "type": "turning_point",
-    "location": "Dandi, Gujarat",
-    "lat": 20.8842,
-    "lon": 72.8114,
-    "polities": [
-      "British India"
-    ],
-    "key_figures": [
-      "Mahatma Gandhi",
-      "Sarojini Naidu",
-      "Abbas Tyabji"
-    ],
-    "summary": "Mahatma Gandhi led a 240-mile nonviolent march from Sabarmati Ashram to the Arabian Sea coast at Dandi to defy the British salt monopoly, igniting the nationwide Civil Disobedience Movement."
+    "summary": "Led by Thakur Kushal Singh, Rajputana rebels defeated British and Jodhpur forces at Bithora and Chelawas during the 1857 uprising before Auwa fell in January 1858.",
+    "source": "Starter entry (pending primary-source verification)"
   },
   {
     "id": "independence-1947",
-    "title": "Independence & Partition of India",
+    "title": "Independence & Partition",
     "year": 1947,
     "date_label": "15 August 1947",
     "type": "independence",
@@ -69,14 +28,38 @@
     "lat": 28.6139,
     "lon": 77.209,
     "polities": [
-      "British India"
+      "British India & Rajputana Agency (Context)"
     ],
     "key_figures": [
       "Jawaharlal Nehru",
-      "Mahatma Gandhi",
-      "Muhammad Ali Jinnah",
+      "Sardar Vallabhbhai Patel",
       "Lord Mountbatten"
     ],
-    "summary": "After nearly two centuries of British rule, the Indian Independence Act ended the Raj and partitioned the subcontinent into the independent dominions of India and Pakistan amid massive displacement and celebration."
+    "summary": "End of British paramountcy set in motion the accession and phased integration of the princely states of Rajputana into Rajasthan (1948–1949).",
+    "source": "Context event"
+  },
+  {
+    "id": "rajasthan-1949",
+    "title": "Formation of Greater Rajasthan",
+    "year": 1949,
+    "date_label": "30 March 1949 CE",
+    "type": "independence",
+    "location": "Jaipur, Rajasthan",
+    "lat": 26.9124,
+    "lon": 75.7873,
+    "polities": [
+      "Kingdom of Jaipur (Dhundhar)",
+      "Jodhpur State (Marwar)",
+      "Udaipur State (Mewar)",
+      "Bikaner State",
+      "Jaisalmer State"
+    ],
+    "key_figures": [
+      "Sardar Vallabhbhai Patel",
+      "Sawai Man Singh II",
+      "Maharana Bhupal Singh"
+    ],
+    "summary": "The major princely states of Rajputana integrated into Greater Rajasthan on 30 March 1949 (now celebrated as Rajasthan Day), with Jaipur designated as the state capital.",
+    "source": "Historical milestone (modern integration)"
   }
 ]
